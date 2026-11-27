@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="1efbf19c-acf5-46d6-8868-c2f0354c4a65">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ЖурналСобытийСКУД_КОРП" category="Record">
+				<xr:TypeId>fcb5aac2-37de-477f-93ff-37e654dc1e8d</xr:TypeId>
+				<xr:ValueId>8d7b08f4-9209-4ca2-a6c6-ef668bf312f1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ЖурналСобытийСКУД_КОРП" category="Manager">
+				<xr:TypeId>d2cd0d37-8247-4616-95bd-91548f38f6ac</xr:TypeId>
+				<xr:ValueId>b8e32851-3419-43f3-a90e-972c882efb56</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ЖурналСобытийСКУД_КОРП" category="Selection">
+				<xr:TypeId>72d50adf-8abe-449c-9c6f-d3a4882071fc</xr:TypeId>
+				<xr:ValueId>438aa4da-afc4-402f-bae7-2c4beb2e8192</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ЖурналСобытийСКУД_КОРП" category="List">
+				<xr:TypeId>b23621bf-17f9-4acf-955d-a655ff5a0c43</xr:TypeId>
+				<xr:ValueId>8207bb0c-346c-4bde-9ae1-600d039c2724</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ЖурналСобытийСКУД_КОРП" category="RecordSet">
+				<xr:TypeId>9a984878-af07-4767-b7c0-ce4dca44f751</xr:TypeId>
+				<xr:ValueId>bbfe5b0d-70b9-4c8f-8f42-35301c7379f6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ЖурналСобытийСКУД_КОРП" category="RecordKey">
+				<xr:TypeId>502828e7-7172-4014-a4d3-44996473228e</xr:TypeId>
+				<xr:ValueId>ef0b1ee9-ba5e-47e4-aaaf-460e4aa14cac</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ЖурналСобытийСКУД_КОРП" category="RecordManager">
+				<xr:TypeId>53b6f629-24d1-4052-b641-de7e8effe514</xr:TypeId>
+				<xr:ValueId>c2a1226e-9e2f-4898-bc8a-a4243c2d918d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЖурналСобытийСКУД_КОРП</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>57bc041c-9581-4660-8aec-9aa14a018204</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Second</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="319e9c8e-7689-437b-a3d7-d3af21b64921">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.СправкаВНалоговую" category="Object">
+				<xr:TypeId>92784eff-d5dd-44d2-a64c-ad8cd6afc490</xr:TypeId>
+				<xr:ValueId>1f0578fa-b290-46a2-b015-5cb8b8023d4d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.СправкаВНалоговую" category="Ref">
+				<xr:TypeId>4ed46aa6-24ab-46d5-9e3f-721ec410781b</xr:TypeId>
+				<xr:ValueId>bd2e3d03-2305-4810-87ef-e3fd049f3750</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.СправкаВНалоговую" category="Selection">
+				<xr:TypeId>e081309b-5b77-41b9-b0da-32749d72da5d</xr:TypeId>
+				<xr:ValueId>8a9a299c-216e-4fc4-b262-16a22c3ae09d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.СправкаВНалоговую" category="List">
+				<xr:TypeId>57d5c911-20de-44cc-91d6-7fb34f67363e</xr:TypeId>
+				<xr:ValueId>d27a3ac3-173b-46ab-9485-28c6fb3704e6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.СправкаВНалоговую" category="Manager">
+				<xr:TypeId>50dc47a8-0146-455f-a64a-1167d83d2428</xr:TypeId>
+				<xr:ValueId>0be6da0c-d45d-4c19-9005-b05c8d7bf8b8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СправкаВНалоговую</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>fe2a1999-863f-48b0-80d5-fb6596f44886</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаДокумента</Form>
+			<Form>ФормаДокументаТакси</Form>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

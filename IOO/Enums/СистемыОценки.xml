@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="a1bd96e8-977a-414c-8490-9708c5aecaf5">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СистемыОценки" category="Ref">
+				<xr:TypeId>4e423d7f-0f31-43ef-97f8-315859177701</xr:TypeId>
+				<xr:ValueId>00e5cb9c-13f4-42d7-9ffd-36c02e5668a8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СистемыОценки" category="Manager">
+				<xr:TypeId>ff752887-ea56-4bdd-b7d6-b156f9bb8134</xr:TypeId>
+				<xr:ValueId>81079dae-93cf-4e74-96c4-156931598a6c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СистемыОценки" category="List">
+				<xr:TypeId>30c00f1d-a96d-4f3b-a700-3cd9c3c0d1d2</xr:TypeId>
+				<xr:ValueId>98ac22f2-629f-46a9-a7ad-f68e31a7c4c5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СистемыОценки</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f249ed5c-6077-4e7c-b099-739916c2ea4e</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="d193afc2-2085-40ff-a747-2395dadcf4dd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Пятибальная</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>87269f10-9a45-4e2a-88ad-cbd292b26255</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9c91b5d3-085f-46d0-8fa9-73d684385d7d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>NPS</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>512fdebc-9e0a-41f9-bfeb-e6fc7e1746a9</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

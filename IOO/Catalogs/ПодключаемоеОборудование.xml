@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="649f4e73-1400-4e2c-be5a-fa738278cc32">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ПодключаемоеОборудование" category="Object">
+				<xr:TypeId>f1c98755-4be2-4df6-b226-5253996c6a98</xr:TypeId>
+				<xr:ValueId>447eb90d-de9c-4d45-beb5-7d0508069630</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ПодключаемоеОборудование" category="Ref">
+				<xr:TypeId>c464d337-fcf0-4f9e-8097-e3d5dff5d165</xr:TypeId>
+				<xr:ValueId>7d1fe0e1-24e3-4d44-8d9e-bdca2dcd1d99</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ПодключаемоеОборудование" category="Selection">
+				<xr:TypeId>9a6af93f-91e1-4efb-acc1-a7ca239f6711</xr:TypeId>
+				<xr:ValueId>9a448151-6e57-4bfa-ae8d-53d67657b5c8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ПодключаемоеОборудование" category="List">
+				<xr:TypeId>d327e511-6be1-4131-b1d7-6068b1569932</xr:TypeId>
+				<xr:ValueId>a4374d21-66ef-401e-8a91-5360599a93fd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ПодключаемоеОборудование" category="Manager">
+				<xr:TypeId>ce6b2acd-c53d-4ef7-9443-ea539b9961a5</xr:TypeId>
+				<xr:ValueId>053cfa7a-efbf-446f-91c3-a09ae16eab95</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПодключаемоеОборудование</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>a87b91ef-8cd5-4328-80e1-6edc571df223</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаНастройкиСКУДSigur_КОРП</Form>
+			<Form>ФормаНастройкиСКУДГантнер_КОРП</Form>
+			<Form>ФормаНастройкиСКУДPocketkey_КОРП</Form>
+			<Form>ФормаНастройкиРаспознаваниеЛицSmilart_КОРП</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

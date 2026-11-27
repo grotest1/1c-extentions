@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="bbd41809-aab4-4da3-ab55-35f602d39039">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.РодственныеСвязи" category="Record">
+				<xr:TypeId>a46db078-ec79-4356-811a-7a2ed1ca0c55</xr:TypeId>
+				<xr:ValueId>6a241903-ada0-46c6-bc9e-95cdc8f83b14</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.РодственныеСвязи" category="Manager">
+				<xr:TypeId>614aa96f-2135-45bd-bba7-9d159a9137ef</xr:TypeId>
+				<xr:ValueId>28e5fca3-eaf4-4fb9-a66e-74f1bea7f4ff</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.РодственныеСвязи" category="Selection">
+				<xr:TypeId>72ff3eac-f0f2-4270-8cf9-7506211c577c</xr:TypeId>
+				<xr:ValueId>c9dd0343-bea2-43be-9cb2-8172f6480c27</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.РодственныеСвязи" category="List">
+				<xr:TypeId>96af57c0-1e9b-475c-aac5-543a770a249d</xr:TypeId>
+				<xr:ValueId>1c0aa804-a20b-4c1e-bb80-0cdeccf4b6cc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.РодственныеСвязи" category="RecordSet">
+				<xr:TypeId>cf04d138-2e3f-4a5b-b843-b19e296bd0b1</xr:TypeId>
+				<xr:ValueId>a8cf89d4-e33f-43f4-817b-6a8332ce7566</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.РодственныеСвязи" category="RecordKey">
+				<xr:TypeId>87e6d0d1-bdc2-4584-b106-649d1a2abef8</xr:TypeId>
+				<xr:ValueId>ad11309f-a9e4-40d9-ae91-a88d3f17e51c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.РодственныеСвязи" category="RecordManager">
+				<xr:TypeId>b6e26410-1525-4bb7-9f84-c45dcdc044e1</xr:TypeId>
+				<xr:ValueId>d51f5212-c8e0-4674-b8f2-c77bbe046ca2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РодственныеСвязи</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>8e5e4211-f392-4fd7-8256-a3c91660526a</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаЗаписиБыстрая</Form>
+			<Form>ФормаЗаписи</Form>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

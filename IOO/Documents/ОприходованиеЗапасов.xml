@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="e6710918-3b4a-47ca-8652-e415de80cc14">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ОприходованиеЗапасов" category="Object">
+				<xr:TypeId>bbecd041-45ac-4bd7-a95b-df2c32e85674</xr:TypeId>
+				<xr:ValueId>753c12fe-2ca7-4e3f-85c9-1c138696602a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ОприходованиеЗапасов" category="Ref">
+				<xr:TypeId>b164a424-32c5-45e2-ae23-0607a3a6ab1e</xr:TypeId>
+				<xr:ValueId>fee73883-b555-42a3-8c8f-7abfccdbf119</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ОприходованиеЗапасов" category="Selection">
+				<xr:TypeId>64d35869-ca63-4837-8ad4-4666a03ba8f2</xr:TypeId>
+				<xr:ValueId>d87e8d2f-8e49-47ec-9a6a-a6cf065c1b4f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ОприходованиеЗапасов" category="List">
+				<xr:TypeId>e6ace914-f495-4964-9275-7cb4bde6e1ec</xr:TypeId>
+				<xr:ValueId>2f4a5734-703e-46ab-8c62-47ece7b5ef0e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ОприходованиеЗапасов" category="Manager">
+				<xr:TypeId>f48937fb-ee16-4c12-82ad-5c4896e593ee</xr:TypeId>
+				<xr:ValueId>4070cc1c-10cb-4665-9f8b-aa732366265e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОприходованиеЗапасов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>29375411-8e5b-478b-964d-ad80e6f1f71e</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="3859f3a7-3208-457b-a16a-fcbda667ca90">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументОснование</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>324ad19b-7f3d-4c51-8a2c-9ebd04fefbc6</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ИнвентаризацияЗапасов</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

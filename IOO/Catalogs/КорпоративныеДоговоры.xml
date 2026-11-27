@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="72d2257b-ae9b-4561-997e-b19a9bb79817">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.КорпоративныеДоговоры" category="Object">
+				<xr:TypeId>ce81b741-e5cb-4228-b4c8-b8d0cd3d0591</xr:TypeId>
+				<xr:ValueId>9f169041-08e8-4ebe-b82c-2d6bf31d8d65</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.КорпоративныеДоговоры" category="Ref">
+				<xr:TypeId>55c21ef1-31db-4dad-95ae-aab76911b464</xr:TypeId>
+				<xr:ValueId>6e79d1f9-2d2c-4c55-af61-0507574ec95a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.КорпоративныеДоговоры" category="Selection">
+				<xr:TypeId>47c13c51-c5cd-4582-ad1b-8e3fec50a10a</xr:TypeId>
+				<xr:ValueId>9c5f66f8-6511-44bb-bea3-018698a883bd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.КорпоративныеДоговоры" category="List">
+				<xr:TypeId>7ec0ab43-f749-4d90-9fab-f2e29b3530f2</xr:TypeId>
+				<xr:ValueId>fbb12e8f-b256-44c6-96ca-87593f3cd693</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.КорпоративныеДоговоры" category="Manager">
+				<xr:TypeId>762645b4-b1d8-4525-8d82-4fcead71c866</xr:TypeId>
+				<xr:ValueId>b371cc94-ce8c-4e5c-aa1b-e4cac6cd331c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КорпоративныеДоговоры</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>3a435318-e1e1-4774-97f9-8edd6ae66345</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

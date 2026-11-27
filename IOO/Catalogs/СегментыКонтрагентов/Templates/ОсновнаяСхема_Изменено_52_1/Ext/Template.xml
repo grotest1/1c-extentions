@@ -1,0 +1,2064 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>СписокСегмента</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбъектСегмента</dataPath>
+			<field>ОбъектСегмента</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Клиент</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Client</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВозрастКлиента</dataPath>
+			<field>ВозрастКлиента</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Возраст клиента (лет)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Client's age (years old)</v8:content>
+				</v8:item>
+			</title>
+			<valueType>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>3</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СотрудникПрезентации</dataPath>
+			<field>СотрудникПрезентации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сотрудник презентации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Employee presentations</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаРожденияКлиента</dataPath>
+			<field>ДатаРожденияКлиента</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата рождения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Date of birth</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПолКлиента</dataPath>
+			<field>ПолКлиента</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пол</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Floor</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СотрудникРегистрации</dataPath>
+			<field>СотрудникРегистрации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сотрудник регистрации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Employee registration</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Родитель</dataPath>
+			<field>Родитель</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа контрагентов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group counterparties</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Комитент</dataPath>
+			<field>Комитент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Комитент</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Principal</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФИО.Имя</dataPath>
+			<field>Имя</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Name</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидЦен</dataPath>
+			<field>ВидЦен</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Type of prices</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаРегистрации</dataPath>
+			<field>ДатаРегистрации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата регистрации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Date registration</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Менеджер</dataPath>
+			<field>Менеджер</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Менеджер отдела продаж</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Sales department manager</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФИО.Отчество</dataPath>
+			<field>Отчество</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчество</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>MiddleName</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТипКонтрагента</dataPath>
+			<field>ТипКонтрагента</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип контрагента</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Type of counterparty</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КаналПривлечения</dataPath>
+			<field>КаналПривлечения</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Канал привлечения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Involvement channel</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ИсточникИнформацииПапка.ИсточникИнформацииЗначение</dataPath>
+			<field>ИсточникИнформацииЗначение</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Источник информации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Information source</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ИсточникИнформацииПапка.ИсточникИнформации</dataPath>
+			<field>ИсточникИнформации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид источника информации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Type of the information source </v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЮрФизЛицо</dataPath>
+			<field>ЮрФизЛицо</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Юр. / физ. лицо</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Legal / private person</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФИО.Фамилия</dataPath>
+			<field>Фамилия</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фамилия</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Last name</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>МенеджерОтделаСервиса</dataPath>
+			<field>МенеджерОтделаСервиса</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Менеджер отдела сервиса</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Service department manager</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldFolder">
+			<dataPath>ФИО</dataPath>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФИО</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Full name</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldFolder">
+			<dataPath>ИсточникИнформацииПапка</dataPath>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Источник информации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Information source</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldFolder">
+			<dataPath>РассылкаСМСЕмаил</dataPath>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассылка SMS/Email</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>SMS/E-mailing</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РассылкаСМСЕмаил.УчаствуетВSmsРассылке</dataPath>
+			<field>УчаствуетВSmsРассылке</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Участвует в sms-рассылке</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Participates in SMS-mailing</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РассылкаСМСЕмаил.УчаствуетВEmailРассылке</dataPath>
+			<field>УчаствуетВEmailРассылке</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Участвует в email рассылке</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Participates in email newsletter</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДеньРожденияСегодня</dataPath>
+			<field>ДеньРожденияСегодня</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>День рождения сегодня</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Birthday is today</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЭтоСотрудник</dataPath>
+			<field>ЭтоСотрудник</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это сотрудник</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>This is an employee</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбъектСегмента.СегментНоменклатуры</dataPath>
+			<field>СегментНоменклатуры</field>
+			<useRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</useRestriction>
+			<attributeUseRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</attributeUseRestriction>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КатегорииРаспределенияКонтрагентовПоПакетамУслуг.КлассДавностьПосещенийПоПакетам</dataPath>
+			<field>КлассДавностьПосещенийПоПакетам</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Давность посещений (Пакеты услуг)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Date of visit (Packages of services)</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КатегорииРаспределенияКонтрагентовПоЧленствам.КлассДавностьПосещенийПоЧленствам</dataPath>
+			<field>КлассДавностьПосещенийПоЧленствам</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Давность посещений (Членства)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Date of visit (Memberships)</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КатегорииРаспределенияКонтрагентовПоЧленствам.КлассСтажПоЧленствам</dataPath>
+			<field>КлассСтажПоЧленствам</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Непрерывный стаж члена клуба</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Continuous сlub member experience</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КатегорииРаспределенияКонтрагентовПоЧленствам.КлассЧастотаПосещенийПоЧленствам</dataPath>
+			<field>КлассЧастотаПосещенийПоЧленствам</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частота посещений по членствам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Frequency of visits by memberships</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КатегорииРаспределенияКонтрагентовПоПакетамУслуг.КлассСтажПоПакетам</dataPath>
+			<field>КлассСтажПоПакетам</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Непрерывный стаж по занятиям клиента</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Continuous experience by client's classes</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КатегорииРаспределенияКонтрагентовПоПакетамУслуг.КлассЧастотаПосещенийПоПакетам</dataPath>
+			<field>КлассЧастотаПосещенийПоПакетам</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Частота занятий по пакетам и разовым услугам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Frequency of classes by packages and onetime services</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldFolder">
+			<dataPath>КатегорииРаспределенияКонтрагентовПоПакетамУслуг</dataPath>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Категории распределения клиентов (Пакеты и разовые услуги)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Clients distribution categories (Packages and onetime services)</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldFolder">
+			<dataPath>КатегорииРаспределенияКонтрагентовПоЧленствам</dataPath>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Категории распределения клиентов (Членства)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Clients distribution categories (Memberships)</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДеньРожденияЭтаНеделя</dataPath>
+			<field>ДеньРожденияЭтаНеделя</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>День рождения эта неделя</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Birthday this week</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДеньРожденияЭтотМесяц</dataPath>
+			<field>ДеньРожденияЭтотМесяц</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>День рождения этот месяц</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Birthday this month</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЕстьEmail</dataPath>
+			<field>ЕстьEmail</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть email</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>There is an email</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Ссылка</dataPath>
+			<field>Ссылка</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ссылка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Link</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЕстьЭлектроннаяКарта</dataPath>
+			<field>ЕстьЭлектроннаяКарта</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть электронная карта</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>There is an electronic card</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДнейСМоментаРегистрации</dataPath>
+			<field>ДнейСМоментаРегистрации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дней с момента регистрации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Days from the date of registration</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Родитель.СегментНоменклатуры</dataPath>
+			<field>РодительСегментНоменклатуры</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа контрагентов.Сегмент номенклатуры</v8:content>
+				</v8:item>
+			</title>
+			<useRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</useRestriction>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ РАЗЛИЧНЫЕ
+	Сотрудники.Контрагент КАК Контрагент
+ПОМЕСТИТЬ ТаблицаСотрудников
+ИЗ
+	Справочник.Сотрудники КАК Сотрудники
+ГДЕ
+	НЕ Сотрудники.Контрагент = ЗНАЧЕНИЕ(Справочник.Контрагенты.ПустаяСсылка)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ РАЗЛИЧНЫЕ
+	СтатистическиеПоказателиКатегорийАВС.Контрагент КАК Контрагент,
+	ВЫБОР
+		КОГДА СтатистическиеПоказателиКатегорииНепрерывныйСтажПоЧленствам.Контрагент ЕСТЬ NULL
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)
+		ИНАЧЕ ВЫБОР
+				КОГДА СтатистическиеПоказателиКатегорииНепрерывныйСтажПоЧленствам.ЗначениеКатегории &gt; СтатистическиеПоказателиКатегорииНепрерывныйСтажПоЧленствам.КатегорияАВС.ВерхнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.А)
+				КОГДА СтатистическиеПоказателиКатегорииНепрерывныйСтажПоЧленствам.ЗначениеКатегории &lt; СтатистическиеПоказателиКатегорииНепрерывныйСтажПоЧленствам.КатегорияАВС.НижнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.С)
+				ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.КлассыАВС.В)
+			КОНЕЦ
+	КОНЕЦ КАК КлассСтажПоЧленствам,
+	ВЫБОР
+		КОГДА СтатистическиеПоказателиКатегорииДавностьПосещенийПоЧленствам.Контрагент ЕСТЬ NULL
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)
+		ИНАЧЕ ВЫБОР
+				КОГДА ЕСТЬNULL(СтатистическиеПоказателиКатегорииДавностьПосещенийПоЧленствам.ЗначениеКатегории, 0) = 0
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.С)
+				КОГДА СтатистическиеПоказателиКатегорииДавностьПосещенийПоЧленствам.ЗначениеКатегории &lt; СтатистическиеПоказателиКатегорииДавностьПосещенийПоЧленствам.КатегорияАВС.НижнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.А)
+				КОГДА СтатистическиеПоказателиКатегорииДавностьПосещенийПоЧленствам.ЗначениеКатегории &gt; СтатистическиеПоказателиКатегорииДавностьПосещенийПоЧленствам.КатегорияАВС.ВерхнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.С)
+				ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.КлассыАВС.В)
+			КОНЕЦ
+	КОНЕЦ КАК КлассДавностьПосещенийПоЧленствам,
+	ВЫБОР
+		КОГДА СтатистическиеПоказателиКатегорииЧастотаПосещенийПоЧленствам.Контрагент ЕСТЬ NULL
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)
+		ИНАЧЕ ВЫБОР
+				КОГДА ЕСТЬNULL(СтатистическиеПоказателиКатегорииЧастотаПосещенийПоЧленствам.ЗначениеКатегории, 0) = 0
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.С)
+				КОГДА СтатистическиеПоказателиКатегорииЧастотаПосещенийПоЧленствам.ЗначениеКатегории &lt; СтатистическиеПоказателиКатегорииЧастотаПосещенийПоЧленствам.КатегорияАВС.НижнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.А)
+				КОГДА СтатистическиеПоказателиКатегорииЧастотаПосещенийПоЧленствам.ЗначениеКатегории &gt; СтатистическиеПоказателиКатегорииЧастотаПосещенийПоЧленствам.КатегорияАВС.ВерхнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.С)
+				ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.КлассыАВС.В)
+			КОНЕЦ
+	КОНЕЦ КАК КлассЧастотаПосещенийПоЧленствам,
+	ВЫБОР
+		КОГДА СтатистическиеПоказателиКатегорииНепрерывныйСтажПоПакетам.Контрагент ЕСТЬ NULL
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)
+		ИНАЧЕ ВЫБОР
+				КОГДА СтатистическиеПоказателиКатегорииНепрерывныйСтажПоПакетам.ЗначениеКатегории &gt; СтатистическиеПоказателиКатегорииНепрерывныйСтажПоПакетам.КатегорияАВС.ВерхнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.А)
+				КОГДА СтатистическиеПоказателиКатегорииНепрерывныйСтажПоПакетам.ЗначениеКатегории &lt; СтатистическиеПоказателиКатегорииНепрерывныйСтажПоПакетам.КатегорияАВС.НижнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.С)
+				ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.КлассыАВС.В)
+			КОНЕЦ
+	КОНЕЦ КАК КлассСтажПоПакетам,
+	ВЫБОР
+		КОГДА СтатистическиеПоказателиКатегорииДавностьПосещенийПоПакетам.Контрагент ЕСТЬ NULL
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)
+		ИНАЧЕ ВЫБОР
+				КОГДА ЕСТЬNULL(СтатистическиеПоказателиКатегорииДавностьПосещенийПоПакетам.ЗначениеКатегории, 0) = 0
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.С)
+				КОГДА СтатистическиеПоказателиКатегорииДавностьПосещенийПоПакетам.ЗначениеКатегории &lt; СтатистическиеПоказателиКатегорииДавностьПосещенийПоПакетам.КатегорияАВС.НижнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.А)
+				КОГДА СтатистическиеПоказателиКатегорииДавностьПосещенийПоПакетам.ЗначениеКатегории &gt; СтатистическиеПоказателиКатегорииДавностьПосещенийПоПакетам.КатегорияАВС.ВерхнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.С)
+				ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.КлассыАВС.В)
+			КОНЕЦ
+	КОНЕЦ КАК КлассДавностьПосещенийПоПакетам,
+	ВЫБОР
+		КОГДА СтатистическиеПоказателиКатегорииЧастотаПосещенийПоПакетам.Контрагент ЕСТЬ NULL
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)
+		ИНАЧЕ ВЫБОР
+				КОГДА ЕСТЬNULL(СтатистическиеПоказателиКатегорииЧастотаПосещенийПоПакетам.ЗначениеКатегории, 0) = 0
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.С)
+				КОГДА СтатистическиеПоказателиКатегорииЧастотаПосещенийПоПакетам.ЗначениеКатегории &lt; СтатистическиеПоказателиКатегорииЧастотаПосещенийПоПакетам.КатегорияАВС.НижнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.А)
+				КОГДА СтатистическиеПоказателиКатегорииЧастотаПосещенийПоПакетам.ЗначениеКатегории &gt; СтатистическиеПоказателиКатегорииЧастотаПосещенийПоПакетам.КатегорияАВС.ВерхнийПорогВКласс
+					ТОГДА ЗНАЧЕНИЕ(Перечисление.КлассыАВС.С)
+				ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.КлассыАВС.В)
+			КОНЕЦ
+	КОНЕЦ КАК КлассЧастотаПосещенийПоПакетам
+ПОМЕСТИТЬ ТаблицаКлассифицированныхКлиентов
+ИЗ
+	РегистрСведений.СтатистическиеПоказателиКатегорийАВС КАК СтатистическиеПоказателиКатегорийАВС
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СтатистическиеПоказателиКатегорийАВС КАК СтатистическиеПоказателиКатегорииНепрерывныйСтажПоЧленствам
+		ПО (СтатистическиеПоказателиКатегорииНепрерывныйСтажПоЧленствам.КатегорияАВС = ЗНАЧЕНИЕ(ПланВидовХарактеристик.КатегорииАВС.НепрерывныйСтажПоЧленствам))
+			И СтатистическиеПоказателиКатегорийАВС.Контрагент = СтатистическиеПоказателиКатегорииНепрерывныйСтажПоЧленствам.Контрагент
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СтатистическиеПоказателиКатегорийАВС КАК СтатистическиеПоказателиКатегорииДавностьПосещенийПоЧленствам
+		ПО (СтатистическиеПоказателиКатегорииДавностьПосещенийПоЧленствам.КатегорияАВС = ЗНАЧЕНИЕ(ПланВидовХарактеристик.КатегорииАВС.ДавностьПосещенийПоЧленствам))
+			И СтатистическиеПоказателиКатегорийАВС.Контрагент = СтатистическиеПоказателиКатегорииДавностьПосещенийПоЧленствам.Контрагент
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СтатистическиеПоказателиКатегорийАВС КАК СтатистическиеПоказателиКатегорииЧастотаПосещенийПоЧленствам
+		ПО (СтатистическиеПоказателиКатегорииЧастотаПосещенийПоЧленствам.КатегорияАВС = ЗНАЧЕНИЕ(ПланВидовХарактеристик.КатегорииАВС.ЧастотаПосещенийПоЧленствам))
+			И СтатистическиеПоказателиКатегорийАВС.Контрагент = СтатистическиеПоказателиКатегорииЧастотаПосещенийПоЧленствам.Контрагент
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СтатистическиеПоказателиКатегорийАВС КАК СтатистическиеПоказателиКатегорииНепрерывныйСтажПоПакетам
+		ПО (СтатистическиеПоказателиКатегорииНепрерывныйСтажПоПакетам.КатегорияАВС = ЗНАЧЕНИЕ(ПланВидовХарактеристик.КатегорииАВС.НепрерывныйСтажПоПакетамУслуг))
+			И СтатистическиеПоказателиКатегорийАВС.Контрагент = СтатистическиеПоказателиКатегорииНепрерывныйСтажПоПакетам.Контрагент
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СтатистическиеПоказателиКатегорийАВС КАК СтатистическиеПоказателиКатегорииДавностьПосещенийПоПакетам
+		ПО (СтатистическиеПоказателиКатегорииДавностьПосещенийПоПакетам.КатегорияАВС = ЗНАЧЕНИЕ(ПланВидовХарактеристик.КатегорииАВС.ДавностьПосещенийПоПакетамУслуг))
+			И СтатистическиеПоказателиКатегорийАВС.Контрагент = СтатистическиеПоказателиКатегорииДавностьПосещенийПоПакетам.Контрагент
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СтатистическиеПоказателиКатегорийАВС КАК СтатистическиеПоказателиКатегорииЧастотаПосещенийПоПакетам
+		ПО (СтатистическиеПоказателиКатегорииЧастотаПосещенийПоПакетам.КатегорияАВС = ЗНАЧЕНИЕ(ПланВидовХарактеристик.КатегорииАВС.ЧастотаПосещенийПоПакетамУслуг))
+			И СтатистическиеПоказателиКатегорийАВС.Контрагент = СтатистическиеПоказателиКатегорииЧастотаПосещенийПоПакетам.Контрагент
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ РАЗЛИЧНЫЕ
+	КонтрагентыКонтактнаяИнформация.Ссылка КАК Ссылка
+ПОМЕСТИТЬ ВременнаяТаблицаКонтрагентыСEmail
+ИЗ
+	Справочник.Контрагенты.КонтактнаяИнформация КАК КонтрагентыКонтактнаяИнформация
+ГДЕ
+	КонтрагентыКонтактнаяИнформация.Тип = ЗНАЧЕНИЕ(Перечисление.ТипыКонтактнойИнформации.АдресЭлектроннойПочты)
+	И КонтрагентыКонтактнаяИнформация.АдресЭП &lt;&gt; ""
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ РАЗЛИЧНЫЕ
+	Карты.ВладелецКарты КАК Контрагент
+ПОМЕСТИТЬ ВладельцыЭлектронныхКарт
+ИЗ
+	Справочник.Карты КАК Карты
+ГДЕ
+	Карты.ТипКода = ЗНАЧЕНИЕ(Перечисление.ВидыКарт.Электронная)
+	И НЕ Карты.ПометкаУдаления
+	И НЕ Карты.Заблокирована
+	И Карты.ВнутреннийКодКарты &lt;&gt; ""
+;  
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ различные
+	ЧленстваПакетыУслугИтоги.ЧленствоПакетУслуг.Контрагент КАК Контрагент
+ПОМЕСТИТЬ ВТ_КонтрагентыСЧПУ_Исключить
+ИЗ
+	РегистрСведений.ЧленстваПакетыУслугИтоги КАК ЧленстваПакетыУслугИтоги
+ГДЕ
+	ЧленстваПакетыУслугИтоги.Статус В(&amp;Статус_ЧПУ_Исключить4)
+	И ЧленстваПакетыУслугИтоги.ЧленствоПакетУслуг.Номенклатура В(&amp;Номенклатура_ЧПУ_Исключить4)
+;
+
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ РАЗЛИЧНЫЕ
+	КонтрагентыСписок.Ссылка КАК ОбъектСегмента,
+	ВЫБОР
+		КОГДА КонтрагентыСписок.ДатаРожденияКлиента &lt;&gt; ДАТАВРЕМЯ(1, 1, 1)
+			ТОГДА ВЫБОР
+					КОГДА МЕСЯЦ(&amp;ТекущаяДата) &lt; МЕСЯЦ(КонтрагентыСписок.ДатаРожденияКлиента)
+						ТОГДА РАЗНОСТЬДАТ(КонтрагентыСписок.ДатаРожденияКлиента, &amp;ТекущаяДата, ГОД) - 1
+					КОГДА МЕСЯЦ(&amp;ТекущаяДата) &gt; МЕСЯЦ(КонтрагентыСписок.ДатаРожденияКлиента)
+						ТОГДА РАЗНОСТЬДАТ(КонтрагентыСписок.ДатаРожденияКлиента, &amp;ТекущаяДата, ГОД)
+					КОГДА МЕСЯЦ(&amp;ТекущаяДата) = МЕСЯЦ(КонтрагентыСписок.ДатаРожденияКлиента)
+						ТОГДА ВЫБОР
+								КОГДА ДЕНЬ(&amp;ТекущаяДата) &lt; ДЕНЬ(КонтрагентыСписок.ДатаРожденияКлиента)
+									ТОГДА РАЗНОСТЬДАТ(КонтрагентыСписок.ДатаРожденияКлиента, &amp;ТекущаяДата, ГОД) - 1
+								КОГДА ДЕНЬ(&amp;ТекущаяДата) &gt;= ДЕНЬ(КонтрагентыСписок.ДатаРожденияКлиента)
+									ТОГДА РАЗНОСТЬДАТ(КонтрагентыСписок.ДатаРожденияКлиента, &amp;ТекущаяДата, ГОД)
+							КОНЕЦ
+					ИНАЧЕ NULL
+				КОНЕЦ
+		ИНАЧЕ 0
+	КОНЕЦ КАК ВозрастКлиента,
+	КонтрагентыСписок.Родитель КАК Родитель,
+	КонтрагентыСписок.Фамилия КАК Фамилия,
+	КонтрагентыСписок.Имя КАК Имя,
+	КонтрагентыСписок.Отчество КАК Отчество,
+	КонтрагентыСписок.ПолКлиента КАК ПолКлиента,
+	КонтрагентыСписок.ДатаРожденияКлиента КАК ДатаРожденияКлиента,
+	КонтрагентыСписок.ИсточникИнформации КАК ИсточникИнформации,
+	КонтрагентыСписок.ИсточникИнформацииЗначение КАК ИсточникИнформацииЗначение,
+	КонтрагентыСписок.Комитент КАК Комитент,
+	КонтрагентыСписок.Менеджер КАК Менеджер,
+	КонтрагентыСписок.МенеджерОтделаСервиса КАК МенеджерОтделаСервиса,
+	КонтрагентыСписок.ДатаРегистрации КАК ДатаРегистрации,
+	КонтрагентыСписок.СотрудникПрезентации КАК СотрудникПрезентации,
+	КонтрагентыСписок.СотрудникРегистрации КАК СотрудникРегистрации,
+	КонтрагентыСписок.ТипКонтрагента КАК ТипКонтрагента,
+	КонтрагентыСписок.ЮрФизЛицо КАК ЮрФизЛицо,
+	КонтрагентыСписок.ВидЦен КАК ВидЦен,
+	КонтрагентыСписок.КаналПривлечения КАК КаналПривлечения,
+	EmailРассылка.УчаствуетВEmailРассылке КАК УчаствуетВEmailРассылке,
+	SmsРассылка.УчаствуетВSmsРассылке КАК УчаствуетВSmsРассылке,
+	МЕСЯЦ(КонтрагентыСписок.ДатаРожденияКлиента) = МЕСЯЦ(&amp;ТекущаяДата)
+		И ДЕНЬ(КонтрагентыСписок.ДатаРожденияКлиента) = ДЕНЬ(&amp;ТекущаяДата) КАК ДеньРожденияСегодня,
+	НЕДЕЛЯ(&amp;ТекущаяДата) = НЕДЕЛЯ(ДОБАВИТЬКДАТЕ(ДОБАВИТЬКДАТЕ(НАЧАЛОПЕРИОДА(&amp;ТекущаяДата, ГОД), МЕСЯЦ, МЕСЯЦ(КонтрагентыСписок.ДатаРожденияКлиента) - 1), ДЕНЬ, ДЕНЬ(КонтрагентыСписок.ДатаРожденияКлиента) - 1)) КАК ДеньРожденияЭтаНеделя,
+	МЕСЯЦ(КонтрагентыСписок.ДатаРожденияКлиента) = МЕСЯЦ(&amp;ТекущаяДата) КАК ДеньРожденияЭтотМесяц,
+	КонтрагентыСписок.СегментНоменклатуры КАК СегментНоменклатуры,
+	NULL КАК РодительСегментНоменклатуры,
+	ЕСТЬNULL(ТаблицаКлассифицированныхКлиентов.КлассСтажПоЧленствам, ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)) КАК КлассСтажПоЧленствам,
+	ЕСТЬNULL(ТаблицаКлассифицированныхКлиентов.КлассДавностьПосещенийПоЧленствам, ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)) КАК КлассДавностьПосещенийПоЧленствам,
+	ЕСТЬNULL(ТаблицаКлассифицированныхКлиентов.КлассЧастотаПосещенийПоЧленствам, ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)) КАК КлассЧастотаПосещенийПоЧленствам,
+	ЕСТЬNULL(ТаблицаКлассифицированныхКлиентов.КлассСтажПоПакетам, ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)) КАК КлассСтажПоПакетам,
+	ЕСТЬNULL(ТаблицаКлассифицированныхКлиентов.КлассДавностьПосещенийПоПакетам, ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)) КАК КлассДавностьПосещенийПоПакетам,
+	ЕСТЬNULL(ТаблицаКлассифицированныхКлиентов.КлассЧастотаПосещенийПоПакетам, ЗНАЧЕНИЕ(Перечисление.КлассыАВС.ПустаяСсылка)) КАК КлассЧастотаПосещенийПоПакетам,
+	НЕ ВременнаяТаблицаКонтрагентыСEmail.Ссылка ЕСТЬ NULL КАК ЕстьEmail,
+	НЕ ТаблицаСотрудников.Контрагент ЕСТЬ NULL КАК ЭтоСотрудник,
+	НЕ ВладельцыЭлектронныхКарт.Контрагент ЕСТЬ NULL КАК ЕстьЭлектроннаяКарта,
+	РАЗНОСТЬДАТ(КонтрагентыСписок.ДатаРегистрации, &amp;ТекущаяДата, ДЕНЬ) КАК ДнейСМоментаРегистрации
+ИЗ
+	Справочник.Контрагенты КАК КонтрагентыСписок
+		
+					ЛЕВОЕ СОЕДИНЕНИЕ ВТ_КонтрагентыСЧПУ_Исключить КАК ВТ_КонтрагентыСЧПУ_Исключить
+			ПО (ВТ_КонтрагентыСЧПУ_Исключить.Контрагент = КонтрагентыСписок.Ссылка)
+
+		
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			КонтрагентыКонтактнаяИнформация.Ссылка КАК Ссылка,
+			НЕ МИНИМУМ(ЕСТЬNULL(КонтрагентыКонтактнаяИнформация.НеУчаствоватьВРассылке, ЛОЖЬ)) КАК УчаствуетВEmailРассылке
+		ИЗ
+			Справочник.Контрагенты.КонтактнаяИнформация КАК КонтрагентыКонтактнаяИнформация
+		ГДЕ
+			КонтрагентыКонтактнаяИнформация.Тип = ЗНАЧЕНИЕ(Перечисление.ТипыКонтактнойИнформации.АдресЭлектроннойПочты)
+			И КонтрагентыКонтактнаяИнформация.АдресЭП &lt;&gt; ""
+		
+		СГРУППИРОВАТЬ ПО
+			КонтрагентыКонтактнаяИнформация.Ссылка) КАК EmailРассылка
+		ПО (EmailРассылка.Ссылка = КонтрагентыСписок.Ссылка)
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			КонтрагентыКонтактнаяИнформация.Ссылка КАК Ссылка,
+			НЕ МИНИМУМ(ЕСТЬNULL(КонтрагентыКонтактнаяИнформация.НеУчаствоватьВРассылке, ЛОЖЬ)) КАК УчаствуетВSmsРассылке
+		ИЗ
+			Справочник.Контрагенты.КонтактнаяИнформация КАК КонтрагентыКонтактнаяИнформация
+		ГДЕ
+			КонтрагентыКонтактнаяИнформация.Тип = ЗНАЧЕНИЕ(Перечисление.ТипыКонтактнойИнформации.Телефон)
+			И КонтрагентыКонтактнаяИнформация.НомерТелефона &lt;&gt; ""
+		
+		СГРУППИРОВАТЬ ПО
+			КонтрагентыКонтактнаяИнформация.Ссылка) КАК SmsРассылка
+		ПО (SmsРассылка.Ссылка = КонтрагентыСписок.Ссылка)
+		ЛЕВОЕ СОЕДИНЕНИЕ ТаблицаСотрудников КАК ТаблицаСотрудников
+		ПО КонтрагентыСписок.Ссылка = ТаблицаСотрудников.Контрагент
+		ЛЕВОЕ СОЕДИНЕНИЕ ТаблицаКлассифицированныхКлиентов КАК ТаблицаКлассифицированныхКлиентов
+		ПО КонтрагентыСписок.Ссылка = ТаблицаКлассифицированныхКлиентов.Контрагент
+		ЛЕВОЕ СОЕДИНЕНИЕ ВременнаяТаблицаКонтрагентыСEmail КАК ВременнаяТаблицаКонтрагентыСEmail
+		ПО КонтрагентыСписок.Ссылка = ВременнаяТаблицаКонтрагентыСEmail.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ ВладельцыЭлектронныхКарт КАК ВладельцыЭлектронныхКарт
+		ПО КонтрагентыСписок.Ссылка = ВладельцыЭлектронныхКарт.Контрагент
+ГДЕ
+	НЕ КонтрагентыСписок.ЭтоГруппа
+	И НЕ КонтрагентыСписок.ПометкаУдаления  
+	И ВТ_КонтрагентыСЧПУ_Исключить.Контрагент ЕСТЬ NULL
+</query>
+		<useQueryGroupIfPossible>false</useQueryGroupIfPossible>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>ЧленстваПакетыУслугИтоги</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ТипПродления</dataPath>
+			<field>ТипПродления</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.СтатусПродления</dataPath>
+			<field>СтатусПродления</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.Контрагент</dataPath>
+			<field>ЧленствоПакетУслугКонтрагент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Counterparty</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.Номенклатура</dataPath>
+			<field>ЧленствоПакетУслугНоменклатура</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Nomenclature</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ПредыдущаяЗадача</dataPath>
+			<field>ПредыдущаяЗадача</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ЧленствоПакетУслуг</dataPath>
+			<field>ЧленствоПакетУслуг</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ДатаПродажи</dataPath>
+			<field>ДатаПродажи</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ЗапланированнаяЗадача</dataPath>
+			<field>ЗапланированнаяЗадача</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ДатаАктивации</dataPath>
+			<field>ДатаАктивации</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.Менеджер</dataPath>
+			<field>Менеджер</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.СрокДействия</dataPath>
+			<field>СрокДействия</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ДнейОстаток</dataPath>
+			<field>ДнейОстаток</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ЧленствоПакетПоПорядку</dataPath>
+			<field>ЧленствоПакетПоПорядку</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.КоличествоОстаток</dataPath>
+			<field>КоличествоОстаток</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.СуммаОстаток</dataPath>
+			<field>СуммаОстаток</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.КоличествоДнейЗаморозокОстаток</dataPath>
+			<field>КоличествоДнейЗаморозокОстаток</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.КоличествоГостевыхПосещенийОстаток</dataPath>
+			<field>КоличествоГостевыхПосещенийОстаток</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ЗначениеКатегорииЧастота</dataPath>
+			<field>ЗначениеКатегорииЧастота</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.Стоимость</dataPath>
+			<field>Стоимость</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.Оплачено</dataPath>
+			<field>Оплачено</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.Долг</dataPath>
+			<field>Долг</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ТекущаяСделка</dataPath>
+			<field>ТекущаяСделка</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ТекущийЭтапСделки</dataPath>
+			<field>ТекущийЭтапСделки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.СуммаСделки</dataPath>
+			<field>СуммаСделки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ПродлеваемоеЧленствоПакетУслуг</dataPath>
+			<field>ПродлеваемоеЧленствоПакетУслуг</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ЭтоПодарок</dataPath>
+			<field>ЭтоПодарок</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ЗначениеКатегорииСтаж</dataPath>
+			<field>ЗначениеКатегорииСтаж</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.ЗначениеКатегорииДавность</dataPath>
+			<field>ЗначениеКатегорииДавность</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.Статус</dataPath>
+			<field>Статус</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленстваПакетыУслугКлиента.КоличествоЧасовСМоментаОкончанияЧленства</dataPath>
+			<field>КоличествоЧасовСМоментаОкончанияЧленства</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество часов с момента окончания членства</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>The number of hours since the end of membership</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldFolder">
+			<dataPath>ЧленстваПакетыУслугКлиента</dataPath>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Членства пакеты услуг клиента</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Memberships clients service packages</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ЧленстваПакетыУслугИтоги.ЧленствоПакетУслуг.Контрагент КАК ЧленствоПакетУслугКонтрагент,
+	ЧленстваПакетыУслугИтоги.ЧленствоПакетУслуг.Номенклатура КАК ЧленствоПакетУслугНоменклатура,
+	ЧленстваПакетыУслугИтоги.ЧленствоПакетУслуг КАК ЧленствоПакетУслуг,
+	ЧленстваПакетыУслугИтоги.Менеджер КАК Менеджер,
+	ЧленстваПакетыУслугИтоги.ДатаПродажи КАК ДатаПродажи,
+	ЧленстваПакетыУслугИтоги.ДатаАктивации КАК ДатаАктивации,
+	ЧленстваПакетыУслугИтоги.СрокДействия КАК СрокДействия,
+	ЧленстваПакетыУслугИтоги.СтатусПродления КАК СтатусПродления,
+	ЧленстваПакетыУслугИтоги.ТипПродления КАК ТипПродления,
+	ЧленстваПакетыУслугИтоги.ДнейОстаток КАК ДнейОстаток,
+	ЧленстваПакетыУслугИтоги.КоличествоОстаток КАК КоличествоОстаток,
+	ЧленстваПакетыУслугИтоги.СуммаОстаток КАК СуммаОстаток,
+	ЧленстваПакетыУслугИтоги.КоличествоДнейЗаморозокОстаток КАК КоличествоДнейЗаморозокОстаток,
+	ЧленстваПакетыУслугИтоги.КоличествоГостевыхПосещенийОстаток КАК КоличествоГостевыхПосещенийОстаток,
+	ЧленстваПакетыУслугИтоги.Стоимость КАК Стоимость,
+	ЧленстваПакетыУслугИтоги.Оплачено КАК Оплачено,
+	ЧленстваПакетыУслугИтоги.Долг КАК Долг,
+	ЧленстваПакетыУслугИтоги.ЗапланированнаяЗадача КАК ЗапланированнаяЗадача,
+	ЧленстваПакетыУслугИтоги.ПредыдущаяЗадача КАК ПредыдущаяЗадача,
+	ЧленстваПакетыУслугИтоги.ТекущаяСделка КАК ТекущаяСделка,
+	ЧленстваПакетыУслугИтоги.ТекущийЭтапСделки КАК ТекущийЭтапСделки,
+	ЧленстваПакетыУслугИтоги.СуммаСделки КАК СуммаСделки,
+	ЧленстваПакетыУслугИтоги.ЧленствоПакетПоПорядку КАК ЧленствоПакетПоПорядку,
+	ЧленстваПакетыУслугИтоги.ПродлеваемоеЧленствоПакетУслуг КАК ПродлеваемоеЧленствоПакетУслуг,
+	ЧленстваПакетыУслугИтоги.ЭтоПодарок КАК ЭтоПодарок,
+	ЧленстваПакетыУслугИтоги.ЗначениеКатегорииСтаж КАК ЗначениеКатегорииСтаж,
+	ЧленстваПакетыУслугИтоги.ЗначениеКатегорииДавность КАК ЗначениеКатегорииДавность,
+	ЧленстваПакетыУслугИтоги.ЗначениеКатегорииЧастота КАК ЗначениеКатегорииЧастота,
+	ЧленстваПакетыУслугИтоги.Статус КАК Статус,
+	РАЗНОСТЬДАТ(ЧленстваПакетыУслугИтоги.СрокДействия, &amp;ТекущаяДата, ЧАС) КАК КоличествоЧасовСМоментаОкончанияЧленства
+ИЗ
+	РегистрСведений.ЧленстваПакетыУслугИтоги КАК ЧленстваПакетыУслугИтоги</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>СделкиЭтапыСделок</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Сделки.Сделка</dataPath>
+			<field>Сделка</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сделка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Transaction</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Сделки.ЭтапСделки</dataPath>
+			<field>ЭтапСделки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Сделки.ВидСделки</dataPath>
+			<field>ВидСделки</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид сделки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Type of transaction</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Сделки.Контрагент</dataPath>
+			<field>Контрагент</field>
+		</field>
+		<field xsi:type="DataSetFieldFolder">
+			<dataPath>Сделки</dataPath>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сделки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Transactions</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	Сделки.Ссылка КАК Сделка,
+	Сделки.ЭтапСделки КАК ЭтапСделки,
+	Сделки.ВидСделки КАК ВидСделки,
+	Сделки.Контрагент КАК Контрагент
+ИЗ
+	Справочник.Сделки КАК Сделки
+ГДЕ
+	НЕ Сделки.ПометкаУдаления
+	И Сделки.Контрагент В(&amp;ОбъектСегмента)</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>ЗанятияИПосещенияКонтрагентов</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗанятияИПосещения.СтруктурнаяЕдиницаПосещенийЗанятий</dataPath>
+			<field>СтруктурнаяЕдиницаПосещенийЗанятий</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>The structural unit of class attendance</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структурная единица посещений занятий</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗанятияИПосещения.УслугаЗанятия</dataPath>
+			<field>УслугаЗанятия</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Lesson service</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Услуга занятия</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗанятияИПосещения.Контрагент</dataPath>
+			<field>Контрагент</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗанятияИПосещения.КоличествоПосещенныхЗанятий</dataPath>
+			<field>КоличествоПосещенныхЗанятий</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Number of classes attended</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество посещенных занятий</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldFolder">
+			<dataPath>ЗанятияИПосещения</dataPath>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Classes and visits</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Занятия и посещения</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ РАЗЛИЧНЫЕ
+	ЗанятиеСоставЗанятия.Контрагент КАК Контрагент,
+	ЗанятиеСоставЗанятия.Ссылка КАК Занятие
+ПОМЕСТИТЬ ЗанятияКонтрагента
+ИЗ
+	Документ.Занятие.СоставЗанятия КАК ЗанятиеСоставЗанятия
+ГДЕ
+	ЗанятиеСоставЗанятия.СтатусПрибытия = 1
+	И ЗанятиеСоставЗанятия.Ссылка.Проведен
+	И ЗанятиеСоставЗанятия.Ссылка.СтатусЗанятия = ЗНАЧЕНИЕ(Перечисление.СтатусыЗанятия.Проведено)
+	И ЗанятиеСоставЗанятия.Контрагент В(&amp;ОбъектСегмента)
+{ГДЕ
+	ЗанятиеСоставЗанятия.Ссылка.СтруктурнаяЕдиница КАК СтруктурнаяЕдиницаПосещенийЗанятий,
+	ЗанятиеСоставЗанятия.Ссылка.Номенклатура КАК УслугаЗанятия}
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ЗаписьНаЗанятие.Контрагент,
+	ЗаписьНаЗанятие.Занятие
+ИЗ
+	Документ.ЗаписьНаЗанятие КАК ЗаписьНаЗанятие
+ГДЕ
+	ЗаписьНаЗанятие.Проведен
+	И ЗаписьНаЗанятие.СтатусПрибытия = 1
+	И ЗаписьНаЗанятие.Занятие.Проведен
+	И ЗаписьНаЗанятие.Занятие.СтатусЗанятия = ЗНАЧЕНИЕ(Перечисление.СтатусыЗанятия.Проведено)
+	И ЗаписьНаЗанятие.Контрагент В(&amp;ОбъектСегмента)
+{ГДЕ
+	ЗаписьНаЗанятие.Занятие.СтруктурнаяЕдиница КАК СтруктурнаяЕдиницаПосещенийЗанятий,
+	ЗаписьНаЗанятие.Занятие.Номенклатура КАК УслугаЗанятия}
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ЗанятияКонтрагента.Контрагент КАК Контрагент,
+	КОЛИЧЕСТВО(РАЗЛИЧНЫЕ ЗанятияКонтрагента.Занятие) КАК КоличествоЗанятий
+ПОМЕСТИТЬ втКоличествоЗанятий
+ИЗ
+	ЗанятияКонтрагента КАК ЗанятияКонтрагента
+
+СГРУППИРОВАТЬ ПО
+	ЗанятияКонтрагента.Контрагент
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	втКоличествоЗанятий.Контрагент КАК Контрагент,
+	СУММА(ЕСТЬNULL(втКоличествоЗанятий.КоличествоЗанятий, 0)) КАК КоличествоПосещенныхЗанятий
+ИЗ
+	втКоличествоЗанятий КАК втКоличествоЗанятий
+
+СГРУППИРОВАТЬ ПО
+	втКоличествоЗанятий.Контрагент</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>Посещения</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗанятияИПосещения.СтруктурнаяЕдиницаПосещенийЗанятий</dataPath>
+			<field>СтруктурнаяЕдиницаПосещенийЗанятий</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структурная единица посещений занятий</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗанятияИПосещения.Контрагент</dataPath>
+			<field>Контрагент</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗанятияИПосещения.КоличествоПосещений</dataPath>
+			<field>КоличествоПосещений</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество посещений</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ РАЗЛИЧНЫЕ
+	ДокументПосещение.Контрагент КАК Контрагент,
+	КОЛИЧЕСТВО(РАЗЛИЧНЫЕ ДокументПосещение.Ссылка) КАК КоличествоПосещений
+ПОМЕСТИТЬ втКоличествоПосещений
+ИЗ
+	Документ.Посещение КАК ДокументПосещение
+ГДЕ
+	ДокументПосещение.Проведен
+	И ДокументПосещение.Контрагент В(&amp;ОбъектСегмента)
+{ГДЕ
+	ДокументПосещение.СтруктурнаяЕдиница КАК СтруктурнаяЕдиницаПосещенийЗанятий}
+
+СГРУППИРОВАТЬ ПО
+	ДокументПосещение.Контрагент
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	втКоличествоПосещений.Контрагент КАК Контрагент,
+	СУММА(ЕСТЬNULL(втКоличествоПосещений.КоличествоПосещений, 0)) КАК КоличествоПосещений
+ИЗ
+	втКоличествоПосещений КАК втКоличествоПосещений
+
+СГРУППИРОВАТЬ ПО
+	втКоличествоПосещений.Контрагент</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>Теги</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Тег</dataPath>
+			<field>Тег</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Контрагент</dataPath>
+			<field>Контрагент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	КонтрагентыТеги.Тег КАК Тег,
+	КонтрагентыТеги.Ссылка КАК Контрагент
+ИЗ
+	Справочник.Контрагенты.Теги КАК КонтрагентыТеги
+ГДЕ
+	КонтрагентыТеги.Ссылка В(&amp;ОбъектСегмента)</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>СтатусыКонтрагентов</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Контрагент</dataPath>
+			<field>Контрагент</field>
+			<useRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</useRestriction>
+			<attributeUseRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</attributeUseRestriction>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтатусКонтрагента</dataPath>
+			<field>СтатусКонтрагента</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус клиента</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	СтатусыКонтрагентовСрезПоследних.Контрагент КАК Контрагент,
+	СтатусыКонтрагентовСрезПоследних.Статус КАК СтатусКонтрагента
+ИЗ
+	РегистрСведений.СтатусыКонтрагентов.СрезПоследних(, Контрагент В (&amp;ОбъектСегмента)) КАК СтатусыКонтрагентовСрезПоследних</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>ДокументыФизическихЛиц</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Физлицо</dataPath>
+			<field>Физлицо</field>
+			<useRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</useRestriction>
+			<attributeUseRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</attributeUseRestriction>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидДокумента</dataPath>
+			<field>ВидДокумента</field>
+			<useRestriction>
+				<condition>true</condition>
+			</useRestriction>
+			<attributeUseRestriction>
+				<condition>true</condition>
+			</attributeUseRestriction>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидУдостоверенияЛичности</dataPath>
+			<field>ВидУдостоверенияЛичности</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид удостоверения личности</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ДокументыФизическихЛицСрезПоследних.Физлицо КАК Физлицо,
+	ДокументыФизическихЛицСрезПоследних.ВидДокумента КАК ВидУдостоверенияЛичности
+ИЗ
+	РегистрСведений.ДокументыФизическихЛиц.СрезПоследних(, Физлицо В (&amp;ОбъектСегмента)) КАК ДокументыФизическихЛицСрезПоследних</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаличиеМобПриложения</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЕстьМобильноеПриложение</dataPath>
+			<field>ЕстьМобильноеПриложение</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть мобильное приложение</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Контрагент</dataPath>
+			<field>Контрагент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</title>
+			<useRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</useRestriction>
+			<attributeUseRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</attributeUseRestriction>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ РАЗЛИЧНЫЕ
+	КонтрагентыКонтактнаяИнформация.Ссылка КАК Контрагент
+ПОМЕСТИТЬ КлиентыСМобПриложением
+ИЗ
+	Справочник.Контрагенты.КонтактнаяИнформация КАК КонтрагентыКонтактнаяИнформация
+ГДЕ
+	КонтрагентыКонтактнаяИнформация.Ссылка В(&amp;ОбъектСегмента)
+	И КонтрагентыКонтактнаяИнформация.Тип = ЗНАЧЕНИЕ(Перечисление.ТипыКонтактнойИнформации.МобильноеПриложение)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ РАЗЛИЧНЫЕ
+	Контрагенты.Ссылка КАК Контрагент,
+	НЕ КлиентыСМобПриложением.Контрагент Есть Null КАК ЕстьМобильноеПриложение
+ИЗ
+	Справочник.Контрагенты КАК Контрагенты
+		ЛЕВОЕ СОЕДИНЕНИЕ КлиентыСМобПриложением КАК КлиентыСМобПриложением
+		ПО (КлиентыСМобПриложением.Контрагент = Контрагенты.Ссылка)
+ГДЕ
+	Контрагенты.Ссылка В(&amp;ОбъектСегмента)</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>ЛичныйКабинет</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЛичныйКабинет</dataPath>
+			<field>ЛичныйКабинет</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Личный кабинет</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Контрагент</dataPath>
+			<field>Контрагент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</title>
+			<useRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</useRestriction>
+			<attributeUseRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</attributeUseRestriction>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	КлючиПользователейВнешнихСистем.Объект КАК Контрагент,
+	МАКСИМУМ(КлючиПользователейВнешнихСистем.КлючКлиента) КАК КлючКлиента
+ПОМЕСТИТЬ ВременнаяТаблицаКлючиПользователейВнешнихСистем
+ИЗ
+	РегистрСведений.КлючиПользователейВнешнихСистем КАК КлючиПользователейВнешнихСистем
+ГДЕ
+	КлючиПользователейВнешнихСистем.ВнешняяСистема.ТипВнешнейСистемы = ЗНАЧЕНИЕ(Перечисление.ТипыВнешнихСистем.ВиджетРасписания)
+	И КлючиПользователейВнешнихСистем.Использовать = ИСТИНА
+	И ВЫРАЗИТЬ(КлючиПользователейВнешнихСистем.Объект КАК Справочник.Контрагенты).ТипКонтрагента = ЗНАЧЕНИЕ(Перечисление.ТипыКонтрагентов.Клиенты)
+	И НЕ КлючиПользователейВнешнихСистем.Объект.ЭтоГруппа
+	И НЕ КлючиПользователейВнешнихСистем.Объект.ПометкаУдаления
+	И КлючиПользователейВнешнихСистем.Объект В(&amp;ОбъектСегмента)
+
+СГРУППИРОВАТЬ ПО
+	КлючиПользователейВнешнихСистем.Объект
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ РАЗЛИЧНЫЕ
+	Контрагенты.Ссылка КАК Контрагент,
+	НЕ КлючиПользователейВнешнихСистем.КлючКлиента ЕСТЬ NULL КАК ЛичныйКабинет
+ИЗ
+	Справочник.Контрагенты КАК Контрагенты
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.КлючиПользователейВнешнихСистем КАК КлючиПользователейВнешнихСистем
+		ПО (КлючиПользователейВнешнихСистем.Объект = Контрагенты.Ссылка)
+ГДЕ
+	Контрагенты.Ссылка В(&amp;ОбъектСегмента)</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>Интересы</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Интерес</dataPath>
+			<field>Интерес</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Контрагент</dataPath>
+			<field>Контрагент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</title>
+			<useRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</useRestriction>
+			<attributeUseRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</attributeUseRestriction>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ РАЗЛИЧНЫЕ
+	КонтрагентыИнтересы.Ссылка КАК Контрагент,
+	КонтрагентыИнтересы.Интерес КАК Интерес
+ИЗ
+	Справочник.Контрагенты.Интересы КАК КонтрагентыИнтересы
+ГДЕ
+	КонтрагентыИнтересы.Ссылка В(&amp;ОбъектСегмента)</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>ВладельцыЧПУ</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧленствоПакетУслуг</dataPath>
+			<field>ЧленствоПакетУслуг</field>
+			<useRestriction>
+				<condition>true</condition>
+			</useRestriction>
+			<attributeUseRestriction>
+				<condition>true</condition>
+			</attributeUseRestriction>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВладельцыЧПУ.Контрагент</dataPath>
+			<field>Контрагент</field>
+			<useRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</useRestriction>
+			<attributeUseRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</attributeUseRestriction>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВладелецСегментаНоменклатурыЧПУ</dataPath>
+			<field>ВладелецСегментаНоменклатурыЧПУ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>_ Владелец сегмента номенклатуры ЧПУ</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+			<valueType>
+				<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.СегментыНоменклатуры</v8:Type>
+			</valueType>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ                  
+	СтатусыЧленствПакетовУслугСрезПоследних.ЧленствоПакетУслуг КАК ЧленствоПакетУслуг
+ПОМЕСТИТЬ ВТ_ЗакрытыеЧПУ
+ИЗ
+	РегистрСведений.СтатусыЧленствПакетовУслуг.СрезПоследних КАК СтатусыЧленствПакетовУслугСрезПоследних
+ГДЕ
+	СтатусыЧленствПакетовУслугСрезПоследних.Статус = ЗНАЧЕНИЕ(Перечисление.СтатусыЧленствПакетовУслуг.Закрыт)
+	
+ОБЪЕДИНИТЬ   
+
+ВЫБРАТЬ
+	ЧленстваПакетыУслугИтоги.ЧленствоПакетУслуг
+ИЗ
+	РегистрСведений.ЧленстваПакетыУслугИтоги КАК ЧленстваПакетыУслугИтоги
+ГДЕ
+	ЧленстваПакетыУслугИтоги.ЧленствоПакетУслуг.СоДоступ
+	И ЧленстваПакетыУслугИтоги.Статус = ЗНАЧЕНИЕ(Перечисление.СтатусыЧленствПакетовУслуг.Закрыт)
+	
+ОБЪЕДИНИТЬ
+
+ВЫБРАТЬ
+	ЧленствоПакетУслуг.Ссылка
+ИЗ
+	Документ.ЧленствоПакетУслуг КАК ЧленствоПакетУслуг
+ГДЕ
+	ЧленствоПакетУслуг.СоДоступ
+	И ЧленствоПакетУслуг.СоДоступТекущийСтатус = ЗНАЧЕНИЕ(Перечисление.СтатусыЧленствПакетовУслуг.Закрыт)
+	
+	
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ЧленствоПакетУслугДок.Ссылка КАК Ссылка,
+	СоставСегментов.Сегмент КАК Сегмент
+ПОМЕСТИТЬ ВТ_ЧПУ
+ИЗ
+	Документ.ЧленствоПакетУслуг КАК ЧленствоПакетУслугДок
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрСведений.СоставСегментов КАК СоставСегментов
+		ПО ЧленствоПакетУслугДок.Номенклатура = СоставСегментов.ОбъектСегмента
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ЗакрытыеЧПУ КАК ВТ_ЗакрытыеЧПУ
+		ПО ЧленствоПакетУслугДок.Ссылка = ВТ_ЗакрытыеЧПУ.ЧленствоПакетУслуг
+ГДЕ
+	ЧленствоПакетУслугДок.ТипЧленстваПакетаУслуг = ЗНАЧЕНИЕ(перечисление.ТипыНоменклатуры.АбонементЧленство)
+	И ВТ_ЗакрытыеЧПУ.ЧленствоПакетУслуг ЕСТЬ NULL
+	И ЧленствоПакетУслугДок.Проведен
+	И НЕ ЧленствоПакетУслугДок.ПометкаУдаления
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ЧленствоПакетУслуг.Контрагент КАК Контрагент,
+	ВТ_ЧПУ.Сегмент КАК ВладелецСегментаНоменклатурыЧПУ
+ИЗ
+	ВТ_ЧПУ КАК ВТ_ЧПУ
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Документ.ЧленствоПакетУслуг КАК ЧленствоПакетУслуг
+		ПО (ВТ_ЧПУ.Ссылка = ЧленствоПакетУслуг.Ссылка)
+
+ОБЪЕДИНИТЬ
+
+ВЫБРАТЬ
+	ЧленствоПакетУслугДополнительныеВладельцы.Контрагент,
+	ВТ_ЧПУ.Сегмент
+ИЗ
+	Документ.ЧленствоПакетУслуг.ДополнительныеВладельцы КАК ЧленствоПакетУслугДополнительныеВладельцы
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_ЧПУ КАК ВТ_ЧПУ
+		ПО (ЧленствоПакетУслугДополнительныеВладельцы.Ссылка = ВТ_ЧПУ.Ссылка)</query>
+	</dataSet>
+	<dataSetLink>
+		<sourceDataSet>СписокСегмента</sourceDataSet>
+		<destinationDataSet>ЧленстваПакетыУслугИтоги</destinationDataSet>
+		<sourceExpression>ОбъектСегмента</sourceExpression>
+		<destinationExpression>ЧленстваПакетыУслугКлиента.Контрагент</destinationExpression>
+		<required>false</required>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>СписокСегмента</sourceDataSet>
+		<destinationDataSet>СделкиЭтапыСделок</destinationDataSet>
+		<sourceExpression>ОбъектСегмента</sourceExpression>
+		<destinationExpression>Сделки.Контрагент</destinationExpression>
+		<parameter>ОбъектСегмента</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+		<required>false</required>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>СписокСегмента</sourceDataSet>
+		<destinationDataSet>ЗанятияИПосещенияКонтрагентов</destinationDataSet>
+		<sourceExpression>ОбъектСегмента</sourceExpression>
+		<destinationExpression>ЗанятияИПосещения.Контрагент</destinationExpression>
+		<parameter>ОбъектСегмента</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+		<required>false</required>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>СписокСегмента</sourceDataSet>
+		<destinationDataSet>Посещения</destinationDataSet>
+		<sourceExpression>ОбъектСегмента</sourceExpression>
+		<destinationExpression>ЗанятияИПосещения.Контрагент</destinationExpression>
+		<parameter>ОбъектСегмента</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+		<required>false</required>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>СписокСегмента</sourceDataSet>
+		<destinationDataSet>Теги</destinationDataSet>
+		<sourceExpression>ОбъектСегмента</sourceExpression>
+		<destinationExpression>Контрагент</destinationExpression>
+		<parameter>ОбъектСегмента</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+		<required>false</required>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>СписокСегмента</sourceDataSet>
+		<destinationDataSet>СтатусыКонтрагентов</destinationDataSet>
+		<sourceExpression>ОбъектСегмента</sourceExpression>
+		<destinationExpression>Контрагент</destinationExpression>
+		<parameter>ОбъектСегмента</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+		<required>false</required>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>СписокСегмента</sourceDataSet>
+		<destinationDataSet>ДокументыФизическихЛиц</destinationDataSet>
+		<sourceExpression>ОбъектСегмента</sourceExpression>
+		<destinationExpression>Физлицо</destinationExpression>
+		<parameter>ОбъектСегмента</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+		<required>false</required>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>СписокСегмента</sourceDataSet>
+		<destinationDataSet>НаличиеМобПриложения</destinationDataSet>
+		<sourceExpression>ОбъектСегмента</sourceExpression>
+		<destinationExpression>Контрагент</destinationExpression>
+		<parameter>ОбъектСегмента</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+		<required>false</required>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>СписокСегмента</sourceDataSet>
+		<destinationDataSet>ЛичныйКабинет</destinationDataSet>
+		<sourceExpression>ОбъектСегмента</sourceExpression>
+		<destinationExpression>Контрагент</destinationExpression>
+		<parameter>ОбъектСегмента</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+		<required>false</required>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>СписокСегмента</sourceDataSet>
+		<destinationDataSet>Интересы</destinationDataSet>
+		<sourceExpression>ОбъектСегмента</sourceExpression>
+		<destinationExpression>Контрагент</destinationExpression>
+		<parameter>ОбъектСегмента</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+		<required>false</required>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>СписокСегмента</sourceDataSet>
+		<destinationDataSet>ВладельцыЧПУ</destinationDataSet>
+		<sourceExpression>ОбъектСегмента</sourceExpression>
+		<destinationExpression>ВладельцыЧПУ.Контрагент</destinationExpression>
+	</dataSetLink>
+	<calculatedField>
+		<dataPath>Номер</dataPath>
+		<expression>ВЫБОР КОГДА  ОбъектСегмента.ЭтоГруппа = ЛОЖЬ ТОГДА НомерПоПорядкуВГруппировке() КОНЕЦ</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Номер</v8:content>
+			</v8:item>
+		</title>
+	</calculatedField>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+			<v8:item>
+				<v8:lang>en</v8:lang>
+				<v8:content>Period</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>СтруктурнаяЕдиница</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Структурная единица</v8:content>
+			</v8:item>
+			<v8:item>
+				<v8:lang>en</v8:lang>
+				<v8:content>Structural unit</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.СтруктурныеЕдиницы</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>true</useRestriction>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>ТекущаяДата</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Текущая дата</v8:content>
+			</v8:item>
+			<v8:item>
+				<v8:lang>en</v8:lang>
+				<v8:content>Current date</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>ТекущаяДата()</expression>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>ОбъектСегмента</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Объект сегмента</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Контрагенты</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>true</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>Номенклатура_ЧПУ_Исключить4</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Ном-раЧПУ - для исключения</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Номенклатура</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+		<inputParameters>
+			<dcscor:item>
+				<dcscor:parameter>ВыборГруппИЭлементов</dcscor:parameter>
+				<dcscor:value xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise" xsi:type="d5p1:FoldersAndItemsUse">Items</dcscor:value>
+			</dcscor:item>
+		</inputParameters>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>Статус_ЧПУ_Исключить4</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Статус ЧПУ - для исключения</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:EnumRef.СтатусыЧленствПакетовУслуг</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+		<use>Always</use>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОбъектСегмента</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОбъектСегмента.ДатаРегистрации</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОбъектСегмента.ДатаРожденияКлиента</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОбъектСегмента.ПолКлиента</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Номенклатура_ЧПУ_Исключить4</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Статус_ЧПУ_Исключить4</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ОбъектСегмента.ЭтоГруппа</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ОбъектСегмента.Наименование</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:conditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ОбъектСегмента</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter/>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">web:DarkBlue</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>Шрифт</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Font" ref="sys:DefaultGUIFont" bold="false" italic="false" underline="true" strikeout="false" kind="WindowsFont"/>
+						</dcscor:item>
+					</dcsset:appearance>
+					<dcsset:useInHierarchicalGroup>DontUse</dcsset:useInHierarchicalGroup>
+					<dcsset:useInOverall>DontUse</dcsset:useInOverall>
+					<dcsset:useInFieldsHeader>DontUse</dcsset:useInFieldsHeader>
+					<dcsset:useInHeader>DontUse</dcsset:useInHeader>
+					<dcsset:useInParameters>DontUse</dcsset:useInParameters>
+					<dcsset:useInFilter>DontUse</dcsset:useInFilter>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ОбъектСегмента</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter/>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>МаксимальнаяШирина</dcscor:parameter>
+							<dcscor:value xsi:type="xs:decimal">20</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>РасположениеРеквизитов</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionAttributesPlacement">Separately</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьПараметрыДанных</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>ОбъектСегмента</dcsset:field>
+						<dcsset:groupType>Hierarchy</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Номер</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						<dcsset:placement>SpecialColumn</dcsset:placement>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+	<settingsVariant>
+		<dcsset:name>Список</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Список</v8:content>
+			</v8:item>
+			<v8:item>
+				<v8:lang>en</v8:lang>
+				<v8:content>List</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОбъектСегмента</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

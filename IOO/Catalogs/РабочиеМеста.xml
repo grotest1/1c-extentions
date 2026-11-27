@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="5e805fbb-bbda-4be1-a9c1-667659dd7f57">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.РабочиеМеста" category="Object">
+				<xr:TypeId>0038f0bf-bcbb-4866-bea1-03cef463f804</xr:TypeId>
+				<xr:ValueId>2216573c-1b79-48ad-8cab-db8a7164f5c4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.РабочиеМеста" category="Ref">
+				<xr:TypeId>0cff0f00-1e61-4be2-b435-b3dcb7149e6c</xr:TypeId>
+				<xr:ValueId>3687302f-18eb-40ec-b2e8-a44e2cf1f10f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.РабочиеМеста" category="Selection">
+				<xr:TypeId>275a9315-e392-4301-aa90-56f3035eb094</xr:TypeId>
+				<xr:ValueId>621aea30-5304-4294-9349-79082d606cae</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.РабочиеМеста" category="List">
+				<xr:TypeId>c5f342fd-4d92-4a9c-9816-929de63fa162</xr:TypeId>
+				<xr:ValueId>4f51e653-614f-437b-8f0e-b4a6ec6c9a94</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.РабочиеМеста" category="Manager">
+				<xr:TypeId>9fceae11-847c-46c0-bd95-ce441c16f33a</xr:TypeId>
+				<xr:ValueId>c1401b3d-8ca4-4cf7-b4a7-fa0294385a24</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РабочиеМеста</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>03039016-c065-4c14-aeca-0ac9d11b34b9</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

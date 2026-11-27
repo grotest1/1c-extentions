@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="f7da6907-d10c-4d65-8186-755aeec7eef1">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ЖурналСообщений" category="Record">
+				<xr:TypeId>e6cd9f21-d1ea-4925-91a4-c96795de903b</xr:TypeId>
+				<xr:ValueId>c234f2f3-79fd-44cf-97d3-31ed3a9bf8db</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ЖурналСообщений" category="Manager">
+				<xr:TypeId>5b66bce6-6c74-48fe-aa11-eaab3ea2339f</xr:TypeId>
+				<xr:ValueId>5483faf5-f7bc-4a09-8336-7101d98ac157</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ЖурналСообщений" category="Selection">
+				<xr:TypeId>9c81765d-9f27-4c14-9004-1458ebe48b1a</xr:TypeId>
+				<xr:ValueId>1b952617-7292-4b35-9e3e-240d62285236</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ЖурналСообщений" category="List">
+				<xr:TypeId>8ef72239-f7f2-4c69-b967-b7251f5d3280</xr:TypeId>
+				<xr:ValueId>81d37965-0775-438d-adc3-e934bebbd5d5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ЖурналСообщений" category="RecordSet">
+				<xr:TypeId>928d0055-2f22-4005-85bb-51083169dc04</xr:TypeId>
+				<xr:ValueId>5de1a0ee-2700-493b-8e54-a34e580b29e1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ЖурналСообщений" category="RecordKey">
+				<xr:TypeId>0c51f256-81f4-4047-a9cc-1147dc6179ec</xr:TypeId>
+				<xr:ValueId>2a070f00-fd74-438d-801d-fa0e35a8bc03</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ЖурналСообщений" category="RecordManager">
+				<xr:TypeId>2bc11381-7849-4306-8ce6-2809a919d528</xr:TypeId>
+				<xr:ValueId>49c7b54f-b4a2-4e8d-9051-b3ec1ab13832</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>RecordSetModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЖурналСообщений</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>aa3348fa-1f95-4f11-b885-34dd38e6f549</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Second</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

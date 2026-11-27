@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<DocumentJournal uuid="c3af42b0-a2b2-4cbb-85b3-7809939e1299">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentJournalSelection.ДокументыПоКлиенту" category="Selection">
+				<xr:TypeId>845da662-0240-4c7f-a150-500b9ac85060</xr:TypeId>
+				<xr:ValueId>119565d8-8e8b-4996-8755-ce6410171f52</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentJournalList.ДокументыПоКлиенту" category="List">
+				<xr:TypeId>83dd3beb-5fbd-42c3-9a87-d6d9ce58cea0</xr:TypeId>
+				<xr:ValueId>0d89b593-bee9-432e-8ab6-4484f82f69dd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentJournalManager.ДокументыПоКлиенту" category="Manager">
+				<xr:TypeId>c064b659-f5f7-4271-8e40-5b1945ae53c7</xr:TypeId>
+				<xr:ValueId>22964b4c-2f05-4f80-b31a-5981fbd57adf</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ДокументыПоКлиенту</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>eb930065-6cf3-42b4-acf1-b1af81786e1a</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Command uuid="5261b3b4-e93e-409b-9133-9211a6e35e03">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументыПоКлиенту</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fb6411ad-62c4-4298-985e-03d1708f6382</ExtendedConfigurationObject>
+					<Group>FormNavigationPanelGoTo</Group>
+				</Properties>
+			</Command>
+		</ChildObjects>
+	</DocumentJournal>
+</MetaDataObject>

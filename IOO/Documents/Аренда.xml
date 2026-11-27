@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="489ea634-5d8b-41c2-86be-8dc3be98a0ed">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.Аренда" category="Object">
+				<xr:TypeId>39ef82c6-f679-4fd1-9099-045db2adfd61</xr:TypeId>
+				<xr:ValueId>db562fd1-bfe8-4c6d-b441-527dc688cf6e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.Аренда" category="Ref">
+				<xr:TypeId>14d80052-8f45-471d-b926-fa52dc3f7e28</xr:TypeId>
+				<xr:ValueId>fb2a69e5-d5bc-4ab4-9629-a30330b06347</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.Аренда" category="Selection">
+				<xr:TypeId>ad9ea0c5-53fb-44ac-a7ae-8f982480fbeb</xr:TypeId>
+				<xr:ValueId>e7fb3288-f938-4cbb-8fc6-9ab1e3b1a1f8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.Аренда" category="List">
+				<xr:TypeId>a1749f05-f6df-401c-8c78-6d42e407c5f0</xr:TypeId>
+				<xr:ValueId>98e55d56-1257-41de-958c-d43928c0c1c1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.Аренда" category="Manager">
+				<xr:TypeId>11befc3d-0067-40b3-9551-a0c3e91fe352</xr:TypeId>
+				<xr:ValueId>c9edb302-c09a-49a9-8bed-df36880dcc69</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Аренда</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>cf21a8b0-c8a5-4c00-96d9-614aa9a30291</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="a587bf46-6faa-4295-a405-0bd00873a958">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Основание</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>25d214d8-7b6d-4a4b-922d-33d449391965</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

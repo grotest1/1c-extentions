@@ -1,0 +1,2178 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalSpacing>Half</VerticalSpacing>
+	<HorizontalAlign>Center</HorizontalAlign>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Center</HorizontalAlign>
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ИзменитьКарта" id="191">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<Width>10</Width>
+				<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+				<CommandName>0</CommandName>
+				<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+				<Title>
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>Save</v8:content>
+					</v8:item>
+				</Title>
+				<ShapeRepresentation>None</ShapeRepresentation>
+				<ExtendedTooltip name="ИзменитьКартаРасширеннаяПодсказка" id="192"/>
+			</Button>
+			<Button name="Записать" id="256">
+				<Type>CommandBarButton</Type>
+				<CommandName>0</CommandName>
+				<ShapeRepresentation>None</ShapeRepresentation>
+				<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+				<ExtendedTooltip name="ЗаписатьРасширеннаяПодсказка" id="257"/>
+			</Button>
+			<Button name="УдалитьКарта" id="187">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<Width>7</Width>
+				<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+				<CommandName>0</CommandName>
+				<TextColor>style:SpecialTextColor</TextColor>
+				<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+				<Picture>
+					<xr:Ref>CommonPicture.КредитнаяКартаУдалить</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Удалить</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>Delete</v8:content>
+					</v8:item>
+				</Title>
+				<ShapeRepresentation>None</ShapeRepresentation>
+				<ExtendedTooltip name="УдалитьКартаРасширеннаяПодсказка" id="188"/>
+			</Button>
+			<Button name="ИсторияОбъекта" id="241">
+				<Type>CommandBarButton</Type>
+				<Representation>Picture</Representation>
+				<CommandName>0</CommandName>
+				<Picture>
+					<xr:Ref>CommonPicture.ИсторияОбъекта</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<ShapeRepresentation>None</ShapeRepresentation>
+				<ExtendedTooltip name="ИсторияОбъектаРасширеннаяПодсказка" id="242"/>
+			</Button>
+			<ButtonGroup name="ГруппаКомандыФормы" id="279">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа команды формы</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Форма группа команды формы</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ExtendedTooltip name="ГруппаКомандыФормыРасширеннаяПодсказка" id="280"/>
+				<ChildItems>
+					<Button name="ФормаКнопкаПоказатьВСписке" id="281">
+						<Type>CommandBarButton</Type>
+						<CommandName>0</CommandName>
+						<ExtendedTooltip name="ФормаКнопкаПоказатьВСпискеРасширеннаяПодсказка" id="282"/>
+					</Button>
+					<Button name="ФормаКнопкаСкопировать" id="283">
+						<Type>CommandBarButton</Type>
+						<CommandName>0</CommandName>
+						<ExtendedTooltip name="ФормаКнопкаСкопироватьРасширеннаяПодсказка" id="284"/>
+					</Button>
+				</ChildItems>
+			</ButtonGroup>
+			<ButtonGroup name="ГруппаКнопкиФормы" id="285">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа кнопки формы</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Еще возможности</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Width>4</Width>
+				<ExtendedTooltip name="ГруппаКнопкиФормыРасширеннаяПодсказка" id="287"/>
+				<ChildItems>
+					<Button name="Удалить" id="239">
+						<Type>CommandBarButton</Type>
+						<Representation>Picture</Representation>
+						<CommandName>0</CommandName>
+						<Picture>
+							<xr:Ref>CommonPicture.ВКорзину</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Удалить</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Delete</v8:content>
+							</v8:item>
+						</Title>
+						<ShapeRepresentation>None</ShapeRepresentation>
+						<PictureLocation>Left</PictureLocation>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="УдалитьРасширеннаяПодсказка" id="240"/>
+					</Button>
+				</ChildItems>
+			</ButtonGroup>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer" callType="After">СигурСоДоступ_ПриСозданииНаСервереПосле</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="ДекорацияПредупреждениеСогласиеПД" id="267">
+			<Width>26</Width>
+			<Height>4</Height>
+			<TextColor>style:SpecialTextColor</TextColor>
+			<Font ref="style:NormalTextFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>У владельца карты отсутствует активное согласие на обработку персональных данных</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ДекорацияПредупреждениеСогласиеПДКонтекстноеМеню" id="268"/>
+			<ExtendedTooltip name="ДекорацияПредупреждениеСогласиеПДРасширеннаяПодсказка" id="269"/>
+		</LabelDecoration>
+		<UsualGroup name="ГруппаВыравнивание" id="94">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа выравнивание</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group alignment</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа выравнивание</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group alignment</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<VerticalSpacing>Single</VerticalSpacing>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаВыравниваниеРасширеннаяПодсказка" id="95"/>
+			<ChildItems>
+				<CommandBar name="ГруппаКоманднаяПанель" id="127">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа командная панель</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа командная панель</v8:content>
+						</v8:item>
+					</ToolTip>
+					<HorizontalStretch>false</HorizontalStretch>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<ExtendedTooltip name="ГруппаКоманднаяПанельРасширеннаяПодсказка" id="128"/>
+					<ChildItems>
+						<ButtonGroup name="ФормаГруппаКомандыФормы" id="113">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Форма группа команды формы</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Form group commands forms</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Форма группа команды формы</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Form group commands forms</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ФормаГруппаКомандыФормыРасширеннаяПодсказка" id="114"/>
+							<ChildItems>
+								<Button name="СгенерироватьКод" id="24">
+									<Type>CommandBarButton</Type>
+									<Visible>false</Visible>
+									<Representation>PictureAndText</Representation>
+									<CommandName>0</CommandName>
+									<ExtendedTooltip name="СгенерироватьКодРасширеннаяПодсказка" id="43"/>
+								</Button>
+								<Popup name="ФормаГруппаПечатьКарты" id="36">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Печать карты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Cards printing</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Форма группа печать карты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Form group print cards</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Picture>
+										<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Representation>Picture</Representation>
+									<ExtendedTooltip name="ФормаГруппаПечатьКартыРасширеннаяПодсказка" id="44"/>
+									<ChildItems>
+										<Button name="ПечатьКарты" id="26">
+											<Type>CommandBarButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<BackColor>#FFFFFF</BackColor>
+											<Picture>
+												<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Печать</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Print</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="ПечатьКартыРасширеннаяПодсказка" id="45"/>
+										</Button>
+										<Button name="ФормаНастройкаШаблонаПечатнойКарты" id="37">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<BackColor>#FFFFFF</BackColor>
+											<Picture>
+												<xr:Ref>CommonPicture.ШаблонТекстоваяКарточка</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Шаблон карты</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Template cards</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="ФормаНастройкаШаблонаПечатнойКартыРасширеннаяПодсказка" id="46"/>
+										</Button>
+										<Button name="ФормаОтправить" id="122">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<BackColor>#FFFFFF</BackColor>
+											<ExtendedTooltip name="ФормаОтправитьРасширеннаяПодсказка" id="123"/>
+										</Button>
+									</ChildItems>
+								</Popup>
+							</ChildItems>
+						</ButtonGroup>
+					</ChildItems>
+				</CommandBar>
+				<UsualGroup name="ГруппаСостояниеОбъекта" id="117">
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Состояние объекта</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Object state</v8:content>
+						</v8:item>
+					</ToolTip>
+					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСостояниеОбъектаРасширеннаяПодсказка" id="118"/>
+					<ChildItems>
+						<LabelDecoration name="СостояниеОбъекта" id="119">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>26</MaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Font ref="style:РазделВариантовОтчетовШрифт" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<HorizontalAlign>Center</HorizontalAlign>
+							<ContextMenu name="СостояниеОбъектаКонтекстноеМеню" id="120"/>
+							<ExtendedTooltip name="СостояниеОбъектаРасширеннаяПодсказка" id="121"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаНовыйИнтерфейс" id="143">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+					</Title>
+					<TitleTextColor>#FFFFFF</TitleTextColor>
+					<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Group additional data popup</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<VerticalSpacing>Single</VerticalSpacing>
+					<HorizontalAlign>Left</HorizontalAlign>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ExtendedTooltip name="ГруппаНовыйИнтерфейсРасширеннаяПодсказка" id="144"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаВидКарты" id="153">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа вид карты</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа вид карты</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<HorizontalSpacing>Half</HorizontalSpacing>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаВидКартыРасширеннаяПодсказка" id="154"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаТипКарты" id="233">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа тип карты</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа тип карты</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаТипКартыРасширеннаяПодсказка" id="234"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияКартинка" id="155">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Электронная</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Electronic</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Электронная</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Electronic</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="ДекорацияКартинкаКонтекстноеМеню" id="156"/>
+											<ExtendedTooltip name="ДекорацияКартинкаРасширеннаяПодсказка" id="157"/>
+										</PictureDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаСсылкаНаКарту" id="222">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа ссылка на карту</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа ссылка на карту</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Height>3</Height>
+									<Group>Vertical</Group>
+									<HorizontalSpacing>Half</HorizontalSpacing>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаСсылкаНаКартуРасширеннаяПодсказка" id="223"/>
+									<ChildItems>
+										<InputField name="КартаСсылкаНаУстановку" id="224">
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Card number</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>None</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Card number</v8:content>
+												</v8:item>
+											</ToolTip>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>17</MaxWidth>
+											<InputHint>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ссылка на установку карты</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Card number</v8:content>
+												</v8:item>
+											</InputHint>
+											<ContextMenu name="КартаСсылкаНаУстановкуКонтекстноеМеню" id="225"/>
+											<ExtendedTooltip name="КартаСсылкаНаУстановкуРасширеннаяПодсказка" id="226"/>
+										</InputField>
+										<Button name="ОтправитьСсылку" id="231">
+											<Type>UsualButton</Type>
+											<Representation>PictureAndText</Representation>
+											<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.Поделиться16</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Отправить</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Send</v8:content>
+												</v8:item>
+											</Title>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<ExtendedTooltip name="ОтправитьСсылкуРасширеннаяПодсказка" id="232"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаКнопки" id="227">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа кнопки</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа кнопки</v8:content>
+										</v8:item>
+									</ToolTip>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКнопкиРасширеннаяПодсказка" id="228"/>
+									<ChildItems>
+										<Button name="КнопкаПечать" id="229">
+											<Type>UsualButton</Type>
+											<Visible>false</Visible>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<BackColor>#FFFFFF</BackColor>
+											<Picture>
+												<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Печать</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Print</v8:content>
+												</v8:item>
+											</Title>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<ExtendedTooltip name="КнопкаПечатьРасширеннаяПодсказка" id="230"/>
+										</Button>
+										<Button name="ШаблонКарты" id="235">
+											<Type>UsualButton</Type>
+											<Visible>false</Visible>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<BackColor>#FFFFFF</BackColor>
+											<Picture>
+												<xr:Ref>CommonPicture.ШаблонТекстоваяКарточка</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Шаблон карты</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Сard template</v8:content>
+												</v8:item>
+											</Title>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<ExtendedTooltip name="ШаблонКартыРасширеннаяПодсказка" id="236"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="КартаКодКарты" id="165">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Заводской номер карты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Card factory number </v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>None</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Заводской номер карты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Card factory number </v8:content>
+								</v8:item>
+							</ToolTip>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>25</MaxWidth>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Заводской номер карты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Card factory number </v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="КартаКодКартыКонтекстноеМеню" id="166"/>
+							<ExtendedTooltip name="КартаКодКартыРасширеннаяПодсказка" id="167"/>
+						</InputField>
+						<InputField name="КартаВнутреннийКодКарты" id="168">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Номер карты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Card number</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>None</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Номер карты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Card number</v8:content>
+								</v8:item>
+							</ToolTip>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>25</MaxWidth>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Номер карты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Card number</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="КартаВнутреннийКодКартыКонтекстноеМеню" id="169"/>
+							<ExtendedTooltip name="КартаВнутреннийКодКартыРасширеннаяПодсказка" id="170"/>
+						</InputField>
+						<InputField name="КодБиометрии" id="193">
+							<Visible>false</Visible>
+							<TitleLocation>None</TitleLocation>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>25</MaxWidth>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Код биометрии pocketkey</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Pocketkey biometrics code</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="КодБиометрииКонтекстноеМеню" id="194"/>
+							<ExtendedTooltip name="КодБиометрииРасширеннаяПодсказка" id="195"/>
+						</InputField>
+						<InputField name="КартаТипКода" id="171">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Тип карты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Type of card</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>None</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Тип карты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Type of card</v8:content>
+								</v8:item>
+							</ToolTip>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>25</MaxWidth>
+							<ListChoiceMode>true</ListChoiceMode>
+							<ChoiceList>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation/>
+										<Value xsi:type="xr:DesignTimeRef">Enum.ВидыКарт.EnumValue.Магнитная</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation/>
+										<Value xsi:type="xr:DesignTimeRef">Enum.ВидыКарт.EnumValue.Штриховая</Value>
+									</xr:Value>
+								</xr:Item>
+							</ChoiceList>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Тип карты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Type of card</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="КартаТипКодаКонтекстноеМеню" id="172"/>
+							<ExtendedTooltip name="КартаТипКодаРасширеннаяПодсказка" id="173"/>
+						</InputField>
+						<InputField name="КартаВидКарты" id="174">
+							<TitleLocation>None</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вид карты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Kind of card</v8:content>
+								</v8:item>
+							</ToolTip>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>25</MaxWidth>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вид карты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Kind of card</v8:content>
+								</v8:item>
+							</InputHint>
+							<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+							<ContextMenu name="КартаВидКартыКонтекстноеМеню" id="175"/>
+							<ExtendedTooltip name="КартаВидКартыРасширеннаяПодсказка" id="176"/>
+						</InputField>
+						<CheckBoxField name="КартаСопровождающего" id="258">
+							<Visible>false</Visible>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Switcher</CheckBoxType>
+							<ContextMenu name="КартаСопровождающегоКонтекстноеМеню" id="259"/>
+							<ExtendedTooltip name="КартаСопровождающегоРасширеннаяПодсказка" id="260"/>
+						</CheckBoxField>
+						<CheckBoxField name="ПарковачнаяКарта" id="261">
+							<Visible>false</Visible>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Switcher</CheckBoxType>
+							<ContextMenu name="ПарковачнаяКартаКонтекстноеМеню" id="262"/>
+							<ExtendedTooltip name="ПарковачнаяКартаРасширеннаяПодсказка" id="263"/>
+						</CheckBoxField>
+						<UsualGroup name="ГруппаУдаленияКарты" id="247">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа удаления карты</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Состояние объекта</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Object state</v8:content>
+								</v8:item>
+							</ToolTip>
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<BackColor>#FFB6C1</BackColor>
+							<ExtendedTooltip name="ГруппаУдаленияКартыРасширеннаяПодсказка" id="248"/>
+							<ChildItems>
+								<LabelDecoration name="КартаУдалена" id="249">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MaxWidth>26</MaxWidth>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Font ref="style:РазделВариантовОтчетовШрифт" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Удалена в личном кабинете</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Deleted in your personal account</v8:content>
+										</v8:item>
+									</Title>
+									<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<ContextMenu name="КартаУдаленаКонтекстноеМеню" id="250"/>
+									<ExtendedTooltip name="КартаУдаленаРасширеннаяПодсказка" id="251"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<CheckBoxField name="КартаЗаблокирована" id="177">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Заблокирована</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Blocked</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Switcher</CheckBoxType>
+							<EditFormat>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>БЛ=O; БИ=I</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>BF=O; BT=I</v8:content>
+								</v8:item>
+							</EditFormat>
+							<ItemWidth>5</ItemWidth>
+							<ContextMenu name="КартаЗаблокированаКонтекстноеМеню" id="178"/>
+							<ExtendedTooltip name="КартаЗаблокированаРасширеннаяПодсказка" id="179"/>
+							<Events>
+								<Event name="OnChange" callType="After">СигурСоДоступ_КартаЗаблокированаПриИзмененииПосле</Event>
+							</Events>
+						</CheckBoxField>
+						<LabelDecoration name="ДекорацияБлокировкаМягкаяБиометрия" id="264">
+							<TextColor>style:NegativeTextColor</TextColor>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Карта заблокированна охранником.</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияБлокировкаМягкаяБиометрияКонтекстноеМеню" id="265"/>
+							<ExtendedTooltip name="ДекорацияБлокировкаМягкаяБиометрияРасширеннаяПодсказка" id="266"/>
+						</LabelDecoration>
+						<CheckBoxField name="ПризнакУстановки" id="180">
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Установлена</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Installed</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Switcher</CheckBoxType>
+							<EditFormat>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>БЛ=O; БИ=I</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>BF=O; BT=I</v8:content>
+								</v8:item>
+							</EditFormat>
+							<ItemWidth>5</ItemWidth>
+							<ContextMenu name="ПризнакУстановкиКонтекстноеМеню" id="181"/>
+							<ExtendedTooltip name="ПризнакУстановкиРасширеннаяПодсказка" id="182"/>
+						</CheckBoxField>
+						<UsualGroup name="ГруппаДополнительно" id="196">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дополнительно</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Group additionally</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Group additionally</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Picture</ControlRepresentation>
+							<Representation>NormalSeparation</Representation>
+							<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="197"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаКодДатаСаздания" id="220">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа код дата саздания</v8:content>
+										</v8:item>
+									</Title>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКодДатаСазданияРасширеннаяПодсказка" id="221"/>
+									<ChildItems>
+										<InputField name="ДатаОткытия" id="203">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Дата открытия</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Opening date</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>None</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Дата открытия</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Opening date</v8:content>
+												</v8:item>
+											</ToolTip>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>14</MaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ContextMenu name="ДатаОткытияКонтекстноеМеню" id="204"/>
+											<ExtendedTooltip name="ДатаОткытияРасширеннаяПодсказка" id="205"/>
+										</InputField>
+										<InputField name="Код" id="217">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Код</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Code</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>None</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Код</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Code</v8:content>
+												</v8:item>
+											</ToolTip>
+											<MaxWidth>17</MaxWidth>
+											<InputHint>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Код</v8:content>
+												</v8:item>
+											</InputHint>
+											<ContextMenu name="КодКонтекстноеМеню" id="218"/>
+											<ExtendedTooltip name="КодРасширеннаяПодсказка" id="219"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<InputField name="Наименование" id="206">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Наименование</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Name</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>None</TitleLocation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MaxWidth>25</MaxWidth>
+									<ChoiceButton>true</ChoiceButton>
+									<ChoiceListButton>true</ChoiceListButton>
+									<InputHint>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Наименование</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Name</v8:content>
+										</v8:item>
+									</InputHint>
+									<ContextMenu name="НаименованиеКонтекстноеМеню" id="207"/>
+									<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="208"/>
+								</InputField>
+								<UsualGroup name="ГруппаВладелец" id="209">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа владелец</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Group owner</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа владелец</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Group owner</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаВладелецРасширеннаяПодсказка" id="210"/>
+									<ChildItems>
+										<InputField name="ВладелецКарты" id="211">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Владелец карты</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Card owner</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>None</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Владелец карты</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Card owner</v8:content>
+												</v8:item>
+											</ToolTip>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>25</MaxWidth>
+											<InputHint>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Владелец карты</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Card owner</v8:content>
+												</v8:item>
+											</InputHint>
+											<ContextMenu name="ВладелецКартыКонтекстноеМеню" id="212"/>
+											<ExtendedTooltip name="ВладелецКартыРасширеннаяПодсказка" id="213"/>
+											<Events>
+												<Event name="OnChange" callType="After">ИОО_ВладелецКартыПриИзмененииПосле</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<CheckBoxField name="НеИспользоватьБиометрию" id="214">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Без биометрии</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Without biometric</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="НеИспользоватьБиометриюКонтекстноеМеню" id="215"/>
+									<ExtendedTooltip name="НеИспользоватьБиометриюРасширеннаяПодсказка" id="216"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes/>
+	<BaseForm version="2.20">
+		<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+		<VerticalSpacing>Half</VerticalSpacing>
+		<VerticalScroll>useIfNecessary</VerticalScroll>
+		<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<HorizontalAlign>Center</HorizontalAlign>
+			<Autofill>false</Autofill>
+			<ChildItems>
+				<Button name="ИзменитьКарта" id="191">
+					<Type>CommandBarButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<Width>10</Width>
+					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+					<CommandName>0</CommandName>
+					<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<Title>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Save</v8:content>
+						</v8:item>
+					</Title>
+					<ShapeRepresentation>None</ShapeRepresentation>
+					<ExtendedTooltip name="ИзменитьКартаРасширеннаяПодсказка" id="192"/>
+				</Button>
+				<Button name="Записать" id="256">
+					<Type>CommandBarButton</Type>
+					<CommandName>0</CommandName>
+					<ShapeRepresentation>None</ShapeRepresentation>
+					<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+					<ExtendedTooltip name="ЗаписатьРасширеннаяПодсказка" id="257"/>
+				</Button>
+				<Button name="УдалитьКарта" id="187">
+					<Type>CommandBarButton</Type>
+					<Representation>PictureAndText</Representation>
+					<Width>7</Width>
+					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+					<CommandName>0</CommandName>
+					<TextColor>style:SpecialTextColor</TextColor>
+					<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+					<Picture>
+						<xr:Ref>CommonPicture.КредитнаяКартаУдалить</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Удалить</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Delete</v8:content>
+						</v8:item>
+					</Title>
+					<ShapeRepresentation>None</ShapeRepresentation>
+					<ExtendedTooltip name="УдалитьКартаРасширеннаяПодсказка" id="188"/>
+				</Button>
+				<Button name="ИсторияОбъекта" id="241">
+					<Type>CommandBarButton</Type>
+					<Representation>Picture</Representation>
+					<CommandName>0</CommandName>
+					<Picture>
+						<xr:Ref>CommonPicture.ИсторияОбъекта</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ShapeRepresentation>None</ShapeRepresentation>
+					<ExtendedTooltip name="ИсторияОбъектаРасширеннаяПодсказка" id="242"/>
+				</Button>
+				<ButtonGroup name="ГруппаКомандыФормы" id="279">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа команды формы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Форма группа команды формы</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаКомандыФормыРасширеннаяПодсказка" id="280"/>
+					<ChildItems>
+						<Button name="ФормаКнопкаПоказатьВСписке" id="281">
+							<Type>CommandBarButton</Type>
+							<CommandName>0</CommandName>
+							<ExtendedTooltip name="ФормаКнопкаПоказатьВСпискеРасширеннаяПодсказка" id="282"/>
+						</Button>
+						<Button name="ФормаКнопкаСкопировать" id="283">
+							<Type>CommandBarButton</Type>
+							<CommandName>0</CommandName>
+							<ExtendedTooltip name="ФормаКнопкаСкопироватьРасширеннаяПодсказка" id="284"/>
+						</Button>
+					</ChildItems>
+				</ButtonGroup>
+				<ButtonGroup name="ГруппаКнопкиФормы" id="254">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа кнопки формы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Еще возможности</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Width>4</Width>
+					<ExtendedTooltip name="ГруппаКнопкиФормыРасширеннаяПодсказка" id="255"/>
+					<ChildItems>
+						<Button name="Удалить" id="239">
+							<Type>CommandBarButton</Type>
+							<Representation>Picture</Representation>
+							<CommandName>0</CommandName>
+							<Picture>
+								<xr:Ref>CommonPicture.ВКорзину</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Удалить</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Delete</v8:content>
+								</v8:item>
+							</Title>
+							<ShapeRepresentation>None</ShapeRepresentation>
+							<PictureLocation>Left</PictureLocation>
+							<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+							<ExtendedTooltip name="УдалитьРасширеннаяПодсказка" id="240"/>
+						</Button>
+					</ChildItems>
+				</ButtonGroup>
+			</ChildItems>
+		</AutoCommandBar>
+		<ChildItems>
+			<UsualGroup name="ГруппаВыравнивание" id="94">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа выравнивание</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>Group alignment</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа выравнивание</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>Group alignment</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Group>Vertical</Group>
+				<VerticalSpacing>Single</VerticalSpacing>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаВыравниваниеРасширеннаяПодсказка" id="95"/>
+				<ChildItems>
+					<CommandBar name="ГруппаКоманднаяПанель" id="127">
+						<Visible>false</Visible>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа командная панель</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа командная панель</v8:content>
+							</v8:item>
+						</ToolTip>
+						<HorizontalStretch>false</HorizontalStretch>
+						<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+						<ExtendedTooltip name="ГруппаКоманднаяПанельРасширеннаяПодсказка" id="128"/>
+						<ChildItems>
+							<ButtonGroup name="ФормаГруппаКомандыФормы" id="113">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Форма группа команды формы</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Form group commands forms</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Форма группа команды формы</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Form group commands forms</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="ФормаГруппаКомандыФормыРасширеннаяПодсказка" id="114"/>
+								<ChildItems>
+									<Button name="СгенерироватьКод" id="24">
+										<Type>CommandBarButton</Type>
+										<Visible>false</Visible>
+										<Representation>PictureAndText</Representation>
+										<CommandName>0</CommandName>
+										<ExtendedTooltip name="СгенерироватьКодРасширеннаяПодсказка" id="43"/>
+									</Button>
+									<Popup name="ФормаГруппаПечатьКарты" id="36">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Печать карты</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Cards printing</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Форма группа печать карты</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Form group print cards</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Picture>
+											<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<Representation>Picture</Representation>
+										<ExtendedTooltip name="ФормаГруппаПечатьКартыРасширеннаяПодсказка" id="44"/>
+										<ChildItems>
+											<Button name="ПечатьКарты" id="26">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<BackColor>#FFFFFF</BackColor>
+												<Picture>
+													<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Печать</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Print</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="ПечатьКартыРасширеннаяПодсказка" id="45"/>
+											</Button>
+											<Button name="ФормаНастройкаШаблонаПечатнойКарты" id="37">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<BackColor>#FFFFFF</BackColor>
+												<Picture>
+													<xr:Ref>CommonPicture.ШаблонТекстоваяКарточка</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Шаблон карты</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Template cards</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="ФормаНастройкаШаблонаПечатнойКартыРасширеннаяПодсказка" id="46"/>
+											</Button>
+											<Button name="ФормаОтправить" id="122">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<BackColor>#FFFFFF</BackColor>
+												<ExtendedTooltip name="ФормаОтправитьРасширеннаяПодсказка" id="123"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</ButtonGroup>
+						</ChildItems>
+					</CommandBar>
+					<UsualGroup name="ГруппаСостояниеОбъекта" id="117">
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Состояние объекта</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Object state</v8:content>
+							</v8:item>
+						</ToolTip>
+						<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+						<Group>Vertical</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаСостояниеОбъектаРасширеннаяПодсказка" id="118"/>
+						<ChildItems>
+							<LabelDecoration name="СостояниеОбъекта" id="119">
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<HorizontalStretch>true</HorizontalStretch>
+								<Font ref="style:РазделВариантовОтчетовШрифт" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+								<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+								<HorizontalAlign>Center</HorizontalAlign>
+								<ContextMenu name="СостояниеОбъектаКонтекстноеМеню" id="120"/>
+								<ExtendedTooltip name="СостояниеОбъектаРасширеннаяПодсказка" id="121"/>
+							</LabelDecoration>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="ГруппаНовыйИнтерфейс" id="143">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content> </v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content> </v8:content>
+							</v8:item>
+						</Title>
+						<TitleTextColor>#FFFFFF</TitleTextColor>
+						<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Group additional data popup</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Vertical</Group>
+						<VerticalSpacing>Single</VerticalSpacing>
+						<HorizontalAlign>Left</HorizontalAlign>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ExtendedTooltip name="ГруппаНовыйИнтерфейсРасширеннаяПодсказка" id="144"/>
+						<ChildItems>
+							<UsualGroup name="ГруппаВидКарты" id="153">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа вид карты</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа вид карты</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>AlwaysHorizontal</Group>
+								<HorizontalSpacing>Half</HorizontalSpacing>
+								<Behavior>Usual</Behavior>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаВидКартыРасширеннаяПодсказка" id="154"/>
+								<ChildItems>
+									<UsualGroup name="ГруппаТипКарты" id="233">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа тип карты</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа тип карты</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаТипКартыРасширеннаяПодсказка" id="234"/>
+										<ChildItems>
+											<PictureDecoration name="ДекорацияКартинка" id="155">
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Электронная</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Electronic</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Электронная</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Electronic</v8:content>
+													</v8:item>
+												</ToolTip>
+												<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+												<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+												<Hyperlink>true</Hyperlink>
+												<ContextMenu name="ДекорацияКартинкаКонтекстноеМеню" id="156"/>
+												<ExtendedTooltip name="ДекорацияКартинкаРасширеннаяПодсказка" id="157"/>
+											</PictureDecoration>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаСсылкаНаКарту" id="222">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа ссылка на карту</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа ссылка на карту</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Height>3</Height>
+										<Group>Vertical</Group>
+										<HorizontalSpacing>Half</HorizontalSpacing>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаСсылкаНаКартуРасширеннаяПодсказка" id="223"/>
+										<ChildItems>
+											<InputField name="КартаСсылкаНаУстановку" id="224">
+												<ReadOnly>true</ReadOnly>
+												<Title>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Card number</v8:content>
+													</v8:item>
+												</Title>
+												<TitleLocation>None</TitleLocation>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Card number</v8:content>
+													</v8:item>
+												</ToolTip>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<InputHint>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Ссылка на установку карты</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Card number</v8:content>
+													</v8:item>
+												</InputHint>
+												<ContextMenu name="КартаСсылкаНаУстановкуКонтекстноеМеню" id="225"/>
+												<ExtendedTooltip name="КартаСсылкаНаУстановкуРасширеннаяПодсказка" id="226"/>
+											</InputField>
+											<Button name="ОтправитьСсылку" id="231">
+												<Type>UsualButton</Type>
+												<Representation>PictureAndText</Representation>
+												<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>CommonPicture.Поделиться16</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Отправить</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Send</v8:content>
+													</v8:item>
+												</Title>
+												<ShapeRepresentation>None</ShapeRepresentation>
+												<ExtendedTooltip name="ОтправитьСсылкуРасширеннаяПодсказка" id="232"/>
+											</Button>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаКнопки" id="227">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа кнопки</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа кнопки</v8:content>
+											</v8:item>
+										</ToolTip>
+										<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+										<Group>AlwaysHorizontal</Group>
+										<Behavior>Usual</Behavior>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаКнопкиРасширеннаяПодсказка" id="228"/>
+										<ChildItems>
+											<Button name="КнопкаПечать" id="229">
+												<Type>UsualButton</Type>
+												<Visible>false</Visible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<BackColor>#FFFFFF</BackColor>
+												<Picture>
+													<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Печать</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Print</v8:content>
+													</v8:item>
+												</Title>
+												<ShapeRepresentation>None</ShapeRepresentation>
+												<ExtendedTooltip name="КнопкаПечатьРасширеннаяПодсказка" id="230"/>
+											</Button>
+											<Button name="ШаблонКарты" id="235">
+												<Type>UsualButton</Type>
+												<Visible>false</Visible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<BackColor>#FFFFFF</BackColor>
+												<Picture>
+													<xr:Ref>CommonPicture.ШаблонТекстоваяКарточка</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Шаблон карты</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Сard template</v8:content>
+													</v8:item>
+												</Title>
+												<ShapeRepresentation>None</ShapeRepresentation>
+												<ExtendedTooltip name="ШаблонКартыРасширеннаяПодсказка" id="236"/>
+											</Button>
+										</ChildItems>
+									</UsualGroup>
+								</ChildItems>
+							</UsualGroup>
+							<InputField name="КартаКодКарты" id="165">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Заводской номер карты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Card factory number </v8:content>
+									</v8:item>
+								</Title>
+								<TitleLocation>None</TitleLocation>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Заводской номер карты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Card factory number </v8:content>
+									</v8:item>
+								</ToolTip>
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<InputHint>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Заводской номер карты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Card factory number </v8:content>
+									</v8:item>
+								</InputHint>
+								<ContextMenu name="КартаКодКартыКонтекстноеМеню" id="166"/>
+								<ExtendedTooltip name="КартаКодКартыРасширеннаяПодсказка" id="167"/>
+							</InputField>
+							<InputField name="КартаВнутреннийКодКарты" id="168">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Номер карты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Card number</v8:content>
+									</v8:item>
+								</Title>
+								<TitleLocation>None</TitleLocation>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Номер карты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Card number</v8:content>
+									</v8:item>
+								</ToolTip>
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<InputHint>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Номер карты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Card number</v8:content>
+									</v8:item>
+								</InputHint>
+								<ContextMenu name="КартаВнутреннийКодКартыКонтекстноеМеню" id="169"/>
+								<ExtendedTooltip name="КартаВнутреннийКодКартыРасширеннаяПодсказка" id="170"/>
+							</InputField>
+							<InputField name="КодБиометрии" id="193">
+								<Visible>false</Visible>
+								<TitleLocation>None</TitleLocation>
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<InputHint>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Код биометрии pocketkey</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Pocketkey biometrics code</v8:content>
+									</v8:item>
+								</InputHint>
+								<ContextMenu name="КодБиометрииКонтекстноеМеню" id="194"/>
+								<ExtendedTooltip name="КодБиометрииРасширеннаяПодсказка" id="195"/>
+							</InputField>
+							<InputField name="КартаТипКода" id="171">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Тип карты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Type of card</v8:content>
+									</v8:item>
+								</Title>
+								<TitleLocation>None</TitleLocation>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Тип карты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Type of card</v8:content>
+									</v8:item>
+								</ToolTip>
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<ListChoiceMode>true</ListChoiceMode>
+								<ChoiceList>
+									<xr:Item>
+										<xr:Presentation/>
+										<xr:CheckState>0</xr:CheckState>
+										<xr:Value xsi:type="FormChoiceListDesTimeValue">
+											<Presentation/>
+											<Value xsi:type="xr:DesignTimeRef">Enum.ВидыКарт.EnumValue.Магнитная</Value>
+										</xr:Value>
+									</xr:Item>
+									<xr:Item>
+										<xr:Presentation/>
+										<xr:CheckState>0</xr:CheckState>
+										<xr:Value xsi:type="FormChoiceListDesTimeValue">
+											<Presentation/>
+											<Value xsi:type="xr:DesignTimeRef">Enum.ВидыКарт.EnumValue.Штриховая</Value>
+										</xr:Value>
+									</xr:Item>
+								</ChoiceList>
+								<InputHint>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Тип карты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Type of card</v8:content>
+									</v8:item>
+								</InputHint>
+								<ContextMenu name="КартаТипКодаКонтекстноеМеню" id="172"/>
+								<ExtendedTooltip name="КартаТипКодаРасширеннаяПодсказка" id="173"/>
+							</InputField>
+							<InputField name="КартаВидКарты" id="174">
+								<TitleLocation>None</TitleLocation>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Вид карты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Kind of card</v8:content>
+									</v8:item>
+								</ToolTip>
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+								<InputHint>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Вид карты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Kind of card</v8:content>
+									</v8:item>
+								</InputHint>
+								<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+								<ContextMenu name="КартаВидКартыКонтекстноеМеню" id="175"/>
+								<ExtendedTooltip name="КартаВидКартыРасширеннаяПодсказка" id="176"/>
+							</InputField>
+							<CheckBoxField name="КартаСопровождающего" id="258">
+								<Visible>false</Visible>
+								<TitleLocation>Right</TitleLocation>
+								<CheckBoxType>Switcher</CheckBoxType>
+								<ContextMenu name="КартаСопровождающегоКонтекстноеМеню" id="259"/>
+								<ExtendedTooltip name="КартаСопровождающегоРасширеннаяПодсказка" id="260"/>
+							</CheckBoxField>
+							<CheckBoxField name="ПарковачнаяКарта" id="261">
+								<Visible>false</Visible>
+								<TitleLocation>Right</TitleLocation>
+								<CheckBoxType>Switcher</CheckBoxType>
+								<ContextMenu name="ПарковачнаяКартаКонтекстноеМеню" id="262"/>
+								<ExtendedTooltip name="ПарковачнаяКартаРасширеннаяПодсказка" id="263"/>
+							</CheckBoxField>
+							<UsualGroup name="ГруппаУдаленияКарты" id="247">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа удаления карты</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Состояние объекта</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Object state</v8:content>
+									</v8:item>
+								</ToolTip>
+								<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+								<Group>Vertical</Group>
+								<Behavior>Usual</Behavior>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<BackColor>#FFB6C1</BackColor>
+								<ExtendedTooltip name="ГруппаУдаленияКартыРасширеннаяПодсказка" id="248"/>
+								<ChildItems>
+									<LabelDecoration name="КартаУдалена" id="249">
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<HorizontalStretch>true</HorizontalStretch>
+										<Font ref="style:РазделВариантовОтчетовШрифт" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Удалена в личном кабинете</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Deleted in your personal account</v8:content>
+											</v8:item>
+										</Title>
+										<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+										<HorizontalAlign>Center</HorizontalAlign>
+										<ContextMenu name="КартаУдаленаКонтекстноеМеню" id="250"/>
+										<ExtendedTooltip name="КартаУдаленаРасширеннаяПодсказка" id="251"/>
+									</LabelDecoration>
+								</ChildItems>
+							</UsualGroup>
+							<CheckBoxField name="КартаЗаблокирована" id="177">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Заблокирована</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Blocked</v8:content>
+									</v8:item>
+								</Title>
+								<TitleLocation>Right</TitleLocation>
+								<CheckBoxType>Switcher</CheckBoxType>
+								<EditFormat>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>БЛ=O; БИ=I</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>BF=O; BT=I</v8:content>
+									</v8:item>
+								</EditFormat>
+								<ItemWidth>5</ItemWidth>
+								<ContextMenu name="КартаЗаблокированаКонтекстноеМеню" id="178"/>
+								<ExtendedTooltip name="КартаЗаблокированаРасширеннаяПодсказка" id="179"/>
+							</CheckBoxField>
+							<CheckBoxField name="ПризнакУстановки" id="180">
+								<ReadOnly>true</ReadOnly>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Установлена</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Installed</v8:content>
+									</v8:item>
+								</Title>
+								<TitleLocation>Right</TitleLocation>
+								<CheckBoxType>Switcher</CheckBoxType>
+								<EditFormat>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>БЛ=O; БИ=I</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>BF=O; BT=I</v8:content>
+									</v8:item>
+								</EditFormat>
+								<ItemWidth>5</ItemWidth>
+								<ContextMenu name="ПризнакУстановкиКонтекстноеМеню" id="181"/>
+								<ExtendedTooltip name="ПризнакУстановкиРасширеннаяПодсказка" id="182"/>
+							</CheckBoxField>
+							<UsualGroup name="ГруппаДополнительно" id="196">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Дополнительно</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Group additionally</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Group additionally</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Vertical</Group>
+								<Behavior>Collapsible</Behavior>
+								<Collapsed>true</Collapsed>
+								<ControlRepresentation>Picture</ControlRepresentation>
+								<Representation>NormalSeparation</Representation>
+								<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="197"/>
+								<ChildItems>
+									<UsualGroup name="ГруппаКодДатаСаздания" id="220">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа код дата саздания</v8:content>
+											</v8:item>
+										</Title>
+										<Group>AlwaysHorizontal</Group>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаКодДатаСазданияРасширеннаяПодсказка" id="221"/>
+										<ChildItems>
+											<InputField name="ДатаОткытия" id="203">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Дата открытия</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Opening date</v8:content>
+													</v8:item>
+												</Title>
+												<TitleLocation>None</TitleLocation>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Дата открытия</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Opening date</v8:content>
+													</v8:item>
+												</ToolTip>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<MaxWidth>14</MaxWidth>
+												<HorizontalStretch>true</HorizontalStretch>
+												<ContextMenu name="ДатаОткытияКонтекстноеМеню" id="204"/>
+												<ExtendedTooltip name="ДатаОткытияРасширеннаяПодсказка" id="205"/>
+											</InputField>
+											<InputField name="Код" id="217">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Код</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Code</v8:content>
+													</v8:item>
+												</Title>
+												<TitleLocation>None</TitleLocation>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Код</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Code</v8:content>
+													</v8:item>
+												</ToolTip>
+												<MaxWidth>17</MaxWidth>
+												<InputHint>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Код</v8:content>
+													</v8:item>
+												</InputHint>
+												<ContextMenu name="КодКонтекстноеМеню" id="218"/>
+												<ExtendedTooltip name="КодРасширеннаяПодсказка" id="219"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+									<InputField name="Наименование" id="206">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Наименование</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Name</v8:content>
+											</v8:item>
+										</Title>
+										<TitleLocation>None</TitleLocation>
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<ChoiceButton>true</ChoiceButton>
+										<ChoiceListButton>true</ChoiceListButton>
+										<InputHint>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Наименование</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Name</v8:content>
+											</v8:item>
+										</InputHint>
+										<ContextMenu name="НаименованиеКонтекстноеМеню" id="207"/>
+										<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="208"/>
+									</InputField>
+									<UsualGroup name="ГруппаВладелец" id="209">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа владелец</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Group owner</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа владелец</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Group owner</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Horizontal</Group>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаВладелецРасширеннаяПодсказка" id="210"/>
+										<ChildItems>
+											<InputField name="ВладелецКарты" id="211">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Владелец карты</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Card owner</v8:content>
+													</v8:item>
+												</Title>
+												<TitleLocation>None</TitleLocation>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Владелец карты</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Card owner</v8:content>
+													</v8:item>
+												</ToolTip>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<InputHint>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Владелец карты</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Card owner</v8:content>
+													</v8:item>
+												</InputHint>
+												<ContextMenu name="ВладелецКартыКонтекстноеМеню" id="212"/>
+												<ExtendedTooltip name="ВладелецКартыРасширеннаяПодсказка" id="213"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+									<CheckBoxField name="НеИспользоватьБиометрию" id="214">
+										<Visible>false</Visible>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Без биометрии</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Without biometric</v8:content>
+											</v8:item>
+										</Title>
+										<TitleLocation>Right</TitleLocation>
+										<CheckBoxType>Switcher</CheckBoxType>
+										<ContextMenu name="НеИспользоватьБиометриюКонтекстноеМеню" id="215"/>
+										<ExtendedTooltip name="НеИспользоватьБиометриюРасширеннаяПодсказка" id="216"/>
+									</CheckBoxField>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</UsualGroup>
+				</ChildItems>
+			</UsualGroup>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

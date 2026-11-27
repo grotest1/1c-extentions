@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="7d2f12bc-0bc9-490d-b16f-12024e2d719c">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ЖурналРегистрацииТриггерныхСобытий" category="Record">
+				<xr:TypeId>b581b921-48f8-4891-8ef6-8d05587599f3</xr:TypeId>
+				<xr:ValueId>b9cce917-7468-444a-9b06-9abdd366ec9c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ЖурналРегистрацииТриггерныхСобытий" category="Manager">
+				<xr:TypeId>7cabc980-9edc-4bef-b0d2-9a280725b4e0</xr:TypeId>
+				<xr:ValueId>f9093a49-41e8-4afd-8b16-9afcef94d76e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ЖурналРегистрацииТриггерныхСобытий" category="Selection">
+				<xr:TypeId>daa096bd-6f1b-44e3-8e78-2c32b081f0cd</xr:TypeId>
+				<xr:ValueId>9b5f9ed3-7ead-45fc-99fa-44b3559ffa39</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ЖурналРегистрацииТриггерныхСобытий" category="List">
+				<xr:TypeId>b413e2a0-515c-4fb2-945b-f113548fb480</xr:TypeId>
+				<xr:ValueId>159a9b37-3a01-4df2-bde9-29e176131f42</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ЖурналРегистрацииТриггерныхСобытий" category="RecordSet">
+				<xr:TypeId>f16d784b-f6e5-4355-8dc5-2d7028e89d7a</xr:TypeId>
+				<xr:ValueId>a06c0fd2-5f01-43bb-b235-c08fe0b16a15</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ЖурналРегистрацииТриггерныхСобытий" category="RecordKey">
+				<xr:TypeId>8d7151b6-e1db-4283-bc7c-d3cf2b13e658</xr:TypeId>
+				<xr:ValueId>0219eba4-e9b9-47d6-8430-3a0d59ad2bce</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ЖурналРегистрацииТриггерныхСобытий" category="RecordManager">
+				<xr:TypeId>499bfe26-ffef-4e91-817d-bcafaed13a44</xr:TypeId>
+				<xr:ValueId>4336b14f-be72-425f-841c-7bb667aefe70</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЖурналРегистрацииТриггерныхСобытий</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>56e7f636-0def-4b9a-be9d-d863ab1f34f2</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Second</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="9e0504b1-5915-4252-ad52-c875d6173fda">
+				<InternalInfo>
+					<xr:PropertyState>
+						<xr:Property>Type</xr:Property>
+						<xr:State>MultiState</xr:State>
+					</xr:PropertyState>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОбъектСобытия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8f4cdf15-acdc-4244-aac0-48626dca3aad</ExtendedConfigurationObject>
+					<Type xsi:type="xr:ExtendedProperty">
+						<xr:CheckValue xsi:type="v8:TypeDescription">
+							<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+						</xr:CheckValue>
+						<xr:ExtendValue xsi:type="v8:TypeDescription">
+							<v8:Type>cfg:DocumentRef.Парковка</v8:Type>
+						</xr:ExtendValue>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

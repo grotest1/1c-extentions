@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="07fe545e-820d-4211-bb4e-f8386aa9fb9d">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ДоговорыРекуррентныхПлатежей" category="Object">
+				<xr:TypeId>4be9de14-b9cd-495f-aed1-3b86fa8609cf</xr:TypeId>
+				<xr:ValueId>49c81bd6-3c83-427c-ae66-f676b1236593</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ДоговорыРекуррентныхПлатежей" category="Ref">
+				<xr:TypeId>d48e1c7c-857c-4f33-b798-418f5ad4ed60</xr:TypeId>
+				<xr:ValueId>27b301c4-8aab-466d-9da9-b676e6db6404</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ДоговорыРекуррентныхПлатежей" category="Selection">
+				<xr:TypeId>7bc9d346-3a56-4d90-94da-0b56e4025cbc</xr:TypeId>
+				<xr:ValueId>1eb68496-5509-4cae-a4f6-97dd57f57011</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ДоговорыРекуррентныхПлатежей" category="List">
+				<xr:TypeId>14b6a763-623a-4a73-b03a-f090e5e41c15</xr:TypeId>
+				<xr:ValueId>df68014a-4ac4-4d9f-97d2-a504725d2c04</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ДоговорыРекуррентныхПлатежей" category="Manager">
+				<xr:TypeId>214a67d4-6457-4f5e-b4cf-2a85561f4ada</xr:TypeId>
+				<xr:ValueId>11991aa2-05ad-48b3-81af-d62eb9263d66</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ДоговорыРекуррентныхПлатежей</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ef3ab94a-794c-4b0b-91e5-8272d38e3006</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

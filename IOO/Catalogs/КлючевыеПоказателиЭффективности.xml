@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="d9afa3eb-1de9-4e7c-ac4c-526200f6ce1a">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.КлючевыеПоказателиЭффективности" category="Object">
+				<xr:TypeId>0373b3c4-e3fa-4cfa-a600-ee634c77aeca</xr:TypeId>
+				<xr:ValueId>e56edf3a-3459-42d5-a4df-1c720c19c3e5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.КлючевыеПоказателиЭффективности" category="Ref">
+				<xr:TypeId>7bfcc7c8-7950-4cdf-bca2-560052c9dbaf</xr:TypeId>
+				<xr:ValueId>7dba1f0c-9f41-4d01-bfdf-46010f0abfb0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.КлючевыеПоказателиЭффективности" category="Selection">
+				<xr:TypeId>3e2fcd9f-89c7-4292-896e-a76d333c1b02</xr:TypeId>
+				<xr:ValueId>bf769ff9-d10e-43cf-a9ea-72afdf350737</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.КлючевыеПоказателиЭффективности" category="List">
+				<xr:TypeId>95859a7d-0309-4a1d-b981-2ae8ce044ef1</xr:TypeId>
+				<xr:ValueId>9fb0154e-b105-489f-bc05-6ee5764c10fd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.КлючевыеПоказателиЭффективности" category="Manager">
+				<xr:TypeId>345dde68-4fe4-4fd6-8e04-18d6b258eade</xr:TypeId>
+				<xr:ValueId>5f6861e5-3518-47a7-b751-3abe2f01d003</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КлючевыеПоказателиЭффективности</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>04470092-1b0e-4cd7-ab2c-75067d681798</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="b634aa39-76a3-4933-9a64-35f5c6a1a16d">
+				<Properties>
+					<Name>СегментКонтрагентов_ИОО</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сегмент контрагентов ИОО</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СегментыКонтрагентов</v8:Type>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Use>ForItem</Use>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Form>ФормаЭлемента</Form>
+			<Form>ФормаЭлементаТакси</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

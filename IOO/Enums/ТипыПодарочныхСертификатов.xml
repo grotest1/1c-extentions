@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="ba688f24-dbd6-435f-a064-238dc27cdb13">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыПодарочныхСертификатов" category="Ref">
+				<xr:TypeId>26e084ff-a459-46b2-b084-85f38da42d5e</xr:TypeId>
+				<xr:ValueId>6a940357-f01b-416d-b0f2-c6ec3aad53f2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыПодарочныхСертификатов" category="Manager">
+				<xr:TypeId>d6ea5c65-3194-4e7f-87b1-aab3cb61e71c</xr:TypeId>
+				<xr:ValueId>076aea25-11e4-4ae0-b2be-9a9ec9770c7a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыПодарочныхСертификатов" category="List">
+				<xr:TypeId>9fee18cc-1e12-48b4-b89b-c4be06106e85</xr:TypeId>
+				<xr:ValueId>5076e830-3ac3-43d9-a454-cd18ca901572</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыПодарочныхСертификатов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>992179db-de31-49cc-ac5d-f59d228695ce</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="7c1cf9cf-b52d-45f4-9917-34e67ee022d3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НаПакетУслуг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1dda6617-e1c5-4714-94e8-4205cb3312d9</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1215110c-585d-421c-b845-6fdfc01ed2de">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НаСумму</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8536c8b7-d0ae-4e1e-9eb3-51f0e935d03c</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

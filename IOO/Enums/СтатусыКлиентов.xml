@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="140c0ca3-d456-4e10-bf82-58d08f262368">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СтатусыКлиентов" category="Ref">
+				<xr:TypeId>3155f83b-7da7-405c-a8f8-d7b06977bf0b</xr:TypeId>
+				<xr:ValueId>9807223d-9ec8-4857-a248-0f9d85dd667e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СтатусыКлиентов" category="Manager">
+				<xr:TypeId>8ac32ca9-37ff-48de-8d71-9aa40a6e8218</xr:TypeId>
+				<xr:ValueId>4edcaacb-4400-439e-977c-87f2a8a6bb6c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СтатусыКлиентов" category="List">
+				<xr:TypeId>fd499429-38c3-4618-8e5e-7b759a91048f</xr:TypeId>
+				<xr:ValueId>d6c07d8c-4849-416e-90da-c284f0e38a92</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтатусыКлиентов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b25e1cce-4637-4312-a458-8df06fbf00d3</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="6e92b2b9-665a-4b34-aaa5-a68517ebde7a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПотенциальныйЧленКлуба</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2086eac3-08f0-4855-a1bc-c0b2d7fff3ed</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

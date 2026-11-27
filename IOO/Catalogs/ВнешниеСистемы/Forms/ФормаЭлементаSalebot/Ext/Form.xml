@@ -1,0 +1,999 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<CommandBarLocation>None</CommandBarLocation>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="OnWriteAtServer">ПриЗаписиНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаВыравнивание" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа выравнивание</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group alignment</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа выравнивание</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group alignment</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>91</Width>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<VerticalSpacing>Single</VerticalSpacing>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ThroughAlign>Use</ThroughAlign>
+			<ExtendedTooltip name="ГруппаВыравниваниеРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<UsualGroup name="Группа1" id="185">
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<ShowTitle>false</ShowTitle>
+					<ThroughAlign>Use</ThroughAlign>
+					<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="186"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаЛеваяКолонка" id="11">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа левая колонка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа левая колонка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Width>25</Width>
+							<VerticalStretch>true</VerticalStretch>
+							<Group>Vertical</Group>
+							<VerticalSpacing>Double</VerticalSpacing>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ThroughAlign>Use</ThroughAlign>
+							<ExtendedTooltip name="ГруппаЛеваяКолонкаРасширеннаяПодсказка" id="12"/>
+							<ChildItems>
+								<PictureDecoration name="Логотип" id="13">
+									<Width>25</Width>
+									<Height>7</Height>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Логотип</v8:content>
+										</v8:item>
+									</Title>
+									<PictureSize>Proportionally</PictureSize>
+									<Zoomable>true</Zoomable>
+									<Picture>
+										<xr:Ref>CommonPicture.Salebot</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ContextMenu name="ЛоготипКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="ЛоготипРасширеннаяПодсказка" id="15"/>
+								</PictureDecoration>
+								<LabelDecoration name="ОписаниеИнтеграции" id="19">
+									<Width>25</Width>
+									<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Создание Заявок из чат бота Salebot</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОписаниеИнтеграцииКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="ОписаниеИнтеграцииРасширеннаяПодсказка" id="21"/>
+								</LabelDecoration>
+								<CheckBoxField name="Используется" id="22">
+									<DataPath>Объект.Используется</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Используется</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="ИспользуетсяКонтекстноеМеню" id="23"/>
+									<ExtendedTooltip name="ИспользуетсяРасширеннаяПодсказка" id="24"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПраваяКолонка" id="25">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Основная информация</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Main information</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Group left speaker</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа правая колонка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Width>60</Width>
+							<HorizontalStretch>true</HorizontalStretch>
+							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<Group>Vertical</Group>
+							<HorizontalAlign>Left</HorizontalAlign>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ThroughAlign>Use</ThroughAlign>
+							<ExtendedTooltip name="ГруппаПраваяКолонкаРасширеннаяПодсказка" id="26"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаПоля" id="27">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа поля</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа поля</v8:content>
+										</v8:item>
+									</ToolTip>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<Group>Vertical</Group>
+									<HorizontalAlign>Left</HorizontalAlign>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="ГруппаПоляРасширеннаяПодсказка" id="28"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаСтруктурнаяЕдиница" id="32">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа структурная единица</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа структурная единица</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ThroughAlign>Use</ThroughAlign>
+											<ExtendedTooltip name="ГруппаСтруктурнаяЕдиницаРасширеннаяПодсказка" id="33"/>
+											<ChildItems>
+												<InputField name="СтруктурнаяЕдиница" id="34">
+													<DataPath>Объект.СтруктурнаяЕдиница</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Структурная единица</v8:content>
+														</v8:item>
+													</Title>
+													<MaxWidth>61</MaxWidth>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ContextMenu name="СтруктурнаяЕдиницаКонтекстноеМеню" id="35"/>
+													<ExtendedTooltip name="СтруктурнаяЕдиницаРасширеннаяПодсказка" id="36"/>
+													<Events>
+														<Event name="OnChange">СтруктурнаяЕдиницаПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаПуть" id="169">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа путь</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа путь</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Behavior>Usual</Behavior>
+											<ShowTitle>false</ShowTitle>
+											<ThroughAlign>Use</ThroughAlign>
+											<ExtendedTooltip name="ГруппаПутьРасширеннаяПодсказка" id="170"/>
+											<ChildItems>
+												<InputField name="ПутьКБазе" id="166">
+													<DataPath>ПутьКБазе</DataPath>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<InputHint>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>http://server1c:8054/NameBD</v8:content>
+														</v8:item>
+													</InputHint>
+													<ContextMenu name="ПутьКБазеКонтекстноеМеню" id="167"/>
+													<ExtendedTooltip name="ПутьКБазеРасширеннаяПодсказка" id="168"/>
+													<Events>
+														<Event name="OnChange">ПутьКБазеПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<LabelDecoration name="ДекорацияВысота1" id="192">
+									<ContextMenu name="ДекорацияВысота1КонтекстноеМеню" id="193"/>
+									<ExtendedTooltip name="ДекорацияВысота1РасширеннаяПодсказка" id="194"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаПеременные" id="214">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа переменные</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настройка переменных бота</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПеременныеРасширеннаяПодсказка" id="215"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаПеремОсновные" id="225">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа перем основные</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа перем основные</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаПеремОсновныеРасширеннаяПодсказка" id="226"/>
+											<ChildItems>
+												<InputField name="п_Имя" id="216">
+													<DataPath>п_Имя</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>"Имя"</v8:content>
+														</v8:item>
+													</Title>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<InputHint>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ПеременнаяИмя</v8:content>
+														</v8:item>
+													</InputHint>
+													<ContextMenu name="п_ИмяКонтекстноеМеню" id="217"/>
+													<ExtendedTooltip name="п_ИмяРасширеннаяПодсказка" id="218"/>
+													<Events>
+														<Event name="OnChange">п_ИмяПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="п_Телефон" id="219">
+													<DataPath>п_Телефон</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>"Телефон"</v8:content>
+														</v8:item>
+													</Title>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<InputHint>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ПеременнаяТелефон</v8:content>
+														</v8:item>
+													</InputHint>
+													<ContextMenu name="п_ТелефонКонтекстноеМеню" id="220"/>
+													<ExtendedTooltip name="п_ТелефонРасширеннаяПодсказка" id="221"/>
+													<Events>
+														<Event name="OnChange">п_ТелефонПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<LabelDecoration name="ДекорацияДобавитьПеременныеКомментария" id="244">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<TextColor>style:FieldTextColor</TextColor>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Добавить дополнительные переменные с сохранением в комментарий заявки</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="ДекорацияДобавитьПеременныеКомментарияКонтекстноеМеню" id="245"/>
+											<ExtendedTooltip name="ДекорацияДобавитьПеременныеКомментарияРасширеннаяПодсказка" id="246"/>
+											<Events>
+												<Event name="Click">ДекорацияДобавитьПеременныеКомментарияНажатие</Event>
+											</Events>
+										</LabelDecoration>
+										<Table name="ПараметрыНастраиваемые" id="195">
+											<Representation>List</Representation>
+											<Height>4</Height>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<MaxHeight>6</MaxHeight>
+											<HeightInTableRows>3</HeightInTableRows>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ПараметрыНастраиваемые</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ПараметрыНастраиваемыеКонтекстноеМеню" id="196"/>
+											<AutoCommandBar name="ПараметрыНастраиваемыеКоманднаяПанель" id="197">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ПараметрыНастраиваемыеРасширеннаяПодсказка" id="198"/>
+											<SearchStringAddition name="ПараметрыНастраиваемыеСтрокаПоиска" id="199">
+												<AdditionSource>
+													<Item>ПараметрыНастраиваемые</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПараметрыНастраиваемыеСтрокаПоискаКонтекстноеМеню" id="200"/>
+												<ExtendedTooltip name="ПараметрыНастраиваемыеСтрокаПоискаРасширеннаяПодсказка" id="201"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ПараметрыНастраиваемыеСостояниеПросмотра" id="202">
+												<AdditionSource>
+													<Item>ПараметрыНастраиваемые</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПараметрыНастраиваемыеСостояниеПросмотраКонтекстноеМеню" id="203"/>
+												<ExtendedTooltip name="ПараметрыНастраиваемыеСостояниеПросмотраРасширеннаяПодсказка" id="204"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ПараметрыНастраиваемыеУправлениеПоиском" id="205">
+												<AdditionSource>
+													<Item>ПараметрыНастраиваемые</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ПараметрыНастраиваемыеУправлениеПоискомКонтекстноеМеню" id="206"/>
+												<ExtendedTooltip name="ПараметрыНастраиваемыеУправлениеПоискомРасширеннаяПодсказка" id="207"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="OnChange">ПараметрыНастраиваемыеПриИзменении</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="ПараметрыНастраиваемыеЗначениев1сЛатиницей" id="247">
+													<DataPath>ПараметрыНастраиваемые.Значениев1сЛатиницей</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Значение в 1с внутреннее</v8:content>
+														</v8:item>
+													</Title>
+													<TitleBackColor>style:FormBackColor</TitleBackColor>
+													<EditMode>EnterOnInput</EditMode>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<InputHint>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ClientPhoto</v8:content>
+														</v8:item>
+													</InputHint>
+													<ContextMenu name="ПараметрыНастраиваемыеЗначениев1сЛатиницейКонтекстноеМеню" id="248"/>
+													<ExtendedTooltip name="ПараметрыНастраиваемыеЗначениев1сЛатиницейРасширеннаяПодсказка" id="249"/>
+													<Events>
+														<Event name="OnChange">ПараметрыНастраиваемыеЗначениев1сЛатиницейПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="ПараметрыНастраиваемыеЗначение1с" id="208">
+													<DataPath>ПараметрыНастраиваемые.Значение1с</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Значение в 1с в комментарии</v8:content>
+														</v8:item>
+													</Title>
+													<TitleBackColor>style:FormBackColor</TitleBackColor>
+													<EditMode>EnterOnInput</EditMode>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<InputHint>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Фото клиента</v8:content>
+														</v8:item>
+													</InputHint>
+													<ContextMenu name="ПараметрыНастраиваемыеЗначение1сКонтекстноеМеню" id="209"/>
+													<ExtendedTooltip name="ПараметрыНастраиваемыеЗначение1сРасширеннаяПодсказка" id="210"/>
+													<Events>
+														<Event name="OnChange">ПараметрыНастраиваемыеЗначение1сПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="ПараметрыНастраиваемыеПеременнаяБота" id="211">
+													<DataPath>ПараметрыНастраиваемые.ПеременнаяБота</DataPath>
+													<TitleBackColor>style:FormBackColor</TitleBackColor>
+													<EditMode>EnterOnInput</EditMode>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<InputHint>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>photo</v8:content>
+														</v8:item>
+													</InputHint>
+													<ContextMenu name="ПараметрыНастраиваемыеПеременнаяБотаКонтекстноеМеню" id="212"/>
+													<ExtendedTooltip name="ПараметрыНастраиваемыеПеременнаяБотаРасширеннаяПодсказка" id="213"/>
+													<Events>
+														<Event name="OnChange">ПараметрыНастраиваемыеПеременнаяБотаПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+								<LabelDecoration name="ДекорацияВысота2" id="222">
+									<ContextMenu name="ДекорацияВысота2КонтекстноеМеню" id="223"/>
+									<ExtendedTooltip name="ДекорацияВысота2РасширеннаяПодсказка" id="224"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаПоляДляКопирования" id="227">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа поля для копирования</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Поля для копирования</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПоляДляКопированияРасширеннаяПодсказка" id="228"/>
+									<ChildItems>
+										<InputField name="ЗапросУРЛ" id="229">
+											<DataPath>ЗапросУРЛ</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>URL запроса</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Top</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Height>1</Height>
+											<HorizontalStretch>true</HorizontalStretch>
+											<MultiLine>true</MultiLine>
+											<ContextMenu name="ЗапросУРЛКонтекстноеМеню" id="230"/>
+											<ExtendedTooltip name="ЗапросУРЛРасширеннаяПодсказка" id="231"/>
+										</InputField>
+										<InputField name="ЗапросЗаголовки" id="235">
+											<DataPath>ЗапросЗаголовки</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Заголовок запроса</v8:content>
+												</v8:item>
+											</Title>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Height>2</Height>
+											<HorizontalStretch>true</HorizontalStretch>
+											<MultiLine>true</MultiLine>
+											<ContextMenu name="ЗапросЗаголовкиКонтекстноеМеню" id="236"/>
+											<ExtendedTooltip name="ЗапросЗаголовкиРасширеннаяПодсказка" id="237"/>
+										</InputField>
+										<InputField name="ЗапросТело" id="232">
+											<DataPath>ЗапросТело</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>JSON параметры</v8:content>
+												</v8:item>
+											</Title>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Height>3</Height>
+											<HorizontalStretch>true</HorizontalStretch>
+											<MultiLine>true</MultiLine>
+											<ContextMenu name="ЗапросТелоКонтекстноеМеню" id="233"/>
+											<ExtendedTooltip name="ЗапросТелоРасширеннаяПодсказка" id="234"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<LabelDecoration name="ДекорацияВысота3" id="238">
+									<ContextMenu name="ДекорацияВысота3КонтекстноеМеню" id="239"/>
+									<ExtendedTooltip name="ДекорацияВысота3РасширеннаяПодсказка" id="240"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаИнструк" id="187">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа инструк</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа инструк</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаИнструкРасширеннаяПодсказка" id="188"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияКакНастроить" id="241">
+											<TextColor>style:FieldTextColor</TextColor>
+											<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Инструкция по настройке в боте (развернуть)</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="ДекорацияКакНастроитьКонтекстноеМеню" id="242"/>
+											<ExtendedTooltip name="ДекорацияКакНастроитьРасширеннаяПодсказка" id="243"/>
+											<Events>
+												<Event name="Click">ДекорацияКакНастроитьНажатие</Event>
+											</Events>
+										</LabelDecoration>
+										<LabelDecoration name="ДекорацияИнстукц" id="189">
+											<Visible>false</Visible>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<VerticalStretch>true</VerticalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Подготовка в боте:
+- В настройках проекта бота в разделе "Конструктор воронок" необходимо создать дополнительный блок для отправки данных в 1с.
+- Предварительно в конструкторе необходимо создать переменные Имя и Телефон (см. Инстуркцию по созданию переменных в боте).
+- Также можно добавлять необязательные переменные в боте для сохранения их в 1с в комментарий к заявке.
+_______________________________________________
+
+Настройка в 1с:
+
+ВАЖНО: Перед настройкой убедитесь, что после добавления расширения была произведена перепубликация базы с настройкой "Публиковать HTTP сервисы расширений по умолчанию".
+
+1) Выберите Структурную единицу и заполните Внешний путь к текущей базе.
+
+2) Скопируйте названия переменных (Имя и Телефон) из бота в соответствующие поля в 1с.
+
+3) При необходимости возможно добавлять дополнительные переменные 
+(Значение в 1с внутреннее - ИмяПеременной для внутр учета в 1с (латиница)
+Значение в 1с комментарий - Название переменной, что будет в комментарии
+Переменная бота - ИмяПеременной, что укажите в боте)
+
+4) Скопировать сгенерированные поля в соответствующие в настройках блока в боте, сохранить.
+
+</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияИнстукцКонтекстноеМеню" id="190"/>
+											<ExtendedTooltip name="ДекорацияИнстукцРасширеннаяПодсказка" id="191"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<LabelDecoration name="ДекорацияВысота" id="130">
+									<ContextMenu name="ДекорацияВысотаКонтекстноеМеню" id="131"/>
+									<ExtendedTooltip name="ДекорацияВысотаРасширеннаяПодсказка" id="132"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаПодвал" id="152">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа подвал</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа подвал</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПодвалРасширеннаяПодсказка" id="153"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаУдалить" id="154">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа удалить</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа удалить</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Width>15</Width>
+											<Behavior>Usual</Behavior>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаУдалитьРасширеннаяПодсказка" id="155"/>
+											<ChildItems>
+												<Button name="Удалить" id="156">
+													<Type>UsualButton</Type>
+													<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+													<CommandName>Form.Command.УдалитьИЗакрыть</CommandName>
+													<TextColor>style:SpecialTextColor</TextColor>
+													<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Удалить</v8:content>
+														</v8:item>
+													</Title>
+													<ShapeRepresentation>None</ShapeRepresentation>
+													<ExtendedTooltip name="УдалитьРасширеннаяПодсказка" id="157"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаСохранитьИЗакрыть" id="133">
+											<Title>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Group card toadd</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа сохранить текст заметки</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Group save text notes</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Width>15</Width>
+											<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+											<GroupVerticalAlign>Bottom</GroupVerticalAlign>
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<BackColor>style:ImportantColor</BackColor>
+											<ExtendedTooltip name="ГруппаСохранитьИЗакрытьРасширеннаяПодсказка" id="134"/>
+											<ChildItems>
+												<Button name="Сохранить" id="135">
+													<Type>UsualButton</Type>
+													<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+													<CommandName>Form.StandardCommand.WriteAndClose</CommandName>
+													<Font ref="style:NormalTextFont" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Сохранить</v8:content>
+														</v8:item>
+													</Title>
+													<ShapeRepresentation>None</ShapeRepresentation>
+													<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="136"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ВнешниеСистемы</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="Webhook" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Webhook</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Пользователь" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пользователь</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Пароль" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пароль</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПутьКБазе" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к базе</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="п_Имя" id="4">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="п_Телефон" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>П телефон</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПараметрыНастраиваемые" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры настраиваемые</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Значение1с" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение1с</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПеременнаяБота" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Переменная бота</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Значениев1сЛатиницей" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значениев1с латиницей</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ЗапросУРЛ" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запрос УРЛ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗапросТело" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запрос тело</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗапросЗаголовки" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запрос заголовки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗначениеЛогПароля_Base64" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значение лог пароля base64</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СкопироватьАдресОбработчика" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скопировать адрес обработчика</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скопировать адрес обработчика</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СкопироватьURL</Action>
+		</Command>
+		<Command name="СоздатьКлюч" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать ключ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать ключ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьКлюч</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="УдалитьИЗакрыть" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить и закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить и закрыть</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УдалитьИЗакрыть</Action>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>0</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

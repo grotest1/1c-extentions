@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="a4d1ad43-cb8e-4333-b1ff-4228d66f2931">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыНачисленийУдержаний" category="Ref">
+				<xr:TypeId>8a896bd2-9cbd-436d-8cef-a317a80afe28</xr:TypeId>
+				<xr:ValueId>5dd8835c-bba0-41a1-a198-a272bea29b33</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыНачисленийУдержаний" category="Manager">
+				<xr:TypeId>7b0ba05e-9458-4a0a-a8de-114ef16fcd41</xr:TypeId>
+				<xr:ValueId>eab1d985-1267-44f5-9f3b-c50bd78af251</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыНачисленийУдержаний" category="List">
+				<xr:TypeId>534bee58-ec63-4f56-8d68-07aa800b80ed</xr:TypeId>
+				<xr:ValueId>ec63decd-7319-413e-81f3-963119b76cf1</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыНачисленийУдержаний</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>71a419e9-7d83-44c9-8b59-7ccc4d9e7812</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="6b85b529-d04a-40b8-ac7b-936cbdd97448">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Оклад</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c8f9fce6-4d84-425d-8558-2c5f8b4553c5</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ff188f6e-4562-42b8-b423-9f1b79cbaa29">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Тариф</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>76ef139b-dafa-4fd2-b516-81ef50b1bffb</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="03dd912f-9b49-474c-91bd-b38c6274116b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Процент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>06d5c26c-4fbc-4c5c-b899-d8bc4dd10ce5</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3cdb05a5-8638-4a17-8495-bf0c0fc2a391">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Прочее</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a6f450f9-5b99-4616-97e2-f50e051bbc1e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

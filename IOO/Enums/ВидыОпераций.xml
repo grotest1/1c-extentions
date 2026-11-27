@@ -1,0 +1,342 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="a4409d4c-4540-4443-b818-facbc804546c">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыОпераций" category="Ref">
+				<xr:TypeId>78c3e007-ed1a-4dc9-9032-c225d987fe8e</xr:TypeId>
+				<xr:ValueId>8e2a8f79-ba7c-41cb-97f3-4d7286eb2892</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыОпераций" category="Manager">
+				<xr:TypeId>04e9231e-6909-4db3-b1fe-ea469f2334b5</xr:TypeId>
+				<xr:ValueId>0b4430bc-5cdf-4df2-aea0-3a20167321ef</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыОпераций" category="List">
+				<xr:TypeId>b638361f-8d75-4cb6-8f29-d1788199e00a</xr:TypeId>
+				<xr:ValueId>298181d2-37f9-413b-abc8-b019cacb9371</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыОпераций</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>96d1b510-9268-4392-9928-dfd681ef9447</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="b16fa539-755a-4f15-835d-224f140d0a7d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОплатаОтКлиента</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6367d40e-075c-41e1-bbba-6d671d79cfbf</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0baee7a9-1133-4f5a-aa52-73fb38fdd736">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВзносНаЛицевойСчет</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ae54200c-3018-454c-8c97-2cf9210f52d3</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e8c5c363-aea9-4758-a295-2838aba107ce">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозвратПоставщику</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e454090c-3d45-4697-a293-dd480d47b84b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="576a6703-a554-43f0-9c78-64dd48ede1de">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоступлениеИзБанка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c91bfc73-b501-400e-a8ad-f19745649af7</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d9fd90ab-17f2-43c8-af0c-5ba3ba8e099c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВводОстатков</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e09b1b7f-2327-4c69-b8ea-b6ed542407d6</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3c81dd25-79d1-457a-b38c-24a26be0c738">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозвратОтПодотчетника</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1654f23f-4ae4-482b-99f6-3b988e25c7c0</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d898276c-13cf-4dfd-99ea-b8c98a3a7d33">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОплатаОтСтраховойКомпании</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ad04833c-dc16-4d09-bdc8-e48a70c730e3</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b235186f-5cbe-4c55-a2d4-21ea751a69bb">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоступлениеОтЭквайера</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6d655aad-a251-4b57-b7fa-e2ff354f898e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="cdc46f41-0f89-493c-81b3-1eb9828b042d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозвратНалога</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>69401c08-5b14-4a62-87c7-4be63d2da6ec</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="00a84ca2-d36d-4475-a548-f2d0dda5a427">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозвратЗайма</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a81bff5b-14f9-4dad-b203-14bd5aef1793</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c4b1413d-46aa-426b-bceb-89df531730b7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВзносУчредителя</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>75dc21fa-33bd-4a89-9ea6-0f7583de8d83</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="efc6245f-253c-4b35-ac99-5f2f124c0200">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПрочееПоступление</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>df43b555-53c1-4523-8d07-ec79862e233a</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d58d4cfd-4d19-449b-8c88-59cf9c22dbd9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозвратОшибочнойОплатыКлиенту</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>23d9931c-2921-4e9d-99ff-fdc60f93b17d</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="144d16c4-4265-48b1-a4d9-24e71646cc25">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыбытиеВКассу</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ea9ff380-eb51-4f7e-bb2f-42cc8f9f9381</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="22e725fc-2fe8-4e76-b4b4-34f4d7dcb26b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозвратСЛицевогоСчета</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>19e9e6d8-2f61-44f5-8de2-def3bf31f4b6</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3b2a3a48-f76e-4ecd-b705-82b9ad5ec98f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыплатаДивидендовУчредителю</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a3a331ea-b62e-4fc0-9095-0947e58fea1e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="5441e016-888f-48e1-8f61-d4167f50950b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозвратОплатыКлиенту</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e3ff911e-bbb2-40e2-8f8a-16307d710c1d</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f38f783e-ed91-4569-bcca-aaa030088d53">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СдачаНаличныхВБанк</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>666d819e-38c0-446a-923e-0fb9c2e6098b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bcde7697-2b94-4bc2-b661-75b2ba448224">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозвратОплатыСтраховойКомпании</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>727badae-1ea6-4130-8dac-f14682b1ef1c</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="66d73b01-e57c-4d36-88c1-0dc8f41b344b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОплатаПоставщику</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>baea9094-7e26-4fc2-8f31-d9ae9ad21df4</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="57a8f67c-36f9-487e-9e03-73de1d32bcac">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыдачаПодотчетнику</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3ad74447-2269-4f02-a3cd-d3e568a9b0e4</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7a9142a5-942e-4be7-b2c0-c0e9919d365b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыплатаЗаработнойПлаты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>dcd21729-512f-4987-ac77-6cc16f52d3d1</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="674ff8c8-d2dd-40a7-ae97-feb70f02456a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗарплатаПоВедомости</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5a391513-8064-4151-ad12-45ebf2344f5a</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ee91c072-e89c-4ca3-b9c7-d16c943a551d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗарплатаСотруднику</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>577d77f1-cae3-4545-bf20-fb7b37cceb89</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c2a6cc08-c40a-4a2e-abf7-7ee77005bc91">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыдачаЗайма</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3916fabd-c011-4e8a-8561-5098396f9b9a</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7335351a-c104-4e7e-88f5-39efedeae73f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыбытиеВОперационнуюКассу</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>29e9f5bf-cc0b-49b2-a7c8-5a5f426947c9</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c610c914-613a-40ea-85f9-a4388788571e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОплатаНалога</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>10e57bff-da39-405d-a9f3-aa053b90abaa</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c7f82229-1ea6-449b-a450-ac4a935e96b9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СдачаРозничнойВыручкиВКассуПредприятия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6db33d34-f907-4a68-87a6-0d44cb0149d7</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b1d24fff-50aa-4af2-bc1b-aabfb4f3199c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПрочееСписание</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a365e0dd-b406-4058-9a7d-8ac4f1dc4cea</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="599d92dc-cab8-4f5c-936f-6e6fe613421f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозвратОплатыОтПоставщика</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>bd8522f5-e78d-47fb-a7ef-5df09825712c</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="53e19124-8ad3-4fdc-ac5f-53fecfa62f73">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозвратЗаработнойПлаты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>877801f4-6d8c-480e-a2a7-07f25716b008</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a869b4f8-4cfa-4d68-81a4-a988fbad8968">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоступлениеИзКассы</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ca5e1e65-83ac-4580-b816-484d23c0d05b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="504015c5-d539-4690-9e00-5f13a017310d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоступлениеРозничнойВыручкиИзОперационнойКассы</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>56e5ce07-df53-4cd5-91bd-578a07db0498</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c31603ff-89d5-4da4-9a69-635c27590054">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоступлениеИзКассыПредприятия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5568619d-c9f7-4c8a-9876-0ab3b04cfcab</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a750534b-593c-4ce1-a3c3-f20a3b128021">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозвратОтПринципала</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0cca2319-dd71-4736-b591-937b7ecc1f64</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

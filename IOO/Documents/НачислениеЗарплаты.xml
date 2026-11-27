@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="df41beca-c95f-40a2-a164-8ecaf91189b9">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.НачислениеЗарплаты" category="Object">
+				<xr:TypeId>e4d40bb4-628b-41fb-ac1e-3b5401d731c4</xr:TypeId>
+				<xr:ValueId>6e0b7018-f8c2-4c1e-8b72-416d6db65cf9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.НачислениеЗарплаты" category="Ref">
+				<xr:TypeId>03fdc00d-9b5f-4df1-b3d1-27c9e5167566</xr:TypeId>
+				<xr:ValueId>916bd711-71e2-40aa-8d73-100a7ebab3d1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.НачислениеЗарплаты" category="Selection">
+				<xr:TypeId>4988463b-f829-4348-be01-9c0fde454cf4</xr:TypeId>
+				<xr:ValueId>ccfe2adf-8560-46d8-8f25-9b19e00ed532</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.НачислениеЗарплаты" category="List">
+				<xr:TypeId>88ba162a-c2bd-44f1-8e1c-07732d7e95b5</xr:TypeId>
+				<xr:ValueId>8e4f6727-5458-4511-a828-639bf890f72b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.НачислениеЗарплаты" category="Manager">
+				<xr:TypeId>461d655f-d32e-4439-8eeb-9b1461ce8711</xr:TypeId>
+				<xr:ValueId>e5bedc08-606d-48a7-abb9-971e207fd931</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>НачислениеЗарплаты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>4df3ee1f-f761-42fd-b89b-38a599b7e3c7</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<TabularSection uuid="608d4047-3737-4d55-9eb0-829ba66505a0">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.НачислениеЗарплаты.АвтоматическиеНачисленияИУдержания" category="TabularSection">
+						<xr:TypeId>f5adc32d-67e2-4a3d-8ffc-3afc53c895ee</xr:TypeId>
+						<xr:ValueId>7493c81f-4765-4871-aa20-bc6440a5b43d</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.НачислениеЗарплаты.АвтоматическиеНачисленияИУдержания" category="TabularSectionRow">
+						<xr:TypeId>d3449a56-0a45-4a6a-81ad-92b518184f95</xr:TypeId>
+						<xr:ValueId>e0ba7905-d226-4cd3-8e9e-1a7a5854cceb</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>АвтоматическиеНачисленияИУдержания</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2d4cf229-ed13-453f-a4fd-24372e514c58</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="63101cec-3424-4595-95bf-ab8f945d63c4">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Документ</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>27ff1e69-1d32-498e-bbfd-605f0f7c842f</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:DocumentRef</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<Command uuid="64677960-ee6a-4238-87e6-85e024f680d4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Печать</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e2c63610-8c76-4604-8a81-009e3984279f</ExtendedConfigurationObject>
+					<Group>CommandGroup.Печать</Group>
+				</Properties>
+			</Command>
+			<Command uuid="9bca7d1a-266f-4e57-bbc2-e39cf9e51378">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПечатьВедомость</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>077ff42b-3f67-4870-b0d9-ae23b4e1e782</ExtendedConfigurationObject>
+					<Group>CommandGroup.Печать</Group>
+				</Properties>
+			</Command>
+			<Command uuid="9be7afc5-c44f-4198-9c7d-07ae675b3fed">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>РасшифровкаНачисления</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>92c663bb-6287-4e32-bac0-c958c5c4d828</ExtendedConfigurationObject>
+					<Group>CommandGroup.Печать</Group>
+				</Properties>
+			</Command>
+			<Command uuid="46c1caa9-e1b0-46f7-a51e-c20f926e1740">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>РасшифровкаНачисленияПодробно</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d0727ce5-7125-4f8a-81ed-af5f349a9169</ExtendedConfigurationObject>
+					<Group>CommandGroup.Печать</Group>
+				</Properties>
+			</Command>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

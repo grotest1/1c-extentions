@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="29600120-058b-40c2-b0fd-b73d12d37746">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СпособПредоставленияСкидки" category="Ref">
+				<xr:TypeId>d2151198-12f6-4278-ae93-d2742f5b33e7</xr:TypeId>
+				<xr:ValueId>7dee1d15-5078-4800-86c9-48bb060abcb1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СпособПредоставленияСкидки" category="Manager">
+				<xr:TypeId>1ad692a1-68a3-42b9-9b91-1e199be6febd</xr:TypeId>
+				<xr:ValueId>e15b114d-1c10-4b24-83ce-016ae65543f0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СпособПредоставленияСкидки" category="List">
+				<xr:TypeId>d8e08e2c-e862-4c73-9425-0409762d375d</xr:TypeId>
+				<xr:ValueId>81305df0-a99f-460b-888a-0273b42a8066</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СпособПредоставленияСкидки</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>4a712e40-a85d-4b9e-a07e-f248845ff532</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="8ec68f04-235c-4fcd-8297-b987c04e2f30">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Подарок</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>36a20433-bade-4c0f-9482-dd48ecd1893f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

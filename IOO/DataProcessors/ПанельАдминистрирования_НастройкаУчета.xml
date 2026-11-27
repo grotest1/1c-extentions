@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<DataProcessor uuid="bc62ae76-db96-40c5-8e36-a42d5489b019">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.ПанельАдминистрирования_НастройкаУчета" category="Object">
+				<xr:TypeId>9d290570-a0b3-42f1-b5de-9596602cfd86</xr:TypeId>
+				<xr:ValueId>2419a971-4753-418b-a368-f19085cdb6b9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.ПанельАдминистрирования_НастройкаУчета" category="Manager">
+				<xr:TypeId>203fdb97-157f-4e13-b8cb-82f33fc5a427</xr:TypeId>
+				<xr:ValueId>b6783701-b01c-4813-9de7-e6df26f4e410</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПанельАдминистрирования_НастройкаУчета</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6415215a-1a24-4413-878e-71f797e8e964</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>РазделКлиенты</Form>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>

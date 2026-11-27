@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="e65c433f-2eac-4ab5-ba00-196ea4698c65">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыНоминаловПодарочныхСертификатов" category="Ref">
+				<xr:TypeId>d4e9eb7e-f598-4c78-ad83-594ad724fedb</xr:TypeId>
+				<xr:ValueId>ab9e6ddd-d0a5-4c14-b176-55b353395de9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыНоминаловПодарочныхСертификатов" category="Manager">
+				<xr:TypeId>64247ec8-d514-4232-ac0a-d3772ede1201</xr:TypeId>
+				<xr:ValueId>4b1f01c3-4aa1-4d87-909f-dec4f72f09a5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыНоминаловПодарочныхСертификатов" category="List">
+				<xr:TypeId>785a8ef2-aa08-4073-bf8b-d60cfd8c1338</xr:TypeId>
+				<xr:ValueId>59d75d89-c04b-42e2-8bfd-d14541799473</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыНоминаловПодарочныхСертификатов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d8535104-7850-40b9-b10e-cb6699e942ee</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="f239147e-8594-403d-a2c1-0eddf7185f60">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Фиксированный</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>af4220fd-9b3b-4487-9bed-ac7dead347b8</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="680c3583-c7e3-40cc-b954-f38b472a6623">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОпределяетсяПриПродаже</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5a86240f-0059-417e-869b-5ab5b5d8f95f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

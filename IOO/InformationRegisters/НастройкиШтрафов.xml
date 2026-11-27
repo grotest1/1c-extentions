@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="7e97c079-2500-4ed4-aa21-645bee0f5b2f">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.НастройкиШтрафов" category="Record">
+				<xr:TypeId>be7fb6e1-717e-47c2-a6cb-92144694cca1</xr:TypeId>
+				<xr:ValueId>19c10054-c7ec-4867-9fa5-7c9692f807e1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.НастройкиШтрафов" category="Manager">
+				<xr:TypeId>2f4e4377-2340-476f-87fe-7c3cb8abc223</xr:TypeId>
+				<xr:ValueId>60e249ba-70ba-4322-a3d8-fe5e871e48d9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.НастройкиШтрафов" category="Selection">
+				<xr:TypeId>70dc47fd-a14a-4aff-ab86-beed8d13020a</xr:TypeId>
+				<xr:ValueId>9b90f85e-9f13-4bfd-9c7f-907aa86fe21e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.НастройкиШтрафов" category="List">
+				<xr:TypeId>f7403fce-fb62-4412-b53d-b59fb22f72c3</xr:TypeId>
+				<xr:ValueId>67964460-8599-423e-9895-412dafdeb97c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.НастройкиШтрафов" category="RecordSet">
+				<xr:TypeId>e0a3e57f-c9bd-4014-a2c4-e5b54e413164</xr:TypeId>
+				<xr:ValueId>bfd358b9-b7d2-4919-b238-97c1ab7fd02b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.НастройкиШтрафов" category="RecordKey">
+				<xr:TypeId>4604dbe5-fccc-49c5-b8ea-d76beaf3eeb4</xr:TypeId>
+				<xr:ValueId>cfbd6c3b-37e9-447d-bcbe-db82f3dac219</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.НастройкиШтрафов" category="RecordManager">
+				<xr:TypeId>cc99bf17-41c1-4744-be66-ada9cfbc6172</xr:TypeId>
+				<xr:ValueId>8e7e10fd-a7eb-46ab-8550-fd0e47084892</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>НастройкиШтрафов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>e19952ac-5299-4915-9a68-c92cdf1b4cf1</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаЗаписи</Form>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

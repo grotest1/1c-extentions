@@ -1,0 +1,786 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockWholeInterface</WindowOpeningMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаВыравнивание" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа выравнивание</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа выравнивание</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>50</Width>
+			<HorizontalStretch>false</HorizontalStretch>
+			<Group>Vertical</Group>
+			<VerticalSpacing>Double</VerticalSpacing>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ThroughAlign>Use</ThroughAlign>
+			<ExtendedTooltip name="ГруппаВыравниваниеРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<LabelDecoration name="ДекорацияИнтервал1" id="33">
+					<Font ref="style:NormalTextFont" height="4" kind="StyleItem" scale="100"/>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДекорацияИнтервал1КонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="ДекорацияИнтервал1РасширеннаяПодсказка" id="35"/>
+				</LabelDecoration>
+				<UsualGroup name="ГруппаЦветаИнтерваловКалендаря" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа цвета интервалов календаря</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Интервалы календаря</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+					<Behavior>Usual</Behavior>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЦветаИнтерваловКалендаряРасширеннаяПодсказка" id="4"/>
+					<ChildItems>
+						<Table name="ТабЦветаИнтерваловКалендаря" id="5">
+							<Representation>List</Representation>
+							<Width>33</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>33</MaxWidth>
+							<Height>4</Height>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<MaxHeight>4</MaxHeight>
+							<HeightInTableRows>4</HeightInTableRows>
+							<HeightControlVariant>UseHeightInFormRows</HeightControlVariant>
+							<AutoMaxRowsCount>false</AutoMaxRowsCount>
+							<HorizontalScrollBar>DontUse</HorizontalScrollBar>
+							<VerticalScrollBar>DontUse</VerticalScrollBar>
+							<HorizontalStretch>false</HorizontalStretch>
+							<VerticalStretch>false</VerticalStretch>
+							<DataPath>ТабЦветаИнтерваловКалендаря</DataPath>
+							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТабЦветаИнтерваловКалендаряКонтекстноеМеню" id="6">
+								<Autofill>false</Autofill>
+							</ContextMenu>
+							<AutoCommandBar name="ТабЦветаИнтерваловКалендаряКоманднаяПанель" id="7">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ТабЦветаИнтерваловКалендаряРасширеннаяПодсказка" id="8"/>
+							<SearchStringAddition name="ТабЦветаИнтерваловКалендаряСтрокаПоиска" id="9">
+								<Enabled>false</Enabled>
+								<AdditionSource>
+									<Item>ТабЦветаИнтерваловКалендаря</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТабЦветаИнтерваловКалендаряСтрокаПоискаКонтекстноеМеню" id="10"/>
+								<ExtendedTooltip name="ТабЦветаИнтерваловКалендаряСтрокаПоискаРасширеннаяПодсказка" id="11"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТабЦветаИнтерваловКалендаряСостояниеПросмотра" id="12">
+								<Enabled>false</Enabled>
+								<AdditionSource>
+									<Item>ТабЦветаИнтерваловКалендаря</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТабЦветаИнтерваловКалендаряСостояниеПросмотраКонтекстноеМеню" id="13"/>
+								<ExtendedTooltip name="ТабЦветаИнтерваловКалендаряСостояниеПросмотраРасширеннаяПодсказка" id="14"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТабЦветаИнтерваловКалендаряУправлениеПоиском" id="15">
+								<Enabled>false</Enabled>
+								<AdditionSource>
+									<Item>ТабЦветаИнтерваловКалендаря</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТабЦветаИнтерваловКалендаряУправлениеПоискомКонтекстноеМеню" id="16"/>
+								<ExtendedTooltip name="ТабЦветаИнтерваловКалендаряУправлениеПоискомРасширеннаяПодсказка" id="17"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="BeforeAddRow">ТабЦветаИнтерваловКалендаряПередНачаломДобавления</Event>
+								<Event name="BeforeDeleteRow">ТабЦветаИнтерваловКалендаряПередУдалением</Event>
+								<Event name="BeforeRowChange">ТабЦветаИнтерваловКалендаряПередНачаломИзменения</Event>
+								<Event name="OnChange">ТабЦветаИнтерваловКалендаряПриИзменении</Event>
+							</Events>
+							<ChildItems>
+								<InputField name="ТабЦветаИнтерваловКалендаряЦвет" id="18">
+									<DataPath>ТабЦветаИнтерваловКалендаря.ЦветНазвание</DataPath>
+									<Enabled>false</Enabled>
+									<TitleBackColor>style:FormBackColor</TitleBackColor>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<EditMode>EnterOnInput</EditMode>
+									<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+									<ContextMenu name="ТабЦветаИнтерваловКалендаряЦветКонтекстноеМеню" id="19"/>
+									<ExtendedTooltip name="ТабЦветаИнтерваловКалендаряЦветРасширеннаяПодсказка" id="20"/>
+								</InputField>
+								<InputField name="ТабЦветаИнтерваловКалендаряЗначениеОт" id="21">
+									<DataPath>ТабЦветаИнтерваловКалендаря.ЗначениеОт</DataPath>
+									<TitleBackColor>style:FormBackColor</TitleBackColor>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<EditMode>EnterOnInput</EditMode>
+									<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+									<Width>4</Width>
+									<Format>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ЧН=0</v8:content>
+										</v8:item>
+									</Format>
+									<EditFormat>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ЧН=0</v8:content>
+										</v8:item>
+									</EditFormat>
+									<ContextMenu name="ТабЦветаИнтерваловКалендаряЗначениеОтКонтекстноеМеню" id="22"/>
+									<ExtendedTooltip name="ТабЦветаИнтерваловКалендаряЗначениеОтРасширеннаяПодсказка" id="23"/>
+								</InputField>
+								<InputField name="ТабЦветаИнтерваловКалендаряЗначениеДо" id="24">
+									<DataPath>ТабЦветаИнтерваловКалендаря.ЗначениеДо</DataPath>
+									<TitleBackColor>style:FormBackColor</TitleBackColor>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<EditMode>EnterOnInput</EditMode>
+									<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+									<Width>4</Width>
+									<Format>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ЧН=0</v8:content>
+										</v8:item>
+									</Format>
+									<EditFormat>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ЧН=0</v8:content>
+										</v8:item>
+									</EditFormat>
+									<ContextMenu name="ТабЦветаИнтерваловКалендаряЗначениеДоКонтекстноеМеню" id="25"/>
+									<ExtendedTooltip name="ТабЦветаИнтерваловКалендаряЗначениеДоРасширеннаяПодсказка" id="26"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="СотрудникОтправкиСлужебныхЗадач" id="39">
+					<DataPath>СотрудникОтправкиСлужебныхЗадач</DataPath>
+					<ContextMenu name="СотрудникОтправкиСлужебныхЗадачКонтекстноеМеню" id="40"/>
+					<ExtendedTooltip name="СотрудникОтправкиСлужебныхЗадачРасширеннаяПодсказка" id="41"/>
+				</InputField>
+				<CheckBoxField name="ОграничитьЗаморозкуОстаткомДнейЧПУ" id="45">
+					<DataPath>ОграничитьЗаморозкуОстаткомДнейЧПУ</DataPath>
+					<CheckBoxType>Switcher</CheckBoxType>
+					<ContextMenu name="ОграничитьЗаморозкуОстаткомДнейЧПУКонтекстноеМеню" id="46"/>
+					<ExtendedTooltip name="ОграничитьЗаморозкуОстаткомДнейЧПУРасширеннаяПодсказка" id="47"/>
+				</CheckBoxField>
+				<InputField name="МодификаторВоскрешения" id="64">
+					<DataPath>МодификаторВоскрешения</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="МодификаторВоскрешенияКонтекстноеМеню" id="65"/>
+					<ExtendedTooltip name="МодификаторВоскрешенияРасширеннаяПодсказка" id="66"/>
+				</InputField>
+				<UsualGroup name="ГруппаПрочиеПоступления" id="67">
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Прочие поступления</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+					<VerticalSpacing>Single</VerticalSpacing>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПрочиеПоступленияРасширеннаяПодсказка" id="68"/>
+					<ChildItems>
+						<Table name="СотрудникиРедактируютПДС_ЛС" id="48">
+							<Representation>List</Representation>
+							<Height>4</Height>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<MaxHeight>4</MaxHeight>
+							<HeightInTableRows>4</HeightInTableRows>
+							<HeightControlVariant>UseHeightInTableRows</HeightControlVariant>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>СотрудникиРедактируютПДС_ЛС</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СотрудникиРедактируютПДС_ЛСКонтекстноеМеню" id="49"/>
+							<AutoCommandBar name="СотрудникиРедактируютПДС_ЛСКоманднаяПанель" id="50">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СотрудникиРедактируютПДС_ЛСРасширеннаяПодсказка" id="51"/>
+							<SearchStringAddition name="СотрудникиРедактируютПДС_ЛССтрокаПоиска" id="52">
+								<AdditionSource>
+									<Item>СотрудникиРедактируютПДС_ЛС</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СотрудникиРедактируютПДС_ЛССтрокаПоискаКонтекстноеМеню" id="53"/>
+								<ExtendedTooltip name="СотрудникиРедактируютПДС_ЛССтрокаПоискаРасширеннаяПодсказка" id="54"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СотрудникиРедактируютПДС_ЛССостояниеПросмотра" id="55">
+								<AdditionSource>
+									<Item>СотрудникиРедактируютПДС_ЛС</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СотрудникиРедактируютПДС_ЛССостояниеПросмотраКонтекстноеМеню" id="56"/>
+								<ExtendedTooltip name="СотрудникиРедактируютПДС_ЛССостояниеПросмотраРасширеннаяПодсказка" id="57"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СотрудникиРедактируютПДС_ЛСУправлениеПоиском" id="58">
+								<AdditionSource>
+									<Item>СотрудникиРедактируютПДС_ЛС</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СотрудникиРедактируютПДС_ЛСУправлениеПоискомКонтекстноеМеню" id="59"/>
+								<ExtendedTooltip name="СотрудникиРедактируютПДС_ЛСУправлениеПоискомРасширеннаяПодсказка" id="60"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="СотрудникиРедактируютПДС_ЛССотрудник" id="61">
+									<DataPath>СотрудникиРедактируютПДС_ЛС.Сотрудник</DataPath>
+									<TitleBackColor>style:FormBackColor</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СотрудникиРедактируютПДС_ЛССотрудникКонтекстноеМеню" id="62"/>
+									<ExtendedTooltip name="СотрудникиРедактируютПДС_ЛССотрудникРасширеннаяПодсказка" id="63"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<InputField name="ПрочееПоступлениеКоличествоДнейВыбораДокументовОснования" id="72">
+							<DataPath>ПрочееПоступлениеКоличествоДнейВыбораДокументовОснования</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Кол-во дней выбора документов оплаты</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПрочееПоступлениеКоличествоДнейВыбораДокументовОснованияКонтекстноеМеню" id="73"/>
+							<ExtendedTooltip name="ПрочееПоступлениеКоличествоДнейВыбораДокументовОснованияРасширеннаяПодсказка" id="74"/>
+						</InputField>
+						<InputField name="ПрочееПоступлениеПроцентОтОснОплаты" id="69">
+							<DataPath>ПрочееПоступлениеПроцентОтОснОплаты</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Макс процент документа Прочего зачисления от Основного</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<MaxValue xsi:type="xs:decimal">100</MaxValue>
+							<ContextMenu name="ПрочееПоступлениеПроцентОтОснОплатыКонтекстноеМеню" id="70"/>
+							<ExtendedTooltip name="ПрочееПоступлениеПроцентОтОснОплатыРасширеннаяПодсказка" id="71"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа1Занятия" id="75">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа1 занятия</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Занятия</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа1ЗанятияРасширеннаяПодсказка" id="76"/>
+					<ChildItems>
+						<Table name="ТабОграниченияЗаписиНаЗанятия" id="77">
+							<Representation>List</Representation>
+							<Height>4</Height>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<MaxHeight>4</MaxHeight>
+							<HeightInTableRows>4</HeightInTableRows>
+							<HeightControlVariant>UseHeightInTableRows</HeightControlVariant>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ТабОграниченияЗаписиНаЗанятия</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТабОграниченияЗаписиНаЗанятияКонтекстноеМеню" id="78"/>
+							<AutoCommandBar name="ТабОграниченияЗаписиНаЗанятияКоманднаяПанель" id="79">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ТабОграниченияЗаписиНаЗанятияРасширеннаяПодсказка" id="80"/>
+							<SearchStringAddition name="ТабОграниченияЗаписиНаЗанятияСтрокаПоиска" id="81">
+								<AdditionSource>
+									<Item>ТабОграниченияЗаписиНаЗанятия</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТабОграниченияЗаписиНаЗанятияСтрокаПоискаКонтекстноеМеню" id="82"/>
+								<ExtendedTooltip name="ТабОграниченияЗаписиНаЗанятияСтрокаПоискаРасширеннаяПодсказка" id="83"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТабОграниченияЗаписиНаЗанятияСостояниеПросмотра" id="84">
+								<AdditionSource>
+									<Item>ТабОграниченияЗаписиНаЗанятия</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТабОграниченияЗаписиНаЗанятияСостояниеПросмотраКонтекстноеМеню" id="85"/>
+								<ExtendedTooltip name="ТабОграниченияЗаписиНаЗанятияСостояниеПросмотраРасширеннаяПодсказка" id="86"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТабОграниченияЗаписиНаЗанятияУправлениеПоиском" id="87">
+								<AdditionSource>
+									<Item>ТабОграниченияЗаписиНаЗанятия</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТабОграниченияЗаписиНаЗанятияУправлениеПоискомКонтекстноеМеню" id="88"/>
+								<ExtendedTooltip name="ТабОграниченияЗаписиНаЗанятияУправлениеПоискомРасширеннаяПодсказка" id="89"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ТабОграниченияЗаписиНаЗанятияСегментНоменклатуры" id="90">
+									<DataPath>ТабОграниченияЗаписиНаЗанятия.СегментНоменклатуры</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сегмент ном-ры услуг ограничения записи</v8:content>
+										</v8:item>
+									</Title>
+									<TitleBackColor>style:FormBackColor</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ContextMenu name="ТабОграниченияЗаписиНаЗанятияСегментНоменклатурыКонтекстноеМеню" id="91"/>
+									<ExtendedTooltip name="ТабОграниченияЗаписиНаЗанятияСегментНоменклатурыРасширеннаяПодсказка" id="92"/>
+								</InputField>
+								<InputField name="ТабОграниченияЗаписиНаЗанятияМаксКоличествоЗанятий" id="96">
+									<DataPath>ТабОграниченияЗаписиНаЗанятия.МаксКоличествоЗанятий</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Макс кол занятий</v8:content>
+										</v8:item>
+									</Title>
+									<TitleBackColor>style:FormBackColor</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТабОграниченияЗаписиНаЗанятияМаксКоличествоЗанятийКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="ТабОграниченияЗаписиНаЗанятияМаксКоличествоЗанятийРасширеннаяПодсказка" id="98"/>
+								</InputField>
+								<InputField name="ТабОграниченияЗаписиНаЗанятияКоличествоДней" id="93">
+									<DataPath>ТабОграниченияЗаписиНаЗанятия.КоличествоДней</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Кол-во дней</v8:content>
+										</v8:item>
+									</Title>
+									<TitleBackColor>style:FormBackColor</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ContextMenu name="ТабОграниченияЗаписиНаЗанятияКоличествоДнейКонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="ТабОграниченияЗаписиНаЗанятияКоличествоДнейРасширеннаяПодсказка" id="95"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаРодственныеСвязи" id="99">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа родственные связи</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Родственные связи</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаРодственныеСвязиРасширеннаяПодсказка" id="100"/>
+					<ChildItems>
+						<InputField name="СегментСотрудников_МогутИзменятьВидРодСвязи" id="101">
+							<DataPath>СегментСотрудников_МогутИзменятьВидРодСвязи</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Могут изменять вид</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ограничено, если указан сегмент</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сегмент сотрудников</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="СегментСотрудников_МогутИзменятьВидРодСвязиКонтекстноеМеню" id="102"/>
+							<ExtendedTooltip name="СегментСотрудников_МогутИзменятьВидРодСвязиРасширеннаяПодсказка" id="103"/>
+							<Events>
+								<Event name="OnChange">СегментСотрудников_МогутИзменятьВидРодСвязиПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаОграничитьСозданиеКартКлиентовБезСогласияПД" id="104">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа ограничить создание карт клиентов без согласия ПД</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Согласие на обработку ПД</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОграничитьСозданиеКартКлиентовБезСогласияПДРасширеннаяПодсказка" id="105"/>
+					<ChildItems>
+						<CheckBoxField name="ОграничитьСозданиеКартКлиентовБезСогласияПД" id="106">
+							<DataPath>ОграничитьСозданиеКартКлиентовБезСогласияПД</DataPath>
+							<CheckBoxType>Switcher</CheckBoxType>
+							<ContextMenu name="ОграничитьСозданиеКартКлиентовБезСогласияПДКонтекстноеМеню" id="107"/>
+							<ExtendedTooltip name="ОграничитьСозданиеКартКлиентовБезСогласияПДРасширеннаяПодсказка" id="108"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<LabelDecoration name="ДекорацияИнтервал3" id="42">
+					<Font ref="style:NormalTextFont" height="4" kind="StyleItem" scale="100"/>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДекорацияИнтервал3КонтекстноеМеню" id="43"/>
+					<ExtendedTooltip name="ДекорацияИнтервал3РасширеннаяПодсказка" id="44"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаКнопкаСохранить" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа кнопка сохранить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group button save</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа кнопка сохранить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group button save</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>10</Width>
+			<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<BackColor>style:ImportantColor</BackColor>
+			<ExtendedTooltip name="ГруппаКнопкаСохранитьРасширеннаяПодсказка" id="30"/>
+			<ChildItems>
+				<Button name="КнопкаСохранитьИзменения" id="31">
+					<Type>UsualButton</Type>
+					<Width>10</Width>
+					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+					<CommandName>Form.Command.СохранитьНастройки</CommandName>
+					<TextColor>style:ЦветТекстКнопки</TextColor>
+					<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сохранить</v8:content>
+						</v8:item>
+					</Title>
+					<ShapeRepresentation>None</ShapeRepresentation>
+					<ExtendedTooltip name="КнопкаСохранитьИзмененияРасширеннаяПодсказка" id="32"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ТабЦветаИнтерваловКалендаря" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таб цвета интервалов календаря</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ЦветНазвание" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цвет</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗначениеОт" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>От</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>3</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗначениеДо" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>До</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>3</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Цвет" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цвет</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8ui:Color</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="СотрудникОтправкиСлужебныхЗадач" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сотрудник отправки служебных задач</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОграничитьЗаморозкуОстаткомДнейЧПУ" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ограничить заморозку остатком дней ЧПУ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СотрудникиРедактируютПДС_ЛС" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сотрудники редактируют ПДС ЛС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Сотрудник" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудники с правом редактировать автодоки ПДС на ЛС</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="МодификаторВоскрешения" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Модификатор воскрешения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПрочееПоступлениеПроцентОтОснОплаты" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочее поступление процент от осн оплаты</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>5</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПрочееПоступлениеКоличествоДнейВыбораДокументовОснования" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочее поступление количество дней выбора документов основания</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>4</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТабОграниченияЗаписиНаЗанятия" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таб ограничения записи на занятия</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="СегментНоменклатуры" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сегмент номенклатуры</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СегментыНоменклатуры</v8:Type>
+					</Type>
+				</Column>
+				<Column name="КоличествоДней" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество дней</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>3</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="МаксКоличествоЗанятий" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Макс количество занятий</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>3</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="СегментСотрудников_МогутИзменятьВидРодСвязи" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сегмент сотрудников могут изменять вид род связи</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СегментыСотрудников</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОграничитьСозданиеКартКлиентовБезСогласияПД" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ограничить создание карт клиентов без согласия ПД</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СохранитьНастройки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьНастройки</Action>
+		</Command>
+	</Commands>
+</Form>

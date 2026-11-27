@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="cd9b5363-2d81-4fcd-b7e1-3ae96fa864dd">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ИзменениеУсловийЧленстваПакетаУслуг" category="Object">
+				<xr:TypeId>9166049c-7762-475c-b91e-300e9c3ef06f</xr:TypeId>
+				<xr:ValueId>7694c97d-cb61-41c0-af0d-704d4c2fd6c0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ИзменениеУсловийЧленстваПакетаУслуг" category="Ref">
+				<xr:TypeId>cecefd63-ff92-417a-b087-e1da872f5eb6</xr:TypeId>
+				<xr:ValueId>9ee0e046-06ec-4483-ac1b-84fd4987087a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ИзменениеУсловийЧленстваПакетаУслуг" category="Selection">
+				<xr:TypeId>d8d9ce95-2e72-48ca-8293-f02053662fd4</xr:TypeId>
+				<xr:ValueId>2ecaf21c-b0f4-4ca0-98e6-8ba70876119f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ИзменениеУсловийЧленстваПакетаУслуг" category="List">
+				<xr:TypeId>a03010b2-a10c-4644-95ec-4ddc771542a3</xr:TypeId>
+				<xr:ValueId>d0987dd4-87ee-481a-bb70-4bdb7da92ab4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ИзменениеУсловийЧленстваПакетаУслуг" category="Manager">
+				<xr:TypeId>a1f2a317-4cb9-4d48-a476-3ffc85f7461b</xr:TypeId>
+				<xr:ValueId>0a8c12fe-f563-4e22-ac8e-4bce64a46a29</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ИзменениеУсловийЧленстваПакетаУслуг</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>24035d60-2b7c-452b-be5b-848f2b494242</ExtendedConfigurationObject>
+			<NumberType>String</NumberType>
+			<NumberLength>11</NumberLength>
+			<NumberAllowedLength>Variable</NumberAllowedLength>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="9f3abe61-16f1-41a0-895c-156f361aede8">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидОперации</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8111a34f-b3eb-47ac-b905-08c7700d3ee8</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ВидыМодификаторов</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="cf71dfa0-dd63-4e0e-86bb-d31867b3f6f0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НовыйВладелец</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>eaea0912-b100-4dc9-81de-6e1bd0a07a38</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="28090779-596b-4455-9092-4399e22b5b5c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Контрагент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d4b331c9-7c7b-44be-bc38-fcaedc8bc35d</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="a8aab88a-e989-4f3a-a02a-7aaa220848bf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЧленствоПакетУслуг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>53f10c03-525a-458b-9b84-0b92cbb8f57c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЧленствоПакетУслуг</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="0df301a6-0a29-4ffd-a36a-34fed9c5715e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОснованиеЧленствоПакетУслуг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>84302033-125b-41fb-8903-c0f35e01b9f7</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЧленствоПакетУслуг</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="8c4361e7-e666-4406-a3a6-ad923fb88b78">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Количество</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8bd45c3b-ad77-4828-ac65-197d3e113bda</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="aedd2efc-aafa-4f41-8cca-ce0daa0507ac">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Номенклатура</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>22a9a8b7-736e-4124-99d6-cf09beb344f2</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="26d784b6-3e8d-4a65-b4a3-f0c8eee96488">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтруктурнаяЕдиница</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a943f81e-eef6-481d-b67e-5c415a69d1bb</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтруктурныеЕдиницы</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d6146dc8-14ec-419c-8e07-779406c32a0c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>АвторДокумента</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d2fcf383-c906-4f09-91d9-23d32bf04531</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6cffdf02-0c74-41fa-90cf-f536765ce71a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидЦен</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6e42b2b7-6f50-404b-9e08-ea6aa5c8de5b</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаДокумента</Form>
+			<Form>ФормаСписка</Form>
+			<Form>ФормаДокументаТакси</Form>
+			<Form>ФормаСпискаТакси</Form>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

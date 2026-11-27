@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<DataProcessor uuid="d7421eb9-44df-4993-b8aa-fecf2143eea2">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.РабочийСтол" category="Object">
+				<xr:TypeId>1a7ba69d-6cc3-4b78-b908-67974a5d9676</xr:TypeId>
+				<xr:ValueId>94fec71c-2cf2-496f-849d-dc28fad9d16f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.РабочийСтол" category="Manager">
+				<xr:TypeId>e67d3b4d-b0c6-4e95-a2c4-680593b708b5</xr:TypeId>
+				<xr:ValueId>690009b9-0de3-4881-b2b9-950f3e35beff</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РабочийСтол</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b89bd687-d5e2-4d8b-8e76-a910e95588cb</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаМониторМенеджераПоПродажам_КОРП</Form>
+			<Form>ФормаИнтерфейсРецепциониста</Form>
+			<Form>ФормаМониторМенеджераПоПродлению_КОРП</Form>
+			<Form>ФормаНастройкиИнтерфейсаРецепции</Form>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>

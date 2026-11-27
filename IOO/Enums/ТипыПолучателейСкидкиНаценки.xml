@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="29efa252-dab1-49d8-8a47-52adc5cb7f82">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыПолучателейСкидкиНаценки" category="Ref">
+				<xr:TypeId>aab557df-f20a-49df-9ca4-cb8b7f43e742</xr:TypeId>
+				<xr:ValueId>a7113f44-6ae4-49b8-9897-88eff26a6fe5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыПолучателейСкидкиНаценки" category="Manager">
+				<xr:TypeId>838a21b0-33bf-4059-8b4b-64cb58d84bac</xr:TypeId>
+				<xr:ValueId>ed6c82d6-697e-4e5b-a9ff-e706e1352df0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыПолучателейСкидкиНаценки" category="List">
+				<xr:TypeId>1805c985-591a-4851-b202-2b72fc487dc2</xr:TypeId>
+				<xr:ValueId>8cf757e1-868e-477c-a0c2-c5ed7b8568d6</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыПолучателейСкидкиНаценки</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>42e6000c-d6cd-46c8-b417-47f4772cbaa0</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="58ef59d8-0017-4dbe-b08b-d5be5af22c41">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОграниченоСпискомКлиентов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>51a5dc12-1211-4c5d-aa0f-fdc1021c2cb7</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d24d7dce-3274-4607-9499-f17fa3b6d7b1">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОграниченоСегментомКлиентов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>da2f2d43-e560-4af6-8965-c19da008a400</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e58c4771-c96f-47c9-934d-ae253b0c6661">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОграниченоВидамиДисконтныхКарт</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>583cd374-b8a3-4c7c-95ca-4ef4c0beca8b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="be9767d3-c646-4ce6-8452-8b0fb1be8d24">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КлиентРекламныйИсточник</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2e25f5d9-63d9-4b8f-b43c-b2cf32957681</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

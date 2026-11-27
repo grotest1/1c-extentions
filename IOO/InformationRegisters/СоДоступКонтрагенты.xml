@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="cf0c9b05-dbfa-4f65-9865-724a4c34e429">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.СоДоступКонтрагенты" category="Record">
+				<xr:TypeId>f300519b-d5ff-47b4-a894-008eb629e35b</xr:TypeId>
+				<xr:ValueId>be2028ed-9807-4c4f-a399-2d99eccf2c17</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.СоДоступКонтрагенты" category="Manager">
+				<xr:TypeId>177cd026-71fa-4cea-adab-1470fd995dfd</xr:TypeId>
+				<xr:ValueId>318ec549-e260-4132-b2a6-818e2d253745</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.СоДоступКонтрагенты" category="Selection">
+				<xr:TypeId>5ce430a6-5342-4a57-ad74-860699069086</xr:TypeId>
+				<xr:ValueId>95be80aa-1b29-490e-bbd0-28af1eb134c3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.СоДоступКонтрагенты" category="List">
+				<xr:TypeId>fc05f04a-e1e1-4ad9-b49e-632394d72777</xr:TypeId>
+				<xr:ValueId>2df8fc0d-84f0-49b4-8453-a63a81eb0ee3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.СоДоступКонтрагенты" category="RecordSet">
+				<xr:TypeId>d1b4e071-398c-4aff-90c5-4aa8d8ba21b4</xr:TypeId>
+				<xr:ValueId>0f38e4e9-7f6d-4f75-9ee3-ce4de550d399</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.СоДоступКонтрагенты" category="RecordKey">
+				<xr:TypeId>2c7e5eb0-47b4-4741-beb3-1a419ab88872</xr:TypeId>
+				<xr:ValueId>699478c1-b503-4e21-9e3e-0d04da40cdb2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.СоДоступКонтрагенты" category="RecordManager">
+				<xr:TypeId>3a6d85ae-9d58-4bd9-a774-f1994b354ee0</xr:TypeId>
+				<xr:ValueId>a530b326-a637-4179-bcc4-9c332f92768a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>RecordSetModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СоДоступКонтрагенты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>008f8bb4-8579-494a-a632-6cb5cc3b0f85</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

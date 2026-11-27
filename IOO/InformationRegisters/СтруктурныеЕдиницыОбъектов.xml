@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="4d5185e1-74e3-4868-a9c3-a996a91b7c51">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.СтруктурныеЕдиницыОбъектов" category="Record">
+				<xr:TypeId>20f6a199-6b63-444a-a9e8-09e150e9b4b3</xr:TypeId>
+				<xr:ValueId>3f0ed866-d8df-481a-b3ca-589f2dad4d4f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.СтруктурныеЕдиницыОбъектов" category="Manager">
+				<xr:TypeId>b9f83b12-ba72-4e7a-a9ac-2a9f06629536</xr:TypeId>
+				<xr:ValueId>4e84cdef-b80b-4277-82ef-b8bba98685c5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.СтруктурныеЕдиницыОбъектов" category="Selection">
+				<xr:TypeId>26c71158-f468-4d48-9726-b1e70da79edd</xr:TypeId>
+				<xr:ValueId>19dc74af-09fe-43a2-8b9d-6f985e9fc54d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.СтруктурныеЕдиницыОбъектов" category="List">
+				<xr:TypeId>350dc764-243b-42b7-b3b2-d750ecf6123e</xr:TypeId>
+				<xr:ValueId>bf771345-8a5f-458b-afb8-61387c92d2a1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.СтруктурныеЕдиницыОбъектов" category="RecordSet">
+				<xr:TypeId>a7ff08bb-2d54-47d6-8f21-0b479ed04ed7</xr:TypeId>
+				<xr:ValueId>2e2f679d-c50b-4e76-a711-f69607f3b95f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.СтруктурныеЕдиницыОбъектов" category="RecordKey">
+				<xr:TypeId>cd2ce56c-adac-4444-a948-2fa3202c40ca</xr:TypeId>
+				<xr:ValueId>6cf57805-cd7e-4a22-a136-f7a901d66d2b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.СтруктурныеЕдиницыОбъектов" category="RecordManager">
+				<xr:TypeId>0885ee69-b2fd-475d-9dbf-34eb592b1214</xr:TypeId>
+				<xr:ValueId>3ea4fff6-7590-4131-b021-4daa36a201be</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>RecordSetModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтруктурныеЕдиницыОбъектов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>9a1adcde-2f44-4176-8a7a-d8624b4c5092</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаСпискаПоОбъекту</Form>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

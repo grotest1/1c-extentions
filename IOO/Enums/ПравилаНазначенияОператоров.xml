@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="b6d0669b-dfe8-4059-8895-47d1dec7b0ca">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ПравилаНазначенияОператоров" category="Ref">
+				<xr:TypeId>66e9b362-c6d2-4bd9-9853-b1ba8fbc41cf</xr:TypeId>
+				<xr:ValueId>d47c61a7-4de4-452a-a772-272c61bcdc1e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ПравилаНазначенияОператоров" category="Manager">
+				<xr:TypeId>6325f8c7-c2ab-4589-9556-5f583bc40827</xr:TypeId>
+				<xr:ValueId>b9815b4f-be61-496b-815a-87d527210b48</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ПравилаНазначенияОператоров" category="List">
+				<xr:TypeId>c8b77494-da92-4f59-befa-3d63656a10ba</xr:TypeId>
+				<xr:ValueId>b9df3665-4a70-4ed8-bda7-c082f24c93cc</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПравилаНазначенияОператоров</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2fb11472-81e3-4799-9157-f8b6fcf7f697</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="74b9577c-46f3-467e-942b-1c0ce0589803">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоОчереди</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7e12bf27-b282-4a38-9b7e-6636d5fa6a06</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="4d31ee94-1c4a-47ec-8782-94288483cc22">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоПриоритету</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>73fbbf2d-225a-479b-a7f4-f26281e80f12</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6e302cde-bef5-4a37-9161-63e8e70cd3d0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоЗагруженности</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f2ed19dc-a944-4f8b-866c-a04cddfc671c</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c52c970d-8cf5-4bbf-b9b0-ac3d6f4b2b6c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОператорПоследнегоДиалога</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3b443a8e-1548-4665-b4ef-a38199cc6fb6</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

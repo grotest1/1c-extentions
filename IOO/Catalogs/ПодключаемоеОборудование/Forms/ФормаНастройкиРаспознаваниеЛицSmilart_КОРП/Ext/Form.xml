@@ -1,0 +1,1328 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Width>70</Width>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Center</HorizontalAlign>
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen" callType="After">СигурСоДоступ_ПриОткрытииПосле</Event>
+		<Event name="OnCreateAtServer" callType="After">СигурСоДоступ_ПриСозданииНаСервереПосле</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаПереключательЗакладок" id="381">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа переключатель закладок</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group switch bookmarks</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа переключатель закладок</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group switch bookmarks</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПереключательЗакладокРасширеннаяПодсказка" id="382"/>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПараметрыПодключения" id="383">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры подключения</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры подключения</v8:content>
+				</v8:item>
+			</ToolTip>
+			<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+			<Group>Vertical</Group>
+			<HorizontalAlign>Center</HorizontalAlign>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПараметрыПодключенияРасширеннаяПодсказка" id="384"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаПараметрыВыравнивание" id="429">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа параметры выравнивание</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа параметры выравнивание</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<HorizontalAlign>Left</HorizontalAlign>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПараметрыВыравниваниеРасширеннаяПодсказка" id="430"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаСервер" id="427">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа сервер</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа сервер</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСерверРасширеннаяПодсказка" id="428"/>
+							<ChildItems>
+								<InputField name="Сервер" id="422">
+									<TitleLocation>Left</TitleLocation>
+									<ContextMenu name="СерверКонтекстноеМеню" id="423"/>
+									<ExtendedTooltip name="СерверРасширеннаяПодсказка" id="424"/>
+								</InputField>
+								<InputField name="Порт" id="414">
+									<TitleLocation>Left</TitleLocation>
+									<Width>11</Width>
+									<MaxWidth>11</MaxWidth>
+									<ContextMenu name="ПортКонтекстноеМеню" id="415"/>
+									<ExtendedTooltip name="ПортРасширеннаяПодсказка" id="416"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаМягкаяВерификация" id="466">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа мягкая верификация</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа мягкая верификация</v8:content>
+								</v8:item>
+							</ToolTip>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Group>Vertical</Group>
+							<HorizontalAlign>Left</HorizontalAlign>
+							<Behavior>Usual</Behavior>
+							<ShowTitle>false</ShowTitle>
+							<ThroughAlign>Use</ThroughAlign>
+							<ExtendedTooltip name="ГруппаМягкаяВерификацияРасширеннаяПодсказка" id="467"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияОтступ" id="468">
+									<Font ref="style:NormalTextFont" height="5" kind="StyleItem"/>
+									<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="469"/>
+									<ExtendedTooltip name="ДекорацияОтступРасширеннаяПодсказка" id="470"/>
+								</LabelDecoration>
+								<CheckBoxField name="ИспользоватьМягкуюВерификацию" id="471">
+									<DataPath>ИспользоватьМягкуюВерификацию</DataPath>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="ИспользоватьМягкуюВерификациюКонтекстноеМеню" id="472"/>
+									<ExtendedTooltip name="ИспользоватьМягкуюВерификациюРасширеннаяПодсказка" id="473"/>
+									<Events>
+										<Event name="OnChange" callType="After">СигурСоДоступ_ИспользоватьМягкуюВерификациюПриИзмененииПосле</Event>
+									</Events>
+								</CheckBoxField>
+								<UsualGroup name="ГруппаВерификацияВнут" id="474">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа верификация внут</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа верификация внут</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="ГруппаВерификацияВнутРасширеннаяПодсказка" id="475"/>
+									<ChildItems>
+										<CheckBoxField name="ПроверятьСотрудников" id="476">
+											<DataPath>ПроверятьСотрудников</DataPath>
+											<CheckBoxType>Switcher</CheckBoxType>
+											<ContextMenu name="ПроверятьСотрудниковКонтекстноеМеню" id="477"/>
+											<ExtendedTooltip name="ПроверятьСотрудниковРасширеннаяПодсказка" id="478"/>
+										</CheckBoxField>
+										<UsualGroup name="ГруппаШтрафоватьСразу" id="479">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа штрафовать сразу</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа штрафовать сразу</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Behavior>Usual</Behavior>
+											<ShowTitle>false</ShowTitle>
+											<ThroughAlign>Use</ThroughAlign>
+											<ExtendedTooltip name="ГруппаШтрафоватьСразуРасширеннаяПодсказка" id="480"/>
+											<ChildItems>
+												<CheckBoxField name="ШтрафоватьСразу" id="481">
+													<DataPath>ШтрафоватьСразу</DataPath>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>- Штрафовать в конце дня (регламент Закрытие дня)
+- Штрафовать в момент входа</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Switcher</CheckBoxType>
+													<ContextMenu name="ШтрафоватьСразуКонтекстноеМеню" id="482"/>
+													<ExtendedTooltip name="ШтрафоватьСразуРасширеннаяПодсказка" id="483"/>
+													<Events>
+														<Event name="OnChange" callType="After">СигурСоДоступ_ШтрафоватьСразуПриИзмененииПосле</Event>
+													</Events>
+												</CheckBoxField>
+												<CheckBoxField name="ТолькоЗаписьЛога" id="484">
+													<DataPath>ТолькоЗаписьЛога</DataPath>
+													<CheckBoxType>Switcher</CheckBoxType>
+													<ContextMenu name="ТолькоЗаписьЛогаКонтекстноеМеню" id="485"/>
+													<ExtendedTooltip name="ТолькоЗаписьЛогаРасширеннаяПодсказка" id="486"/>
+												</CheckBoxField>
+											</ChildItems>
+										</UsualGroup>
+										<CheckBoxField name="УведомлятьРабочиеМеста" id="487">
+											<DataPath>УведомлятьРабочиеМеста</DataPath>
+											<CheckBoxType>Switcher</CheckBoxType>
+											<ContextMenu name="УведомлятьРабочиеМестаКонтекстноеМеню" id="488"/>
+											<ExtendedTooltip name="УведомлятьРабочиеМестаРасширеннаяПодсказка" id="489"/>
+											<Events>
+												<Event name="OnChange" callType="After">СигурСоДоступ_УведомлятьРабочиеМестаПриИзмененииПосле</Event>
+											</Events>
+										</CheckBoxField>
+										<Table name="РабочиеМестаУведомленияШтрафа" id="490">
+											<Representation>List</Representation>
+											<Height>4</Height>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>РабочиеМестаУведомленияШтрафа</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="РабочиеМестаУведомленияШтрафаКонтекстноеМеню" id="491"/>
+											<AutoCommandBar name="РабочиеМестаУведомленияШтрафаКоманднаяПанель" id="492">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="РабочиеМестаУведомленияШтрафаРасширеннаяПодсказка" id="493"/>
+											<SearchStringAddition name="РабочиеМестаУведомленияШтрафаСтрокаПоиска" id="494">
+												<AdditionSource>
+													<Item>РабочиеМестаУведомленияШтрафа</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="РабочиеМестаУведомленияШтрафаСтрокаПоискаКонтекстноеМеню" id="495"/>
+												<ExtendedTooltip name="РабочиеМестаУведомленияШтрафаСтрокаПоискаРасширеннаяПодсказка" id="496"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="РабочиеМестаУведомленияШтрафаСостояниеПросмотра" id="497">
+												<AdditionSource>
+													<Item>РабочиеМестаУведомленияШтрафа</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="РабочиеМестаУведомленияШтрафаСостояниеПросмотраКонтекстноеМеню" id="498"/>
+												<ExtendedTooltip name="РабочиеМестаУведомленияШтрафаСостояниеПросмотраРасширеннаяПодсказка" id="499"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="РабочиеМестаУведомленияШтрафаУправлениеПоиском" id="500">
+												<AdditionSource>
+													<Item>РабочиеМестаУведомленияШтрафа</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="РабочиеМестаУведомленияШтрафаУправлениеПоискомКонтекстноеМеню" id="501"/>
+												<ExtendedTooltip name="РабочиеМестаУведомленияШтрафаУправлениеПоискомРасширеннаяПодсказка" id="502"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="РабочиеМестаУведомленияШтрафаРабочееМесто" id="503">
+													<DataPath>РабочиеМестаУведомленияШтрафа.РабочееМесто</DataPath>
+													<TitleBackColor>style:FormBackColor</TitleBackColor>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="РабочиеМестаУведомленияШтрафаРабочееМестоКонтекстноеМеню" id="504"/>
+													<ExtendedTooltip name="РабочиеМестаУведомленияШтрафаРабочееМестоРасширеннаяПодсказка" id="505"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДоступныеКамеры" id="385">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доступные камеры</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа доступные камеры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДоступныеКамерыРасширеннаяПодсказка" id="386"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСписокКамер" id="425">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа список камер</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа список камер</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСписокКамерРасширеннаяПодсказка" id="426"/>
+				</UsualGroup>
+				<Table name="СписокКамер" id="387">
+					<Representation>List</Representation>
+					<Visible>false</Visible>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="СписокКамерКонтекстноеМеню" id="388">
+						<Autofill>false</Autofill>
+						<ChildItems>
+							<ButtonGroup name="СписокКамерКонтекстноеМенюГруппаДобавить" id="514">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список камер контекстное меню группа добавить</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список камер контекстное меню группа добавить</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="СписокКамерКонтекстноеМенюГруппаДобавитьРасширеннаяПодсказка" id="532"/>
+								<ChildItems>
+									<Button name="СписокКамерДобавить" id="510">
+										<Type>CommandBarButton</Type>
+										<Representation>PictureAndText</Representation>
+										<CommandName>0</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.ДобавитьДополнительный</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+										<ExtendedTooltip name="СписокКамерДобавитьРасширеннаяПодсказка" id="537"/>
+									</Button>
+									<Button name="СписокКамерКопировать" id="522">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<CommandName>0</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.ДобавитьКопированием</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+										<ExtendedTooltip name="СписокКамерКопироватьРасширеннаяПодсказка" id="538"/>
+									</Button>
+								</ChildItems>
+							</ButtonGroup>
+							<ButtonGroup name="СписокКамерКонтекстноеМенюГруппаИзменить" id="516">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список камер контекстное меню группа изменить</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список камер контекстное меню группа изменить</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="СписокКамерКонтекстноеМенюГруппаИзменитьРасширеннаяПодсказка" id="533"/>
+								<ChildItems>
+									<Button name="СписокКамерИзменить" id="512">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<CommandName>0</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.Редактировать</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+										<ExtendedTooltip name="СписокКамерИзменитьРасширеннаяПодсказка" id="539"/>
+									</Button>
+									<Button name="СписокКамерУдалить" id="530">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+										<CommandName>0</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.Отмена</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+										<ExtendedTooltip name="СписокКамерУдалитьРасширеннаяПодсказка" id="540"/>
+									</Button>
+								</ChildItems>
+							</ButtonGroup>
+							<ButtonGroup name="СписокКамерКонтекстноеМенюГруппаСортировать" id="520">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список камер контекстное меню группа сортировать</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список камер контекстное меню группа сортировать</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="СписокКамерКонтекстноеМенюГруппаСортироватьРасширеннаяПодсказка" id="534"/>
+								<ChildItems>
+									<Button name="СписокКамерСортироватьПоВозрастанию" id="526">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<CommandName>0</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.УпорядочитьПоВозрастанию</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+										<ExtendedTooltip name="СписокКамерСортироватьПоВозрастаниюРасширеннаяПодсказка" id="541"/>
+									</Button>
+									<Button name="СписокКамерСортироватьПоУбыванию" id="528">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<CommandName>0</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.УпорядочитьПоУбыванию</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+										<ExtendedTooltip name="СписокКамерСортироватьПоУбываниюРасширеннаяПодсказка" id="542"/>
+									</Button>
+								</ChildItems>
+							</ButtonGroup>
+							<ButtonGroup name="СписокКамерКонтекстноеМенюГруппаПереместить" id="518">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список камер контекстное меню группа переместить</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список камер контекстное меню группа переместить</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="СписокКамерКонтекстноеМенюГруппаПереместитьРасширеннаяПодсказка" id="535"/>
+								<ChildItems>
+									<Button name="СписокКамерВниз" id="508">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<CommandName>0</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.НоваяСтрелкаВниз</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+										<ExtendedTooltip name="СписокКамерВнизРасширеннаяПодсказка" id="543"/>
+									</Button>
+									<Button name="СписокКамерВверх" id="506">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<CommandName>0</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.НоваяСтрелкаВверх</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+										<ExtendedTooltip name="СписокКамерВверхРасширеннаяПодсказка" id="544"/>
+									</Button>
+								</ChildItems>
+							</ButtonGroup>
+							<Button name="СписокКамерНаПечать" id="524">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<Picture>
+									<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+								<ExtendedTooltip name="СписокКамерНаПечатьРасширеннаяПодсказка" id="536"/>
+							</Button>
+						</ChildItems>
+					</ContextMenu>
+					<AutoCommandBar name="СписокКамерКоманднаяПанель" id="389">
+						<Autofill>false</Autofill>
+					</AutoCommandBar>
+					<ExtendedTooltip name="СписокКамерРасширеннаяПодсказка" id="390"/>
+					<SearchStringAddition name="СписокКамерСтрокаПоиска" id="391">
+						<AdditionSource>
+							<Item>СписокКамер</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокКамерСтрокаПоискаКонтекстноеМеню" id="392"/>
+						<ExtendedTooltip name="СписокКамерСтрокаПоискаРасширеннаяПодсказка" id="393"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="СписокКамерСостояниеПросмотра" id="394">
+						<AdditionSource>
+							<Item>СписокКамер</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокКамерСостояниеПросмотраКонтекстноеМеню" id="395"/>
+						<ExtendedTooltip name="СписокКамерСостояниеПросмотраРасширеннаяПодсказка" id="396"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="СписокКамерУправлениеПоиском" id="397">
+						<AdditionSource>
+							<Item>СписокКамер</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокКамерУправлениеПоискомКонтекстноеМеню" id="398"/>
+						<ExtendedTooltip name="СписокКамерУправлениеПоискомРасширеннаяПодсказка" id="399"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<InputField name="СписокКамерНаименование" id="406">
+							<TitleBackColor>#FFFFFF</TitleBackColor>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СписокКамерНаименованиеКонтекстноеМеню" id="407"/>
+							<ExtendedTooltip name="СписокКамерНаименованиеРасширеннаяПодсказка" id="408"/>
+						</InputField>
+						<InputField name="СписокКамерid" id="400">
+							<TitleBackColor>#FFFFFF</TitleBackColor>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СписокКамерidКонтекстноеМеню" id="401"/>
+							<ExtendedTooltip name="СписокКамерidРасширеннаяПодсказка" id="402"/>
+						</InputField>
+						<InputField name="СписокКамерКодКамеры" id="403">
+							<TitleBackColor>#FFFFFF</TitleBackColor>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СписокКамерКодКамерыКонтекстноеМеню" id="404"/>
+							<ExtendedTooltip name="СписокКамерКодКамерыРасширеннаяПодсказка" id="405"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+				<UsualGroup name="ГруппаКнопкаДобавить" id="433">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа кнопка добавить</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа кнопка добавить</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаКнопкаДобавитьРасширеннаяПодсказка" id="434"/>
+					<ChildItems>
+						<LabelDecoration name="Декорация1" id="435">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>70</MaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ContextMenu name="Декорация1КонтекстноеМеню" id="436"/>
+							<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="437"/>
+						</LabelDecoration>
+						<Button name="ЗагрузитьСписокКамер" id="438">
+							<Type>UsualButton</Type>
+							<Representation>PictureAndText</Representation>
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<CommandName>0</CommandName>
+							<TextColor>style:ТекстВторостепеннойНадписи</TextColor>
+							<BackColor>#FFFFFF</BackColor>
+							<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+							<Picture>
+								<xr:Ref>CommonPicture.ЗагрузкаНовая</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<ShapeRepresentation>None</ShapeRepresentation>
+							<ExtendedTooltip name="ЗагрузитьСписокКамерРасширеннаяПодсказка" id="439"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаКоманднаяПанель" id="440">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа командная панель</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа командная панель</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>true</HorizontalStretch>
+			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКоманднаяПанельРасширеннаяПодсказка" id="441"/>
+			<ChildItems>
+				<Button name="ИзменитьФорму" id="442">
+					<Type>UsualButton</Type>
+					<Representation>Picture</Representation>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<CommandName>0</CommandName>
+					<Picture>
+						<xr:Ref>CommonPicture.НастройкаФормы</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ShapeRepresentation>None</ShapeRepresentation>
+					<PictureLocation>Left</PictureLocation>
+					<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+					<ExtendedTooltip name="ИзменитьФормуРасширеннаяПодсказка" id="443"/>
+				</Button>
+				<UsualGroup name="ГруппаКнопкаСохранить" id="444">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа кнопка сохранить</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа кнопка сохранить</v8:content>
+						</v8:item>
+					</ToolTip>
+					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<BackColor>style:ФонРезультатовПоиска</BackColor>
+					<ExtendedTooltip name="ГруппаКнопкаСохранитьРасширеннаяПодсказка" id="445"/>
+					<ChildItems>
+						<Button name="ФормаКнопкаСохранитьИЗакрыть" id="446">
+							<Type>UsualButton</Type>
+							<DefaultButton>true</DefaultButton>
+							<Width>10</Width>
+							<CommandName>0</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сохранить</v8:content>
+								</v8:item>
+							</Title>
+							<ShapeRepresentation>None</ShapeRepresentation>
+							<ExtendedTooltip name="ФормаКнопкаСохранитьИЗакрытьРасширеннаяПодсказка" id="447"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ШтрафоватьСразу" id="1000001">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Штрафовать сразу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="УведомлятьРабочиеМеста" id="1000002">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Уведомлять рабочие места</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТолькоЗаписьЛога" id="1000003">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только запись лога</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РабочиеМестаУведомленияШтрафа" id="1000004">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рабочие места уведомления штрафа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="РабочееМесто" id="1000000">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рабочее место</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.РабочиеМеста</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ПроверятьСотрудников" id="1000005">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверять сотрудников</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьМягкуюВерификацию" id="1000006">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>SOFT</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>СоответсвтиеУровнейДоступаПомещение</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">СоответсвтиеУровнейДоступа.Помещение</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Текст</dcscor:parameter>
+						<dcscor:value xsi:type="v8:LocalStringType">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Все помещения</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>All rooms</v8:content>
+							</v8:item>
+						</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<BaseForm version="2.20">
+		<Width>70</Width>
+		<AutoTitle>false</AutoTitle>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<HorizontalAlign>Center</HorizontalAlign>
+			<Autofill>false</Autofill>
+		</AutoCommandBar>
+		<ChildItems>
+			<UsualGroup name="ГруппаПереключательЗакладок" id="381">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа переключатель закладок</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>Group switch bookmarks</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа переключатель закладок</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>Group switch bookmarks</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Group>Horizontal</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаПереключательЗакладокРасширеннаяПодсказка" id="382"/>
+			</UsualGroup>
+			<UsualGroup name="ГруппаПараметрыПодключения" id="383">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Параметры подключения</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа параметры подключения</v8:content>
+					</v8:item>
+				</ToolTip>
+				<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+				<Group>Vertical</Group>
+				<HorizontalAlign>Center</HorizontalAlign>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаПараметрыПодключенияРасширеннаяПодсказка" id="384"/>
+				<ChildItems>
+					<UsualGroup name="ГруппаПараметрыВыравнивание" id="429">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа параметры выравнивание</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа параметры выравнивание</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Vertical</Group>
+						<HorizontalAlign>Left</HorizontalAlign>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаПараметрыВыравниваниеРасширеннаяПодсказка" id="430"/>
+						<ChildItems>
+							<UsualGroup name="ГруппаСервер" id="427">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа сервер</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа сервер</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>AlwaysHorizontal</Group>
+								<Behavior>Usual</Behavior>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаСерверРасширеннаяПодсказка" id="428"/>
+								<ChildItems>
+									<InputField name="Сервер" id="422">
+										<TitleLocation>Left</TitleLocation>
+										<ContextMenu name="СерверКонтекстноеМеню" id="423"/>
+										<ExtendedTooltip name="СерверРасширеннаяПодсказка" id="424"/>
+									</InputField>
+									<InputField name="Порт" id="414">
+										<TitleLocation>Left</TitleLocation>
+										<Width>11</Width>
+										<MaxWidth>11</MaxWidth>
+										<ContextMenu name="ПортКонтекстноеМеню" id="415"/>
+										<ExtendedTooltip name="ПортРасширеннаяПодсказка" id="416"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</UsualGroup>
+				</ChildItems>
+			</UsualGroup>
+			<UsualGroup name="ГруппаДоступныеКамеры" id="385">
+				<Visible>false</Visible>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Доступные камеры</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа доступные камеры</v8:content>
+					</v8:item>
+				</ToolTip>
+				<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+				<Group>Vertical</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаДоступныеКамерыРасширеннаяПодсказка" id="386"/>
+				<ChildItems>
+					<UsualGroup name="ГруппаСписокКамер" id="425">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа список камер</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа список камер</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Vertical</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаСписокКамерРасширеннаяПодсказка" id="426"/>
+					</UsualGroup>
+					<Table name="СписокКамер" id="387">
+						<Representation>List</Representation>
+						<Visible>false</Visible>
+						<AutoInsertNewRow>true</AutoInsertNewRow>
+						<EnableStartDrag>true</EnableStartDrag>
+						<EnableDrag>true</EnableDrag>
+						<RowFilter xsi:nil="true"/>
+						<ContextMenu name="СписокКамерКонтекстноеМеню" id="388">
+							<Autofill>false</Autofill>
+							<ChildItems>
+								<ButtonGroup name="СписокКамерКонтекстноеМенюГруппаДобавить" id="499">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список камер контекстное меню группа добавить</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список камер контекстное меню группа добавить</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СписокКамерКонтекстноеМенюГруппаДобавитьРасширеннаяПодсказка" id="500"/>
+									<ChildItems>
+										<Button name="СписокКамерДобавить" id="501">
+											<Type>CommandBarButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.ДобавитьДополнительный</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+											<ExtendedTooltip name="СписокКамерДобавитьРасширеннаяПодсказка" id="502"/>
+										</Button>
+										<Button name="СписокКамерКопировать" id="503">
+											<Type>CommandBarButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.ДобавитьКопированием</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+											<ExtendedTooltip name="СписокКамерКопироватьРасширеннаяПодсказка" id="504"/>
+										</Button>
+									</ChildItems>
+								</ButtonGroup>
+								<ButtonGroup name="СписокКамерКонтекстноеМенюГруппаИзменить" id="479">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список камер контекстное меню группа изменить</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список камер контекстное меню группа изменить</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СписокКамерКонтекстноеМенюГруппаИзменитьРасширеннаяПодсказка" id="480"/>
+									<ChildItems>
+										<Button name="СписокКамерИзменить" id="481">
+											<Type>CommandBarButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.Редактировать</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+											<ExtendedTooltip name="СписокКамерИзменитьРасширеннаяПодсказка" id="482"/>
+										</Button>
+										<Button name="СписокКамерУдалить" id="483">
+											<Type>CommandBarButton</Type>
+											<Representation>Picture</Representation>
+											<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.Отмена</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+											<ExtendedTooltip name="СписокКамерУдалитьРасширеннаяПодсказка" id="484"/>
+										</Button>
+									</ChildItems>
+								</ButtonGroup>
+								<ButtonGroup name="СписокКамерКонтекстноеМенюГруппаСортировать" id="485">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список камер контекстное меню группа сортировать</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список камер контекстное меню группа сортировать</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СписокКамерКонтекстноеМенюГруппаСортироватьРасширеннаяПодсказка" id="486"/>
+									<ChildItems>
+										<Button name="СписокКамерСортироватьПоВозрастанию" id="487">
+											<Type>CommandBarButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.УпорядочитьПоВозрастанию</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+											<ExtendedTooltip name="СписокКамерСортироватьПоВозрастаниюРасширеннаяПодсказка" id="488"/>
+										</Button>
+										<Button name="СписокКамерСортироватьПоУбыванию" id="489">
+											<Type>CommandBarButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.УпорядочитьПоУбыванию</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+											<ExtendedTooltip name="СписокКамерСортироватьПоУбываниюРасширеннаяПодсказка" id="490"/>
+										</Button>
+									</ChildItems>
+								</ButtonGroup>
+								<ButtonGroup name="СписокКамерКонтекстноеМенюГруппаПереместить" id="491">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список камер контекстное меню группа переместить</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список камер контекстное меню группа переместить</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СписокКамерКонтекстноеМенюГруппаПереместитьРасширеннаяПодсказка" id="492"/>
+									<ChildItems>
+										<Button name="СписокКамерВниз" id="495">
+											<Type>CommandBarButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.НоваяСтрелкаВниз</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+											<ExtendedTooltip name="СписокКамерВнизРасширеннаяПодсказка" id="496"/>
+										</Button>
+										<Button name="СписокКамерВверх" id="493">
+											<Type>CommandBarButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.НоваяСтрелкаВверх</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+											<ExtendedTooltip name="СписокКамерВверхРасширеннаяПодсказка" id="494"/>
+										</Button>
+									</ChildItems>
+								</ButtonGroup>
+								<Button name="СписокКамерНаПечать" id="497">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<Picture>
+										<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+									<ExtendedTooltip name="СписокКамерНаПечатьРасширеннаяПодсказка" id="498"/>
+								</Button>
+							</ChildItems>
+						</ContextMenu>
+						<AutoCommandBar name="СписокКамерКоманднаяПанель" id="389">
+							<Autofill>false</Autofill>
+						</AutoCommandBar>
+						<ExtendedTooltip name="СписокКамерРасширеннаяПодсказка" id="390"/>
+						<SearchStringAddition name="СписокКамерСтрокаПоиска" id="391">
+							<AdditionSource>
+								<Item>СписокКамер</Item>
+								<Type>SearchStringRepresentation</Type>
+							</AdditionSource>
+							<ContextMenu name="СписокКамерСтрокаПоискаКонтекстноеМеню" id="392"/>
+							<ExtendedTooltip name="СписокКамерСтрокаПоискаРасширеннаяПодсказка" id="393"/>
+						</SearchStringAddition>
+						<ViewStatusAddition name="СписокКамерСостояниеПросмотра" id="394">
+							<AdditionSource>
+								<Item>СписокКамер</Item>
+								<Type>ViewStatusRepresentation</Type>
+							</AdditionSource>
+							<ContextMenu name="СписокКамерСостояниеПросмотраКонтекстноеМеню" id="395"/>
+							<ExtendedTooltip name="СписокКамерСостояниеПросмотраРасширеннаяПодсказка" id="396"/>
+						</ViewStatusAddition>
+						<SearchControlAddition name="СписокКамерУправлениеПоиском" id="397">
+							<AdditionSource>
+								<Item>СписокКамер</Item>
+								<Type>SearchControl</Type>
+							</AdditionSource>
+							<ContextMenu name="СписокКамерУправлениеПоискомКонтекстноеМеню" id="398"/>
+							<ExtendedTooltip name="СписокКамерУправлениеПоискомРасширеннаяПодсказка" id="399"/>
+						</SearchControlAddition>
+						<ChildItems>
+							<InputField name="СписокКамерНаименование" id="406">
+								<TitleBackColor>#FFFFFF</TitleBackColor>
+								<EditMode>EnterOnInput</EditMode>
+								<ContextMenu name="СписокКамерНаименованиеКонтекстноеМеню" id="407"/>
+								<ExtendedTooltip name="СписокКамерНаименованиеРасширеннаяПодсказка" id="408"/>
+							</InputField>
+							<InputField name="СписокКамерid" id="400">
+								<TitleBackColor>#FFFFFF</TitleBackColor>
+								<EditMode>EnterOnInput</EditMode>
+								<ContextMenu name="СписокКамерidКонтекстноеМеню" id="401"/>
+								<ExtendedTooltip name="СписокКамерidРасширеннаяПодсказка" id="402"/>
+							</InputField>
+							<InputField name="СписокКамерКодКамеры" id="403">
+								<TitleBackColor>#FFFFFF</TitleBackColor>
+								<EditMode>EnterOnInput</EditMode>
+								<ContextMenu name="СписокКамерКодКамерыКонтекстноеМеню" id="404"/>
+								<ExtendedTooltip name="СписокКамерКодКамерыРасширеннаяПодсказка" id="405"/>
+							</InputField>
+						</ChildItems>
+					</Table>
+					<UsualGroup name="ГруппаКнопкаДобавить" id="433">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа кнопка добавить</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа кнопка добавить</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>AlwaysHorizontal</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаКнопкаДобавитьРасширеннаяПодсказка" id="434"/>
+						<ChildItems>
+							<LabelDecoration name="Декорация1" id="435">
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<MaxWidth>70</MaxWidth>
+								<HorizontalStretch>true</HorizontalStretch>
+								<ContextMenu name="Декорация1КонтекстноеМеню" id="436"/>
+								<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="437"/>
+							</LabelDecoration>
+							<Button name="ЗагрузитьСписокКамер" id="438">
+								<Type>UsualButton</Type>
+								<Representation>PictureAndText</Representation>
+								<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+								<CommandName>0</CommandName>
+								<TextColor>style:ТекстВторостепеннойНадписи</TextColor>
+								<BackColor>#FFFFFF</BackColor>
+								<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+								<Picture>
+									<xr:Ref>CommonPicture.ЗагрузкаНовая</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<ShapeRepresentation>None</ShapeRepresentation>
+								<ExtendedTooltip name="ЗагрузитьСписокКамерРасширеннаяПодсказка" id="439"/>
+							</Button>
+						</ChildItems>
+					</UsualGroup>
+				</ChildItems>
+			</UsualGroup>
+			<UsualGroup name="ГруппаКоманднаяПанель" id="440">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа командная панель</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа командная панель</v8:content>
+					</v8:item>
+				</ToolTip>
+				<HorizontalStretch>true</HorizontalStretch>
+				<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаКоманднаяПанельРасширеннаяПодсказка" id="441"/>
+				<ChildItems>
+					<Button name="ИзменитьФорму" id="442">
+						<Type>UsualButton</Type>
+						<Representation>Picture</Representation>
+						<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+						<CommandName>0</CommandName>
+						<Picture>
+							<xr:Ref>CommonPicture.НастройкаФормы</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<ShapeRepresentation>None</ShapeRepresentation>
+						<PictureLocation>Left</PictureLocation>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ИзменитьФормуРасширеннаяПодсказка" id="443"/>
+					</Button>
+					<UsualGroup name="ГруппаКнопкаСохранить" id="444">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа кнопка сохранить</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа кнопка сохранить</v8:content>
+							</v8:item>
+						</ToolTip>
+						<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<BackColor>style:ФонРезультатовПоиска</BackColor>
+						<ExtendedTooltip name="ГруппаКнопкаСохранитьРасширеннаяПодсказка" id="445"/>
+						<ChildItems>
+							<Button name="ФормаКнопкаСохранитьИЗакрыть" id="446">
+								<Type>UsualButton</Type>
+								<DefaultButton>true</DefaultButton>
+								<Width>10</Width>
+								<CommandName>0</CommandName>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Сохранить</v8:content>
+									</v8:item>
+								</Title>
+								<ShapeRepresentation>None</ShapeRepresentation>
+								<ExtendedTooltip name="ФормаКнопкаСохранитьИЗакрытьРасширеннаяПодсказка" id="447"/>
+							</Button>
+						</ChildItems>
+					</UsualGroup>
+				</ChildItems>
+			</UsualGroup>
+		</ChildItems>
+		<Attributes>
+			<ConditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>СоответсвтиеУровнейДоступаПомещение</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">СоответсвтиеУровнейДоступа.Помещение</dcsset:left>
+							<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>Текст</dcscor:parameter>
+							<dcscor:value xsi:type="v8:LocalStringType">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Все помещения</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>All rooms</v8:content>
+								</v8:item>
+							</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</ConditionalAppearance>
+		</Attributes>
+	</BaseForm>
+</Form>

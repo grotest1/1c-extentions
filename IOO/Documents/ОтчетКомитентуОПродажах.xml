@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="fb6c8558-8047-4e6c-b0aa-b0ea34478943">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ОтчетКомитентуОПродажах" category="Object">
+				<xr:TypeId>b1a83749-96c5-4baf-9289-aab9e1e7f93b</xr:TypeId>
+				<xr:ValueId>33947451-0f09-4441-995f-4659414fdfc0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ОтчетКомитентуОПродажах" category="Ref">
+				<xr:TypeId>d771214d-c0d3-4f1a-9505-110f8cd74836</xr:TypeId>
+				<xr:ValueId>9db72520-95eb-4740-8f37-3a0bcb315f7a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ОтчетКомитентуОПродажах" category="Selection">
+				<xr:TypeId>1dac2126-1641-4763-b1a3-456cb2d65e2b</xr:TypeId>
+				<xr:ValueId>083dcf77-41d0-4389-af4c-ca45dca9ba5f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ОтчетКомитентуОПродажах" category="List">
+				<xr:TypeId>cf8aab8f-a7d3-43ae-93c3-986f4b275e87</xr:TypeId>
+				<xr:ValueId>bcd3ba76-b340-49ec-ac0c-515655a2fa91</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ОтчетКомитентуОПродажах" category="Manager">
+				<xr:TypeId>62e117df-4df7-4e4f-8163-554e1d335e0c</xr:TypeId>
+				<xr:ValueId>bcce0966-f5a8-47b1-a611-fe6c0d4aa7bc</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОтчетКомитентуОПродажах</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>9acd4e00-c27f-47b5-b7ae-33c81c09760c</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<TabularSection uuid="b65245f1-59cb-404f-a78f-967d4c58fa52">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ОтчетКомитентуОПродажах.Запасы" category="TabularSection">
+						<xr:TypeId>f51f9eb9-c531-47ad-9dba-94d9b0d8b761</xr:TypeId>
+						<xr:ValueId>dcda0c8c-b078-4e8c-b3c2-1ac75eedc44e</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ОтчетКомитентуОПродажах.Запасы" category="TabularSectionRow">
+						<xr:TypeId>61465814-3e59-4937-8b63-2a011e2e66c7</xr:TypeId>
+						<xr:ValueId>f58edd6a-8c1d-4281-af79-e6730aed4962</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Запасы</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>81d7b009-508d-435c-83af-1449c811a8bc</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="bfadff8f-2459-4913-9d7e-0f80c4e30452">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ДокументПоставки</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>9df704b7-5eb3-409c-8946-2cd89d020e91</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

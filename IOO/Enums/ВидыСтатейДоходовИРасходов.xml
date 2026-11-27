@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="4a2e8131-949d-4fba-81dd-b9e2c56f1056">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыСтатейДоходовИРасходов" category="Ref">
+				<xr:TypeId>a6125ba8-984c-4acb-94d0-b1142f306245</xr:TypeId>
+				<xr:ValueId>e00b63d5-96da-419e-85ba-c54dc3884fb8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыСтатейДоходовИРасходов" category="Manager">
+				<xr:TypeId>d2b46152-b347-4815-96ea-bf2264e6b48a</xr:TypeId>
+				<xr:ValueId>2af2626f-c78e-42c7-919c-6b82732b2b38</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыСтатейДоходовИРасходов" category="List">
+				<xr:TypeId>a095a98f-d416-4da0-82e3-3cd421d57cc8</xr:TypeId>
+				<xr:ValueId>c9b1901b-b123-466d-aa4e-122f67801b4f</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыСтатейДоходовИРасходов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>e5506413-7111-484e-8c6c-3942f24a3520</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="6588a734-f539-4fdc-b61e-eba4da98460e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Расход</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>81852428-0232-406e-a022-3cc73a7583ed</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

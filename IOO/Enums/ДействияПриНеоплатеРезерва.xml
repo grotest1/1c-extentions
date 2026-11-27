@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="34c24b35-d619-4db4-930d-6659ac967b11">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ДействияПриНеоплатеРезерва" category="Ref">
+				<xr:TypeId>5cd7e4d6-aba6-4a39-8566-98d6b72ba505</xr:TypeId>
+				<xr:ValueId>087eaefc-6b22-4873-a497-55a273cc133e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ДействияПриНеоплатеРезерва" category="Manager">
+				<xr:TypeId>986334f0-aa74-4e68-8659-1f8bc93beb78</xr:TypeId>
+				<xr:ValueId>59e8f52f-1661-4816-9df5-06468fd2838c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ДействияПриНеоплатеРезерва" category="List">
+				<xr:TypeId>7efa277d-d30c-4c47-bc83-1e14cd412562</xr:TypeId>
+				<xr:ValueId>6e7c7d00-6df1-490d-be73-2873be9f8715</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ДействияПриНеоплатеРезерва</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>fded98b1-dc58-41bb-805e-2bafc989cfa8</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="d455fb91-bb71-4448-a730-62ea0e54019c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОтменятьДоЗанятия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>11ed3764-4783-4a1e-833e-d8704da31e72</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="cbad1bf4-4b32-4142-89cd-ef9e7328cefd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОтменятьПослеБронирования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>245d860f-052a-448a-9f3f-75a7cd86224f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="481067b0-7273-4c95-a72f-95b6b4adce8b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НеОтменять</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f0794257-f846-46bd-b9ec-1e3386c28dfc</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

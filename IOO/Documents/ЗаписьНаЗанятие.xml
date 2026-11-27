@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="344fb241-4ae9-4950-847f-cba712b2ed7b">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ЗаписьНаЗанятие" category="Object">
+				<xr:TypeId>cad4da3e-cad6-41d6-8e9c-59c986d9ca11</xr:TypeId>
+				<xr:ValueId>4b7d860b-44a1-4eed-b24d-cb95870a7c07</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ЗаписьНаЗанятие" category="Ref">
+				<xr:TypeId>2e949555-b8dd-4727-b905-bccd02c33572</xr:TypeId>
+				<xr:ValueId>270fae49-a465-403a-b928-3a49be891070</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ЗаписьНаЗанятие" category="Selection">
+				<xr:TypeId>f657287c-fd5a-4c7e-b4c1-b71f778a8223</xr:TypeId>
+				<xr:ValueId>42fcb572-08ff-4a73-9b58-52ba85d7d15f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ЗаписьНаЗанятие" category="List">
+				<xr:TypeId>dd7edc71-7191-48a4-b1d6-8aa60bf6388c</xr:TypeId>
+				<xr:ValueId>047fc128-6622-4528-af81-79ee3c0df05a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ЗаписьНаЗанятие" category="Manager">
+				<xr:TypeId>fc1f990a-2029-489f-acdf-b348c0c1ae65</xr:TypeId>
+				<xr:ValueId>7539e619-3dc2-4443-b84f-a4085b6446af</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЗаписьНаЗанятие</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>9fea7bf8-f16d-452b-b809-757ebae62758</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

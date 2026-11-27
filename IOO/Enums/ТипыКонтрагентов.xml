@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="554c7a0d-0772-43b6-8928-c05d352d174e">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыКонтрагентов" category="Ref">
+				<xr:TypeId>9b862936-b8b6-49d0-8363-e86a2e7596ac</xr:TypeId>
+				<xr:ValueId>2cf6f55d-20cc-4147-ae6c-3a9e0539e3df</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыКонтрагентов" category="Manager">
+				<xr:TypeId>7fba5a41-650f-40c6-b4bd-33b786e2fbc0</xr:TypeId>
+				<xr:ValueId>3b3be9c3-40e2-423b-a323-83b1a6cf7974</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыКонтрагентов" category="List">
+				<xr:TypeId>5403fec0-e646-42cf-97ae-e74efa0f7d6a</xr:TypeId>
+				<xr:ValueId>fdbd2ab6-93d6-4935-a8cc-663e9fd9113f</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыКонтрагентов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>95a5e0a6-8fec-4ad1-ac16-5feecf3239d1</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="e0891e74-a0a3-4653-ae28-17324071cde6">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Клиенты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a307e7bc-d578-4669-929e-18b546ff4178</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="112855ab-df93-4cfa-bf1c-1c98e8d412df">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Поставщики</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ede4a758-3987-4eb2-92cb-8b1cd5be2b3f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0a4e13fe-af94-4a7c-9fc9-9115b74a3601">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КорпоративныеКонтрагенты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8995c045-d0ed-4d5b-b922-08342f307cbe</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="09659a01-2efa-49f8-8e84-86256fa6819e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтраховыеКомпании</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f9e24151-97be-420c-8a6e-0645a5d2a1b5</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

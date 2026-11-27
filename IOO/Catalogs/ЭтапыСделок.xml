@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="53be4bf5-008c-452f-a563-04c86b7f56f1">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ЭтапыСделок" category="Object">
+				<xr:TypeId>addbfcbb-a3c1-443a-8c0e-567161414454</xr:TypeId>
+				<xr:ValueId>27b4ccaf-9733-49b9-861a-d82abd5fbdf0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ЭтапыСделок" category="Ref">
+				<xr:TypeId>f34e3bf6-27db-4260-b8e3-d7dc55364a21</xr:TypeId>
+				<xr:ValueId>3d1e823e-8994-4397-b3c0-feb445233ec4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ЭтапыСделок" category="Selection">
+				<xr:TypeId>dad90de2-d80e-4874-9957-3357887d11d7</xr:TypeId>
+				<xr:ValueId>86032dba-60be-460f-ad20-353e73a5b8dd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ЭтапыСделок" category="List">
+				<xr:TypeId>c1c4881e-4d2b-4905-988e-3aef8fecbace</xr:TypeId>
+				<xr:ValueId>72addfc2-44ef-4529-9919-b219a28c2251</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ЭтапыСделок" category="Manager">
+				<xr:TypeId>c12106ee-aabd-4136-8b51-b90e9013c900</xr:TypeId>
+				<xr:ValueId>bf337d02-285f-4b76-aa87-9eb559f2c1f3</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЭтапыСделок</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>8f341920-0f70-4e5f-a644-b408e6c72294</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="78e420e2-117c-4068-bbfd-619ff441f08d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидСделки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f888ea3b-3361-43dc-a598-574d0ef627fb</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ВидыСделок</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="a73cf6b4-1a37-4efb-864d-413fd08d1c5b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЦветЭтапа</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7a908e87-3a3b-42a9-aa54-73cd25975cd5</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

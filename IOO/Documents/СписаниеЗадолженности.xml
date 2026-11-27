@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="96d3d24e-141e-44f0-8566-c8174e09527d">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.СписаниеЗадолженности" category="Object">
+				<xr:TypeId>c52b34cb-3bb8-4873-a16e-22bddc648524</xr:TypeId>
+				<xr:ValueId>1e7f70bc-14b6-437d-8063-9120bbf213a2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.СписаниеЗадолженности" category="Ref">
+				<xr:TypeId>7a05aa8c-9d6e-4488-8a83-a744f3e5d77d</xr:TypeId>
+				<xr:ValueId>c207b9df-da72-4fd1-9ed0-9e2f5cf47dd6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.СписаниеЗадолженности" category="Selection">
+				<xr:TypeId>56761ffd-d0bb-4b9b-9a8f-607c92d28334</xr:TypeId>
+				<xr:ValueId>f145c0c3-ecb9-4e8c-92d1-a3102fc3d8c2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.СписаниеЗадолженности" category="List">
+				<xr:TypeId>6d3a591f-d5ef-4fac-ac85-91b7cf9f9c88</xr:TypeId>
+				<xr:ValueId>6cf7a139-6ed3-44fe-9859-f6c79aaa3720</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.СписаниеЗадолженности" category="Manager">
+				<xr:TypeId>d09b67fa-21b8-41f0-9540-3040a290063c</xr:TypeId>
+				<xr:ValueId>0517ffad-afa8-4012-bab4-b56e78e8a68b</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СписаниеЗадолженности</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>cdfd6047-7390-4b32-a269-cc267aced5a4</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<TabularSection uuid="60363474-d292-43ee-b3fa-dd022b239254">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.СписаниеЗадолженности.РасшифровкаСписания" category="TabularSection">
+						<xr:TypeId>89229dcb-bdb3-47ac-b747-1f9eb5082955</xr:TypeId>
+						<xr:ValueId>b6b46881-14b9-4253-9861-f9877a78e70a</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.СписаниеЗадолженности.РасшифровкаСписания" category="TabularSectionRow">
+						<xr:TypeId>42f5e7cf-1540-46e9-a419-274a01fc5468</xr:TypeId>
+						<xr:ValueId>23432e95-df06-4fdf-b31f-59f2f0d0a331</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>РасшифровкаСписания</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6f81894c-ece7-40fa-98b5-ac6f9caaf614</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="dae5f090-4369-469c-90ed-dde479815ea3">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ДокументОснования</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>e3a701dd-5aa3-4c08-b1da-70d0580d770a</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:DocumentRef.Реализация</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

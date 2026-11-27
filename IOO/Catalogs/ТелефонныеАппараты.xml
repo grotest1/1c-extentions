@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="354c78d9-3764-4478-abd9-d9a9aa0c94c3">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ТелефонныеАппараты" category="Object">
+				<xr:TypeId>cdb5a74e-5194-4bc6-9169-99a8a9449356</xr:TypeId>
+				<xr:ValueId>5ecbca7f-3d05-4fb5-a61f-2536a70fb307</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ТелефонныеАппараты" category="Ref">
+				<xr:TypeId>193f696c-2b76-4eab-a4a3-192c125ace69</xr:TypeId>
+				<xr:ValueId>50b052e8-7460-4c31-b875-ead07cba3bb3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ТелефонныеАппараты" category="Selection">
+				<xr:TypeId>bc67beab-36dd-4595-a42d-002d76fb66f0</xr:TypeId>
+				<xr:ValueId>55b08170-c421-40eb-9a4d-60b8893569f0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ТелефонныеАппараты" category="List">
+				<xr:TypeId>3306a2c8-710a-47a6-a36a-c67ed63b65cd</xr:TypeId>
+				<xr:ValueId>860a962a-6e9a-4881-9673-59092e5928c5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ТелефонныеАппараты" category="Manager">
+				<xr:TypeId>aa73c564-0c84-482f-916b-9f9089684bd6</xr:TypeId>
+				<xr:ValueId>274dc0a0-ca34-46b1-9649-3f04cd95be6c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТелефонныеАппараты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>0bac0804-8755-49d2-9250-173c119e2769</ExtendedConfigurationObject>
+			<Hierarchical>true</Hierarchical>
+			<HierarchyType>HierarchyFoldersAndItems</HierarchyType>
+			<DescriptionLength>25</DescriptionLength>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="0ffd1d30-64f0-4dc2-9370-a17dcd53fc96">
+				<Properties>
+					<Name>ФХ_Id_CoMagic1</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ф х id co magic1</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Use>ForItem</Use>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="523eb729-5237-43d0-9bb9-03c72780aa84">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВнутреннийНомер</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f8709025-c80a-4a56-9fbf-9a0bcab0f3b3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>15</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="c58acc6b-ff13-41a7-8203-90d490476c7a">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ТелефонныеАппараты.ОбъектыПривязки" category="TabularSection">
+						<xr:TypeId>496fb853-0d6f-4ac1-9e9c-471924bed7da</xr:TypeId>
+						<xr:ValueId>c4b6f3f3-9e8f-4f5a-b55d-2a3f6909c2a9</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ТелефонныеАппараты.ОбъектыПривязки" category="TabularSectionRow">
+						<xr:TypeId>326ce0fd-c7a6-4626-99f9-73bc98099a42</xr:TypeId>
+						<xr:ValueId>a43b67f3-2d82-4a37-89fc-9e4d701a9101</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОбъектыПривязки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>84085bbc-642b-4f27-a308-1b184e4e7520</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="b2a8725b-25aa-47c9-bc0e-90f4cb13159d">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Объект</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>af742f5a-0764-44ff-a441-fe3f01f65cb4</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<Form>ФормаЭлемента</Form>
+			<Form>ФормаЭлементаТакси</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

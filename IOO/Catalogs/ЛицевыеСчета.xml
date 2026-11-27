@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="69778cb1-1f0d-416f-b15d-2ef795d6b63d">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ЛицевыеСчета" category="Object">
+				<xr:TypeId>d8aabe6b-5d25-4309-a970-2ae544f8c981</xr:TypeId>
+				<xr:ValueId>3ef82716-fd2a-41fa-bb00-792f4ff064fc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ЛицевыеСчета" category="Ref">
+				<xr:TypeId>52c6ff95-f466-4220-820d-b9d9d30bb72d</xr:TypeId>
+				<xr:ValueId>b4d03c33-8527-4566-a24f-407f74e531b5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ЛицевыеСчета" category="Selection">
+				<xr:TypeId>0ebee2c2-7809-4ddd-9993-3aa31507a9c6</xr:TypeId>
+				<xr:ValueId>da7c1fc2-ed42-45e8-9677-fb322cfcb3b8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ЛицевыеСчета" category="List">
+				<xr:TypeId>18d1475e-f586-407d-9839-2b4ecc3988ad</xr:TypeId>
+				<xr:ValueId>47c38953-f05f-46e5-88e3-d0a8e667617d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ЛицевыеСчета" category="Manager">
+				<xr:TypeId>c8bde026-5426-4bb8-b432-760d4f29c7ce</xr:TypeId>
+				<xr:ValueId>ed9ce9c8-5a29-49c2-8bc7-b5bf545c4ba7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЛицевыеСчета</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>01e81898-f1f3-4f7a-9a5e-93a03d237834</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

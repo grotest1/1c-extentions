@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="68a22904-1c36-4578-bd7b-50718e38e49a">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ВводНачальныхОстатков" category="Object">
+				<xr:TypeId>987a6737-9013-4cf9-9ee0-5bd56f2b10a3</xr:TypeId>
+				<xr:ValueId>83a51035-7a76-418c-9341-b8b32b66a33d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ВводНачальныхОстатков" category="Ref">
+				<xr:TypeId>e3cf9702-7bdc-422e-aea7-41f42eac7c57</xr:TypeId>
+				<xr:ValueId>490178d9-b7d6-4a0d-9a59-4aa373db48bf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ВводНачальныхОстатков" category="Selection">
+				<xr:TypeId>2d86ec27-be27-4ad3-9890-16bb97cef586</xr:TypeId>
+				<xr:ValueId>525e1efa-1329-4f82-bfff-4dea262e0284</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ВводНачальныхОстатков" category="List">
+				<xr:TypeId>9226b0da-8ff3-4769-98e6-69829fa8a7ff</xr:TypeId>
+				<xr:ValueId>4c4f92ff-6e46-4ae6-a5ed-9b04360d96d4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ВводНачальныхОстатков" category="Manager">
+				<xr:TypeId>4e07c79c-0556-46c9-a12f-06e6633540eb</xr:TypeId>
+				<xr:ValueId>7aa9a941-04d5-42c8-9140-9b668fe2f1ba</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВводНачальныхОстатков</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>292cf241-c811-4c31-9d94-d0cf1dc21c72</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<TabularSection uuid="e552c1b7-8796-479e-883e-d0eaa7136faf">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ВводНачальныхОстатков.РасчетыСПоставщиками" category="TabularSection">
+						<xr:TypeId>6cc5d019-7e95-4915-8fa1-c5371bf61320</xr:TypeId>
+						<xr:ValueId>26982f4f-5b29-410d-babb-db795ea166e7</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ВводНачальныхОстатков.РасчетыСПоставщиками" category="TabularSectionRow">
+						<xr:TypeId>0ee29c6b-e191-4b4f-b9a6-08e331d6d231</xr:TypeId>
+						<xr:ValueId>436bc3e6-ce8e-4a62-8990-3f774cbc122d</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>РасчетыСПоставщиками</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>551f7088-0d4f-47cd-801a-3fe86ce0aca5</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="a8322cdc-c948-4db5-977d-26e4d5782752">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Основание</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>2724d3e2-babf-4308-be68-928f338eb183</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:DocumentRef.Поступление</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="be2ab8dd-d78c-4075-8f6e-bed54b095aef">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ВводНачальныхОстатков.РасчетыСПокупателями" category="TabularSection">
+						<xr:TypeId>6c579610-9dac-4996-bf34-9a8918a4f4c4</xr:TypeId>
+						<xr:ValueId>901075c5-fc98-4bb0-b9cb-8ef8226be3a3</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ВводНачальныхОстатков.РасчетыСПокупателями" category="TabularSectionRow">
+						<xr:TypeId>1d9230d6-0dcc-430b-a2e3-c74bfee273c5</xr:TypeId>
+						<xr:ValueId>a17b85cd-0456-48de-9523-bf1e8eddda52</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>РасчетыСПокупателями</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>854b3116-0486-43aa-a934-29b0711f9fa1</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="81bfed93-3d01-4670-9000-aea105054973">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Основание</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>b118b5d5-a194-4b76-aad2-5c45445040ef</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

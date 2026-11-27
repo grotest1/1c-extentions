@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="91ac4c1a-292d-4c5e-9498-3bde6d470405">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.Поступление" category="Object">
+				<xr:TypeId>05d5d635-55ff-4d73-9a90-45f1d060c637</xr:TypeId>
+				<xr:ValueId>ffcc0b41-7ad2-432d-8fda-e2a319785a13</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.Поступление" category="Ref">
+				<xr:TypeId>2e6c1cb5-9b04-43a9-8d9e-edd52aa91553</xr:TypeId>
+				<xr:ValueId>8dd95bb1-d9df-4064-8980-81ec56a2e0d0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.Поступление" category="Selection">
+				<xr:TypeId>d1eae69b-a9f3-4a84-8ed6-459f63d400cf</xr:TypeId>
+				<xr:ValueId>94a0654b-28c0-46f2-83ac-3b8658210b72</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.Поступление" category="List">
+				<xr:TypeId>103d8270-df62-4cec-89fe-3f02b664ba5a</xr:TypeId>
+				<xr:ValueId>c4c6d73a-c67a-4f7c-a10c-382f81bc8f2b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.Поступление" category="Manager">
+				<xr:TypeId>20a92537-9ff1-44b0-a168-57bb2014a433</xr:TypeId>
+				<xr:ValueId>5d301543-febf-4a9b-8ee8-c4902ebc102e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Поступление</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>05a1c6d1-8b1d-4d1a-9b6a-20f668e4ac27</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="fb03841f-77de-4844-80bd-e2078bde91e6">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументОснование</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>be2f8260-bb5e-4e2c-b108-b969c1e5a1d4</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЗаказПоставщику</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="568cb0b1-f6ca-4eac-b2d1-67ab16eaaa21">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.Поступление.Расходы" category="TabularSection">
+						<xr:TypeId>2f1cf324-d7a6-4d89-a44a-ee7f2966147e</xr:TypeId>
+						<xr:ValueId>69f89cdf-4788-4edb-9712-2c801834ca04</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.Поступление.Расходы" category="TabularSectionRow">
+						<xr:TypeId>f37475c6-ba2b-4c60-bd2d-e38bd566501c</xr:TypeId>
+						<xr:ValueId>9bcb9221-0d18-433e-b9a2-a7716530ff6c</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Расходы</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>51f178a5-27d8-4e32-8698-c7b9550a69a2</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="516391c5-60bd-41f8-abfc-21cdfb70f59d">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ЗаказПоставщику</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>8f7b8620-16e4-4118-a175-5e8ab0e67392</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:DocumentRef.ЗаказПоставщику</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

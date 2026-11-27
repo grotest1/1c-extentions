@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="26500a34-7c49-46b1-aaa8-19b258dfa33c">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыВременнойТарификации" category="Ref">
+				<xr:TypeId>dc599c84-e108-4009-acad-292fbae36cab</xr:TypeId>
+				<xr:ValueId>50b3fea9-6b7e-4436-8e84-d25e63be48dc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыВременнойТарификации" category="Manager">
+				<xr:TypeId>b51230c8-a997-4e7e-abf8-3d7fe2e67e14</xr:TypeId>
+				<xr:ValueId>ff65f7ae-039e-483b-93a1-8f602841958e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыВременнойТарификации" category="List">
+				<xr:TypeId>dfff42f8-75f7-4365-aa88-295066479a0e</xr:TypeId>
+				<xr:ValueId>a3bc63c6-90cd-45a6-a3bb-4cee686f5b21</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыВременнойТарификации</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2de86d94-d7de-4e81-81fc-3d9a2b499616</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="db380d85-53ff-4458-a4fb-b3293b457a23">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НеИспользуется</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7beedb26-d8fb-44f1-97a1-c23a658747fa</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d6fd9d53-590a-4497-8fea-db57db74dcc3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Почасовая</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fa0e7441-22c0-44d2-ac69-4f1c144c63fd</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3751ae06-bc2c-40c4-8071-c7801e81f6e7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Поминутная</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fc632a89-a002-4419-a063-9b53f077e7d7</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

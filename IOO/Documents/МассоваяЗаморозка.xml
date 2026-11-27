@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="371bcd7c-f52c-4330-91fb-79d486d64c2f">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.МассоваяЗаморозка" category="Object">
+				<xr:TypeId>aaaafecc-ac48-42f1-a559-936aec21d436</xr:TypeId>
+				<xr:ValueId>eba5fc41-94dc-4d1c-ba63-399cec4e9832</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.МассоваяЗаморозка" category="Ref">
+				<xr:TypeId>fa7b488e-26e6-4676-b141-6d8666a89500</xr:TypeId>
+				<xr:ValueId>336eae27-b850-4186-b3a9-db273e06356f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.МассоваяЗаморозка" category="Selection">
+				<xr:TypeId>c7922599-6c5c-4549-91aa-12d69db86e96</xr:TypeId>
+				<xr:ValueId>f71e5cac-b2d8-4c91-b312-df8a1f6a83fb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.МассоваяЗаморозка" category="List">
+				<xr:TypeId>aa7a5244-0d5c-472a-900e-8b004484ae1f</xr:TypeId>
+				<xr:ValueId>e0d5b1c9-4f48-4f4a-b2d2-8d2516a8be75</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.МассоваяЗаморозка" category="Manager">
+				<xr:TypeId>b0e7c49f-1f7f-4717-b02e-0d7fb44fc86a</xr:TypeId>
+				<xr:ValueId>0a817a65-936c-43d2-a963-89bc4911c5e1</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>МассоваяЗаморозка</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b70a99c8-ea82-404d-8efe-a5aa07eddccb</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<TabularSection uuid="fc53e6ac-9408-4707-b835-abc960742967">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.МассоваяЗаморозка.ЗаморозкиБлокировки" category="TabularSection">
+						<xr:TypeId>57240f3c-f8ac-419f-b7df-4435a74367a2</xr:TypeId>
+						<xr:ValueId>2032b376-6f47-4edb-a6cc-5c1f14d5add2</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.МассоваяЗаморозка.ЗаморозкиБлокировки" category="TabularSectionRow">
+						<xr:TypeId>dfd148ef-e670-425b-9465-32e9d44a7193</xr:TypeId>
+						<xr:ValueId>7b20c56c-e86f-4645-8486-4bed3a2a9e60</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗаморозкиБлокировки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>31f8fbc1-0317-4519-b8ed-7840e6a85e45</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="3ae4efcd-f83d-428e-8a6b-5f50d1d6767f">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОперацияСЧленствомПакетомУслугИсходная</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>2d956961-a379-4ff5-883f-0c8221ec7bb7</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:DocumentRef.ОперацииСЧленствомПакетомУслуг</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="d0f9b62f-edfe-4ef7-b726-9cbe5c32e0bd">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОперацияСЧленствомПакетомУслугРезультат</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>b4b80a79-23ea-4c24-8d79-2fb8e650e040</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:DocumentRef.ОперацииСЧленствомПакетомУслуг</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="ddc8d5b8-f991-4ad1-878d-be8ead84a21b">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.МассоваяЗаморозка.ТаблицаОпераций" category="TabularSection">
+						<xr:TypeId>ee2d4469-6ad7-48e7-ba30-83d19757ef67</xr:TypeId>
+						<xr:ValueId>7dcfe6c8-eabe-4c98-a468-192663845c2a</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.МассоваяЗаморозка.ТаблицаОпераций" category="TabularSectionRow">
+						<xr:TypeId>eef6b823-2468-422c-a719-30abdd8ecc2c</xr:TypeId>
+						<xr:ValueId>71785181-31bd-471e-8430-a2b6e0db84c9</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТаблицаОпераций</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2ca1a2dc-a673-4ea0-b883-878bc2d15d29</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="e39a0053-54a8-45c4-91cf-b71bcc20b180">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОперацияСЧленствомПакетомУслуг</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>4afd3f3b-870b-4b2b-8f09-e8cce4e9c806</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:DocumentRef.ОперацииСЧленствомПакетомУслуг</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="c7fc228b-25f9-451b-86b8-eeaf85bfa73b">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ЧленствоПакетУслуг</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>a3329820-6559-42ae-ac9a-d3bd6ddc8621</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:DocumentRef.ЧленствоПакетУслуг</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="0c236622-f63f-45d6-8b7f-d8cfc72f932e">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.МассоваяЗаморозка.Занятия" category="TabularSection">
+						<xr:TypeId>faedef70-7e95-49d7-9275-5b4d1532c7ba</xr:TypeId>
+						<xr:ValueId>bf952ef6-28c7-439d-a409-bf49b9510b8d</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.МассоваяЗаморозка.Занятия" category="TabularSectionRow">
+						<xr:TypeId>c1d88840-be80-400c-a534-277f6341291f</xr:TypeId>
+						<xr:ValueId>822aeffb-80db-4418-8611-ea38b262b02f</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Занятия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0da35df2-38e7-4c9a-8737-0e64b4f5bda2</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="1f020e77-b015-4414-9709-d92709e1780f">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ЗанятиеПосещение</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>1d238e85-f52d-4754-9f35-aa2d2d955def</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

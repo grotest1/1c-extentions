@@ -1,0 +1,3876 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer" callType="Before">ИОО_ПриСозданииНаСервереПеред</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="БыстрыеОтборы" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Быстрые отборы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Fast selections</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Быстрые отборы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Fast selections</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="БыстрыеОтборыExtendedTooltip" id="80"/>
+			<ChildItems>
+				<InputField name="СтрЕдиницаОтбор" id="41">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Структурная единица</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Structural unit</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>None</TitleLocation>
+					<ClearButton>true</ClearButton>
+					<OpenButton>false</OpenButton>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Структурная единица</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Structural unit</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="СтрЕдиницаОтборКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="СтрЕдиницаОтборExtendedTooltip" id="81"/>
+				</InputField>
+				<InputField name="ОтборТипДенСредств" id="68">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Денежные средства</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Financial resources</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>None</TitleLocation>
+					<ClearButton>true</ClearButton>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ТипыДенежныхСредств.EnumValue.Наличные</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ТипыДенежныхСредств.EnumValue.Безналичные</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ТипыДенежныхСредств.EnumValue.ПлатежнаяКарта</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ТипыДенежныхСредств.EnumValue.ЛицевойСчет</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип денежных средств</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Type of cash funds</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="ОтборТипДенСредствКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="ОтборТипДенСредствExtendedTooltip" id="82"/>
+				</InputField>
+				<InputField name="ВидОперацииОтбор" id="43">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид операции</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Type of operation</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>None</TitleLocation>
+					<ClearButton>true</ClearButton>
+					<OpenButton>false</OpenButton>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ОплатаОтКлиента</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратОплатыКлиенту</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВзносНаЛицевойСчет</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратОплатыОтПоставщика</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратОтПодотчетника</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратЗаработнойПлаты</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратЗайма</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратНалога</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВзносУчредителя</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПоступлениеОтЭквайера</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПоступлениеИзБанка</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПоступлениеИзКассы</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПоступлениеРозничнойВыручкиИзОперационнойКассы</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПоступлениеИзКассыПредприятия</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВводОстатков</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПрочееПоступление</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратОтПринципала</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ОплатаОтСтраховойКомпании</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид операции</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Type of operation</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="ВидОперацииОтборКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ВидОперацииОтборExtendedTooltip" id="83"/>
+				</InputField>
+				<InputField name="КассаОтбор" id="47">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Касса</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Cashbox</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>None</TitleLocation>
+					<ClearButton>true</ClearButton>
+					<OpenButton>false</OpenButton>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Касса</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Cashbox</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="КассаОтборКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="КассаОтборExtendedTooltip" id="84"/>
+				</InputField>
+				<InputField name="КонтрагентОтбор" id="45">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Контрагент</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Counterparty</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>None</TitleLocation>
+					<ClearButton>true</ClearButton>
+					<OpenButton>false</OpenButton>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Клиент</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Client</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="КонтрагентОтборКонтекстноеМеню" id="46"/>
+					<ExtendedTooltip name="КонтрагентОтборExtendedTooltip" id="85"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="161">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пользовательских настроек</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group user settings</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="162"/>
+		</UsualGroup>
+		<CommandBar name="ГруппаКоманднаяПанель" id="705">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа командная панель</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа командная панель</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаКоманднаяПанельРасширеннаяПодсказка" id="706"/>
+			<ChildItems>
+				<ButtonGroup name="ГруппаСоздать" id="709">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа создать</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа создать</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСоздатьРасширеннаяПодсказка" id="710"/>
+					<ChildItems>
+						<Popup name="ГруппаОперации" id="302">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Создать</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Create</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа операции</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Group operations</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Picture>
+								<xr:Ref>StdPicture.CreateListItem</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<Representation>PictureAndText</Representation>
+							<ShapeRepresentation>None</ShapeRepresentation>
+							<ExtendedTooltip name="ГруппаОперацииExtendedTooltip" id="303"/>
+							<ChildItems>
+								<Popup name="СписокГруппаТипДенежныхСредствНаличные" id="304">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Наличные</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Cash</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список группа тип денежных средств наличные</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>List group typeof cash cash</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СписокГруппаТипДенежныхСредствНаличныеExtendedTooltip" id="305"/>
+									<ChildItems>
+										<Button name="СоздатьОплатаОтКлиентаНаличные" id="306">
+											<Type>CommandBarButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Оплата от клиента</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Payment from client</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="СоздатьОплатаОтКлиентаНаличныеExtendedTooltip" id="307"/>
+										</Button>
+										<Button name="СоздатьВзносНаЛицевойСчетНаличные" id="308">
+											<Type>CommandBarButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СоздатьВзносНаЛицевойСчетНаличныеExtendedTooltip" id="309"/>
+										</Button>
+										<Button name="СоздатьВозвратОтПоставщикаНаличные" id="310">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+												<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+											</UserVisible>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СоздатьВозвратОтПоставщикаНаличныеExtendedTooltip" id="311"/>
+										</Button>
+										<Button name="СоздатьВозвратОтПодотчетникаНаличные" id="312">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+												<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+											</UserVisible>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СоздатьВозвратОтПодотчетникаНаличныеExtendedTooltip" id="313"/>
+										</Button>
+										<Button name="СписокСоздатьНаличныеВозвратОтПринципала" id="314">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьНаличныеВозвратОтПринципалаРасширеннаяПодсказка" id="315"/>
+										</Button>
+										<Button name="СписокСоздатьНаличныеВозвратЗайма" id="316">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+												<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+											</UserVisible>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьНаличныеВозвратЗаймаРасширеннаяПодсказка" id="317"/>
+										</Button>
+										<Button name="СписокСоздатьНаличныеВозвратЗаработнойПлаты" id="318">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+												<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+											</UserVisible>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьНаличныеВозвратЗаработнойПлатыРасширеннаяПодсказка" id="319"/>
+										</Button>
+										<Button name="СписокСоздатьНаличныеВзносУчредителя" id="320">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+												<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+											</UserVisible>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьНаличныеВзносУчредителяРасширеннаяПодсказка" id="321"/>
+										</Button>
+										<Button name="СписокСоздатьНаличныеОплатаОтСтраховойКомпании" id="322">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+												<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+											</UserVisible>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьНаличныеОплатаОтСтраховойКомпанииРасширеннаяПодсказка" id="323"/>
+										</Button>
+										<Button name="СоздатьПоступлениеИзБанкаНаличные" id="324">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>true</xr:Common>
+												<xr:Value name="">false</xr:Value>
+											</UserVisible>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СоздатьПоступлениеИзБанкаНаличныеExtendedTooltip" id="325"/>
+										</Button>
+										<Button name="СписокСоздатьНаличныеПоступлениеРозничнойВыручкиИзОперационнойКассы" id="326">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+												<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+											</UserVisible>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьНаличныеПоступлениеРозничнойВыручкиИзОперационнойКассыРасширеннаяПодсказка" id="327"/>
+										</Button>
+										<Button name="СписокСоздатьНаличныеПоступлениеИзКассыПредприятия" id="328">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьНаличныеПоступлениеИзКассыПредприятияРасширеннаяПодсказка" id="329"/>
+										</Button>
+										<Button name="СписокСоздатьНаличныеВводОстатков" id="330">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+												<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+											</UserVisible>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьНаличныеВводОстатковРасширеннаяПодсказка" id="331"/>
+										</Button>
+										<Button name="СоздатьПрочееПоступлениеНаличные" id="332">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+												<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+											</UserVisible>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СоздатьПрочееПоступлениеНаличныеExtendedTooltip" id="333"/>
+										</Button>
+									</ChildItems>
+								</Popup>
+								<Popup name="СписокГруппаТипДенежныхСредствБезналичные" id="334">
+									<UserVisible>
+										<xr:Common>false</xr:Common>
+										<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+									</UserVisible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Безналичные</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Cashless</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список группа тип денежных средств безналичные</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>List group typeof cash cashless</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СписокГруппаТипДенежныхСредствБезналичныеExtendedTooltip" id="335"/>
+									<ChildItems>
+										<Button name="СоздатьОплатаОтКлиентаБезналичные" id="336">
+											<Type>CommandBarButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Оплата от клиента</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Payment from client</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="СоздатьОплатаОтКлиентаБезналичныеExtendedTooltip" id="337"/>
+										</Button>
+										<Button name="СоздатьВзносНаЛицевойСчетБезналичные" id="338">
+											<Type>CommandBarButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СоздатьВзносНаЛицевойСчетБезналичныеExtendedTooltip" id="339"/>
+										</Button>
+										<Button name="СоздатьВозвратОтПоставщикаБезналичные" id="340">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>true</xr:Common>
+												<xr:Value name="">false</xr:Value>
+											</UserVisible>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СоздатьВозвратОтПоставщикаБезналичныеExtendedTooltip" id="341"/>
+										</Button>
+										<Button name="СоздатьБезналичныеВозвратОтПодотчетника" id="495">
+											<Type>CommandBarButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СоздатьБезналичныеВозвратОтПодотчетникаРасширеннаяПодсказка" id="496"/>
+										</Button>
+										<Button name="СписокСоздатьБезналичныеВозвратОтПринципала" id="342">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьБезналичныеВозвратОтПринципалаРасширеннаяПодсказка" id="343"/>
+										</Button>
+										<Button name="СписокСоздатьБезналичныеПоступлениеОтЭквайера" id="344">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьБезналичныеПоступлениеОтЭквайераРасширеннаяПодсказка" id="345"/>
+										</Button>
+										<Button name="СписокСоздатьБезналичнаяВозвратНалога" id="346">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>true</xr:Common>
+												<xr:Value name="">false</xr:Value>
+											</UserVisible>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьБезналичнаяВозвратНалогаРасширеннаяПодсказка" id="347"/>
+										</Button>
+										<Button name="СписокСоздатьБезналичныеВозвратЗайма" id="348">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьБезналичныеВозвратЗаймаРасширеннаяПодсказка" id="349"/>
+										</Button>
+										<Button name="СписокСоздатьБезналичныеВозвратЗаработнойПлаты" id="350">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьБезналичныеВозвратЗаработнойПлатыРасширеннаяПодсказка" id="351"/>
+										</Button>
+										<Button name="СписокСоздатьБезналичныеВзносУчредителя" id="352">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьБезналичныеВзносУчредителяРасширеннаяПодсказка" id="353"/>
+										</Button>
+										<Button name="СписокСоздатьБезналичныеОплатаОтСтраховойКомпании" id="354">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьБезналичныеОплатаОтСтраховойКомпанииРасширеннаяПодсказка" id="355"/>
+										</Button>
+										<Button name="СписокСоздатьБезналичныеПоступлениеИзКассы" id="356">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьБезналичныеПоступлениеИзКассыРасширеннаяПодсказка" id="357"/>
+										</Button>
+										<Button name="СписокСоздатьБезналичныеВводОстатков" id="358">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьБезналичныеВводОстатковРасширеннаяПодсказка" id="359"/>
+										</Button>
+										<Button name="СписокСоздатьБезналичнаяПрочееПоступление" id="360">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>true</xr:Common>
+												<xr:Value name="">false</xr:Value>
+											</UserVisible>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьБезналичнаяПрочееПоступлениеРасширеннаяПодсказка" id="361"/>
+										</Button>
+									</ChildItems>
+								</Popup>
+								<Popup name="СписокГруппаТипДенежныхСредствПлатежнаяКарта" id="362">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Платежная карта</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Payment card</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список группа тип денежных средств платежная карта</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>List group typeof cash funds billing card</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СписокГруппаТипДенежныхСредствПлатежнаяКартаExtendedTooltip" id="363"/>
+									<ChildItems>
+										<Button name="СоздатьОплатаОтКлиентаПлатежнаяКарта" id="364">
+											<Type>CommandBarButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Оплата от клиента</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Payment from client</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="СоздатьОплатаОтКлиентаПлатежнаяКартаExtendedTooltip" id="365"/>
+										</Button>
+										<Button name="СоздатьВзносНаЛицевойСчетПлатежнаяКарта" id="366">
+											<Type>CommandBarButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СоздатьВзносНаЛицевойСчетПлатежнаяКартаExtendedTooltip" id="367"/>
+										</Button>
+									</ChildItems>
+								</Popup>
+								<Popup name="СписокГруппаТипДенежныхСредствЛицевойСчет" id="368">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Лицевой счет</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Personal account</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список группа тип денежных средств лицевой счет</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>List group typeof cash funds personal account</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СписокГруппаТипДенежныхСредствЛицевойСчетExtendedTooltip" id="369"/>
+									<ChildItems>
+										<Button name="СписокСоздатьЛицевойСчетПрочиеПоступления" id="370">
+											<Type>CommandBarButton</Type>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+												<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+											</UserVisible>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокСоздатьЛицевойСчетПрочиеПоступленияExtendedTooltip" id="371"/>
+										</Button>
+									</ChildItems>
+								</Popup>
+							</ChildItems>
+						</Popup>
+					</ChildItems>
+				</ButtonGroup>
+				<Button name="Скопировать" id="269">
+					<Type>CommandBarButton</Type>
+					<Representation>Picture</Representation>
+					<CommandName>0</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скопировать</v8:content>
+						</v8:item>
+					</Title>
+					<ShapeRepresentation>None</ShapeRepresentation>
+					<PictureLocation>Left</PictureLocation>
+					<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+					<ExtendedTooltip name="СкопироватьРасширеннаяПодсказка" id="270"/>
+				</Button>
+				<Button name="Редактировать" id="271">
+					<Type>CommandBarButton</Type>
+					<Representation>Picture</Representation>
+					<CommandName>0</CommandName>
+					<Picture>
+						<xr:Ref>CommonPicture.Редактировать</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ShapeRepresentation>None</ShapeRepresentation>
+					<PictureLocation>Left</PictureLocation>
+					<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+					<ExtendedTooltip name="РедактироватьРасширеннаяПодсказка" id="272"/>
+				</Button>
+				<Button name="Удалить" id="273">
+					<Type>CommandBarButton</Type>
+					<Representation>Picture</Representation>
+					<CommandName>0</CommandName>
+					<Picture>
+						<xr:Ref>CommonPicture.ВКорзину</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Удалить</v8:content>
+						</v8:item>
+					</Title>
+					<ShapeRepresentation>None</ShapeRepresentation>
+					<PictureLocation>Left</PictureLocation>
+					<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+					<ExtendedTooltip name="УдалитьРасширеннаяПодсказка" id="274"/>
+				</Button>
+				<ButtonGroup name="СписокГруппаПечать" id="552">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список группа печать</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список группа печать</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СписокГруппаПечатьРасширеннаяПодсказка" id="553"/>
+					<ChildItems>
+						<Popup name="ГруппаПечать" id="289">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Печать</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа печать</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Picture>
+								<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<Representation>PictureAndText</Representation>
+							<ShapeRepresentation>None</ShapeRepresentation>
+							<ExtendedTooltip name="ГруппаПечатьРасширеннаяПодсказка" id="290"/>
+							<ChildItems>
+								<Button name="ПриходныйОрдер" id="291">
+									<Type>CommandBarButton</Type>
+									<Representation>Text</Representation>
+									<CommandName>0</CommandName>
+									<Picture>
+										<xr:Ref>CommonPicture.ДокументНаПечать</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ShapeRepresentation>None</ShapeRepresentation>
+									<PictureLocation>Left</PictureLocation>
+									<ExtendedTooltip name="ПриходныйОрдерРасширеннаяПодсказка" id="292"/>
+								</Button>
+							</ChildItems>
+						</Popup>
+					</ChildItems>
+				</ButtonGroup>
+				<Popup name="ГруппаСоздатьНаОснованииМеню" id="281">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Создать на основании</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Создать на основании</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ShapeRepresentation>None</ShapeRepresentation>
+					<ExtendedTooltip name="ГруппаСоздатьНаОснованииМенюРасширеннаяПодсказка" id="282"/>
+					<ChildItems>
+						<Button name="ВозвратПоставщику" id="283">
+							<Type>CommandBarButton</Type>
+							<CommandName>0</CommandName>
+							<ExtendedTooltip name="ВозвратПоставщикуРасширеннаяПодсказка" id="284"/>
+						</Button>
+						<Button name="ЧекКоррекции" id="285">
+							<Type>CommandBarButton</Type>
+							<CommandName>0</CommandName>
+							<ExtendedTooltip name="ЧекКоррекцииРасширеннаяПодсказка" id="286"/>
+						</Button>
+					</ChildItems>
+				</Popup>
+				<ButtonGroup name="СписокГруппаЗагрузитьВыписку" id="554">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список группа загрузить выписку</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список группа загрузить выписку</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СписокГруппаЗагрузитьВыпискуРасширеннаяПодсказка" id="555"/>
+					<ChildItems>
+						<Button name="СписокЗагрузитьВыписку" id="372">
+							<Type>CommandBarButton</Type>
+							<CommandName>0</CommandName>
+							<Picture>
+								<xr:Ref>CommonPicture.ФайлЗагрузить</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<ShapeRepresentation>None</ShapeRepresentation>
+							<ExtendedTooltip name="СписокЗагрузитьВыпискуРасширеннаяПодсказка" id="373"/>
+						</Button>
+					</ChildItems>
+				</ButtonGroup>
+				<Popup name="ПодключаемыеКоманды" id="442">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подключаемые команды</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подключаемые команды</v8:content>
+						</v8:item>
+					</ToolTip>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ExtendedTooltip name="ПодключаемыеКомандыРасширеннаяПодсказка" id="443"/>
+				</Popup>
+				<SearchStringAddition name="СтрокаПоиска" id="297">
+					<AdditionSource>
+						<Item>Список</Item>
+						<Type>SearchStringRepresentation</Type>
+					</AdditionSource>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Строка поиска</v8:content>
+						</v8:item>
+					</Title>
+					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+					<Width>20</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+					<ContextMenu name="СтрокаПоискаКонтекстноеМеню" id="298"/>
+					<ExtendedTooltip name="СтрокаПоискаРасширеннаяПодсказка" id="299"/>
+				</SearchStringAddition>
+				<SearchControlAddition name="ДополнениеУправлениеПоиском" id="586">
+					<AdditionSource>
+						<Item>Список</Item>
+						<Type>SearchControl</Type>
+					</AdditionSource>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Управление поиском</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДополнениеУправлениеПоискомКонтекстноеМеню" id="587"/>
+					<ExtendedTooltip name="ДополнениеУправлениеПоискомРасширеннаяПодсказка" id="588"/>
+				</SearchControlAddition>
+				<ButtonGroup name="ГруппаНастройкиСписка" id="584">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа настройки списка</v8:content>
+						</v8:item>
+					</Title>
+					<HorizontalStretch>false</HorizontalStretch>
+					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+					<ExtendedTooltip name="ГруппаНастройкиСпискаРасширеннаяПодсказка" id="585"/>
+					<ChildItems>
+						<Button name="СписокКнопкаПолучитьСсылку" id="591">
+							<Type>CommandBarButton</Type>
+							<CommandName>0</CommandName>
+							<ExtendedTooltip name="СписокКнопкаПолучитьСсылкуРасширеннаяПодсказка" id="592"/>
+						</Button>
+						<Popup name="СписокГруппаНастройкиСписка" id="619">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки списка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список группа настройки списка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СписокГруппаНастройкиСпискаРасширеннаяПодсказка" id="620"/>
+							<ChildItems>
+								<Button name="НастройкаСписка" id="293">
+									<Type>CommandBarButton</Type>
+									<Representation>Picture</Representation>
+									<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+									<CommandName>0</CommandName>
+									<Picture>
+										<xr:Ref>CommonPicture.НастройкаВертикально</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настроить список</v8:content>
+										</v8:item>
+									</Title>
+									<ShapeRepresentation>None</ShapeRepresentation>
+									<PictureLocation>Left</PictureLocation>
+									<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+									<ExtendedTooltip name="НастройкаСпискаРасширеннаяПодсказка" id="294"/>
+								</Button>
+								<Button name="СписокЗагрузитьНастройкиДинамическогоСписка" id="625">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+									<ExtendedTooltip name="СписокЗагрузитьНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="626"/>
+								</Button>
+								<Button name="СписокСохранитьНастройкиДинамическогоСписка" id="621">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+									<ExtendedTooltip name="СписокСохранитьНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="622"/>
+								</Button>
+								<Button name="СписокСтандартныеНастройкиДинамическогоСписка" id="623">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+									<ExtendedTooltip name="СписокСтандартныеНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="624"/>
+								</Button>
+							</ChildItems>
+						</Popup>
+						<ButtonGroup name="СписокГруппаНастройки" id="593">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список группа настройки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список группа настройки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СписокГруппаНастройкиРасширеннаяПодсказка" id="594"/>
+							<ChildItems>
+								<Button name="УстановитьИнтервал" id="295">
+									<Type>CommandBarButton</Type>
+									<Representation>Picture</Representation>
+									<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+									<CommandName>0</CommandName>
+									<Picture>
+										<xr:Ref>CommonPicture.УстановитьПериод</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ShapeRepresentation>None</ShapeRepresentation>
+									<PictureLocation>Left</PictureLocation>
+									<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+									<ExtendedTooltip name="УстановитьИнтервалРасширеннаяПодсказка" id="296"/>
+								</Button>
+							</ChildItems>
+						</ButtonGroup>
+						<Button name="СписокКнопкаОбновить" id="574">
+							<Type>CommandBarButton</Type>
+							<CommandName>0</CommandName>
+							<Picture>
+								<xr:Ref>CommonPicture.ОбновитьНовая</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+							<ExtendedTooltip name="СписокКнопкаОбновитьРасширеннаяПодсказка" id="575"/>
+						</Button>
+						<Button name="СписокКнопкаВывестиСписок" id="576">
+							<Type>CommandBarButton</Type>
+							<Representation>Picture</Representation>
+							<CommandName>0</CommandName>
+							<Picture>
+								<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<ShapeRepresentation>None</ShapeRepresentation>
+							<PictureLocation>Left</PictureLocation>
+							<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+							<ExtendedTooltip name="СписокКнопкаВывестиСписокРасширеннаяПодсказка" id="577"/>
+						</Button>
+					</ChildItems>
+				</ButtonGroup>
+			</ChildItems>
+		</CommandBar>
+		<Table name="Список" id="1">
+			<Representation>List</Representation>
+			<CommandBarLocation>Top</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<HorizontalLines>false</HorizontalLines>
+			<VerticalLines>false</VerticalLines>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="2">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<ButtonGroup name="СписокКонтекстноеМенюГруппаСоздать" id="677">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список контекстное меню группа создать</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список контекстное меню группа создать</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СписокКонтекстноеМенюГруппаСоздатьРасширеннаяПодсказка" id="679"/>
+						<ChildItems>
+							<Popup name="КонтекстноеМенюГруппаОперации" id="657">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Создать</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Create</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа операции</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Group operations</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Picture>
+									<xr:Ref>StdPicture.CreateListItem</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<Representation>PictureAndText</Representation>
+								<ShapeRepresentation>None</ShapeRepresentation>
+								<ExtendedTooltip name="КонтекстноеМенюГруппаОперацииРасширеннаяПодсказка" id="680"/>
+								<ChildItems>
+									<Popup name="КонтекстноеМенюСписокГруппаТипДенежныхСредствНаличные" id="673">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Наличные</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Cash</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Список группа тип денежных средств наличные</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>List group typeof cash cash</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="КонтекстноеМенюСписокГруппаТипДенежныхСредствНаличныеРасширеннаяПодсказка" id="681"/>
+										<ChildItems>
+											<Button name="КонтекстноеМенюСоздатьОплатаОтКлиентаНаличные" id="671">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Оплата от клиента</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Payment from client</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьОплатаОтКлиентаНаличныеРасширеннаяПодсказка" id="682"/>
+											</Button>
+											<Button name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетНаличные" id="663">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетНаличныеРасширеннаяПодсказка" id="683"/>
+											</Button>
+											<Button name="КонтекстноеМенюСоздатьВозвратОтПоставщикаНаличные" id="669">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьВозвратОтПоставщикаНаличныеРасширеннаяПодсказка" id="684"/>
+											</Button>
+											<Button name="КонтекстноеМенюСоздатьВозвратОтПодотчетникаНаличные" id="665">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьВозвратОтПодотчетникаНаличныеРасширеннаяПодсказка" id="685"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьНаличныеВозвратОтПринципала" id="595">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеВозвратОтПринципалаРасширеннаяПодсказка" id="596"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьНаличныеВозвратЗайма" id="597">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеВозвратЗаймаРасширеннаяПодсказка" id="598"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьНаличныеВозвратЗаработнойПлаты" id="599">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеВозвратЗаработнойПлатыРасширеннаяПодсказка" id="600"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьНаличныеВзносУчредителя" id="601">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеВзносУчредителяРасширеннаяПодсказка" id="602"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьНаличныеОплатаОтСтраховойКомпании" id="603">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеОплатаОтСтраховойКомпанииРасширеннаяПодсказка" id="604"/>
+											</Button>
+											<Button name="КонтекстноеМенюСоздатьПоступлениеИзБанкаНаличные" id="605">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>true</xr:Common>
+													<xr:Value name="">false</xr:Value>
+												</UserVisible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьПоступлениеИзБанкаНаличныеРасширеннаяПодсказка" id="606"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьНаличныеПоступлениеРозничнойВыручкиИзОперационнойКассы" id="607">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеПоступлениеРозничнойВыручкиИзОперационнойКассыРасширеннаяПодсказка" id="608"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьНаличныеПоступлениеИзКассыПредприятия" id="609">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеПоступлениеИзКассыПредприятияРасширеннаяПодсказка" id="610"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьНаличныеВводОстатков" id="611">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеВводОстатковРасширеннаяПодсказка" id="612"/>
+											</Button>
+											<Button name="КонтекстноеМенюСоздатьПрочееПоступлениеНаличные" id="613">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьПрочееПоступлениеНаличныеРасширеннаяПодсказка" id="614"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<Popup name="КонтекстноеМенюСписокГруппаТипДенежныхСредствБезналичные" id="615">
+										<UserVisible>
+											<xr:Common>false</xr:Common>
+											<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+										</UserVisible>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Безналичные</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Cashless</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Список группа тип денежных средств безналичные</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>List group typeof cash cashless</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="КонтекстноеМенюСписокГруппаТипДенежныхСредствБезналичныеРасширеннаяПодсказка" id="616"/>
+										<ChildItems>
+											<Button name="КонтекстноеМенюСоздатьОплатаОтКлиентаБезналичные" id="617">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Оплата от клиента</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Payment from client</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьОплатаОтКлиентаБезналичныеРасширеннаяПодсказка" id="618"/>
+											</Button>
+											<Button name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетБезналичные" id="661">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетБезналичныеРасширеннаяПодсказка" id="686"/>
+											</Button>
+											<Button name="КонтекстноеМенюСоздатьВозвратОтПоставщикаБезналичные" id="667">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>true</xr:Common>
+													<xr:Value name="">false</xr:Value>
+												</UserVisible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьВозвратОтПоставщикаБезналичныеРасширеннаяПодсказка" id="687"/>
+											</Button>
+											<Button name="КонтекстноеМенюСоздатьБезналичныеВозвратОтПодотчетника" id="659">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьБезналичныеВозвратОтПодотчетникаРасширеннаяПодсказка" id="688"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратОтПринципала" id="675">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратОтПринципалаРасширеннаяПодсказка" id="689"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьБезналичныеПоступлениеОтЭквайера" id="627">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеПоступлениеОтЭквайераРасширеннаяПодсказка" id="628"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьБезналичнаяВозвратНалога" id="629">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>true</xr:Common>
+													<xr:Value name="">false</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичнаяВозвратНалогаРасширеннаяПодсказка" id="630"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратЗайма" id="631">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратЗаймаРасширеннаяПодсказка" id="632"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратЗаработнойПлаты" id="633">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратЗаработнойПлатыРасширеннаяПодсказка" id="634"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьБезналичныеВзносУчредителя" id="635">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеВзносУчредителяРасширеннаяПодсказка" id="636"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьБезналичныеОплатаОтСтраховойКомпании" id="637">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеОплатаОтСтраховойКомпанииРасширеннаяПодсказка" id="638"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьБезналичныеПоступлениеИзКассы" id="639">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеПоступлениеИзКассыРасширеннаяПодсказка" id="640"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьБезналичныеВводОстатков" id="641">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеВводОстатковРасширеннаяПодсказка" id="642"/>
+											</Button>
+											<Button name="КонтекстноеМенюСписокСоздатьБезналичнаяПрочееПоступление" id="643">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>true</xr:Common>
+													<xr:Value name="">false</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичнаяПрочееПоступлениеРасширеннаяПодсказка" id="644"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<Popup name="КонтекстноеМенюСписокГруппаТипДенежныхСредствПлатежнаяКарта" id="645">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Платежная карта</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Payment card</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Список группа тип денежных средств платежная карта</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>List group typeof cash funds billing card</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="КонтекстноеМенюСписокГруппаТипДенежныхСредствПлатежнаяКартаРасширеннаяПодсказка" id="646"/>
+										<ChildItems>
+											<Button name="КонтекстноеМенюСоздатьОплатаОтКлиентаПлатежнаяКарта" id="647">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Оплата от клиента</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Payment from client</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьОплатаОтКлиентаПлатежнаяКартаРасширеннаяПодсказка" id="648"/>
+											</Button>
+											<Button name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетПлатежнаяКарта" id="649">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетПлатежнаяКартаРасширеннаяПодсказка" id="650"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<Popup name="КонтекстноеМенюСписокГруппаТипДенежныхСредствЛицевойСчет" id="651">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Лицевой счет</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Personal account</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Список группа тип денежных средств лицевой счет</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>List group typeof cash funds personal account</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="КонтекстноеМенюСписокГруппаТипДенежныхСредствЛицевойСчетРасширеннаяПодсказка" id="652"/>
+										<ChildItems>
+											<Button name="КонтекстноеМенюСписокСоздатьЛицевойСчетПрочиеПоступления" id="653">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьЛицевойСчетПрочиеПоступленияРасширеннаяПодсказка" id="654"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</Popup>
+							<Button name="СписокКонтекстноеМенюКнопкаСкопировать" id="655">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаСкопироватьРасширеннаяПодсказка" id="656"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<ButtonGroup name="СписокКонтекстноеМенюГруппаРедактирование" id="476">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список контекстное меню группа редактирование</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список контекстное меню группа редактирование</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СписокКонтекстноеМенюГруппаРедактированиеРасширеннаяПодсказка" id="477"/>
+						<ChildItems>
+							<Button name="СписокКонтекстноеМенюКнопкаИзменить" id="478">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<Picture>
+									<xr:Ref>CommonPicture.Редактировать</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаИзменитьРасширеннаяПодсказка" id="479"/>
+							</Button>
+							<Button name="СписокКонтекстноеМенюКнопкаУдалить" id="480">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<Picture>
+									<xr:Ref>CommonPicture.ВКорзину</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Удалить</v8:content>
+									</v8:item>
+								</Title>
+								<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаУдалитьРасширеннаяПодсказка" id="481"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<ButtonGroup name="СписокКонтекстноеМенюГруппаПроведение" id="444">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список контекстное меню группа создание</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список контекстное меню группа создание</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СписокКонтекстноеМенюГруппаПроведениеРасширеннаяПодсказка" id="445"/>
+						<ChildItems>
+							<Button name="СписокКонтекстноеМенюКнопкаПровести" id="446">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<Picture>
+									<xr:Ref>CommonPicture.ПровестиДокумент</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаПровестиРасширеннаяПодсказка" id="447"/>
+							</Button>
+							<Button name="СписокКонтекстноеМенюКнопкаОтменитьПроведение" id="448">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<Picture>
+									<xr:Ref>CommonPicture.ОтменитьПроведениеДокумента</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаОтменитьПроведениеРасширеннаяПодсказка" id="449"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<ButtonGroup name="СписокКонтекстноеМенюГруппаСлужебные" id="450">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список контекстное меню группа служебные</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список контекстное меню группа служебные</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СписокКонтекстноеМенюГруппаСлужебныеРасширеннаяПодсказка" id="451"/>
+						<ChildItems>
+							<Button name="ФормаОбщаяКомандаСтруктураПодчиненности" id="452">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<Picture>
+									<xr:Ref>CommonPicture.СтруктураПодчиненностиНовая</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<ExtendedTooltip name="ФормаОбщаяКомандаСтруктураПодчиненностиРасширеннаяПодсказка" id="453"/>
+							</Button>
+							<Button name="ФормаОбщаяКомандаОтчетПоДвижениям" id="454">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<Picture>
+									<xr:Ref>CommonPicture.ДвижениеПоРегиструНовая</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<ExtendedTooltip name="ФормаОбщаяКомандаОтчетПоДвижениямРасширеннаяПодсказка" id="455"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="СписокКонтекстноеМенюКнопкаУстановитьИнтервал" id="456">
+						<Type>CommandBarButton</Type>
+						<CommandName>0</CommandName>
+						<Picture>
+							<xr:Ref>CommonPicture.УстановитьПериод</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаУстановитьИнтервалРасширеннаяПодсказка" id="457"/>
+					</Button>
+					<ButtonGroup name="СписокКонтекстноеМенюГруппаНастройкаСписка" id="466">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список контекстное меню группа настройка списка</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список контекстное меню группа настройка списка</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СписокКонтекстноеМенюГруппаНастройкаСпискаРасширеннаяПодсказка" id="467"/>
+						<ChildItems>
+							<Button name="СписокКонтекстноеМенюКнопкаВывестиНастройкаФормы" id="472">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>0</CommandName>
+								<ShapeRepresentation>None</ShapeRepresentation>
+								<PictureLocation>Left</PictureLocation>
+								<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаВывестиНастройкаФормыРасширеннаяПодсказка" id="473"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокExtendedTooltip" id="109"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="148">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="149"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="150"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="151">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="152"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="153"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="154">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="155"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="156"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="Дата" id="4">
+					<DefaultItem>true</DefaultItem>
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>10</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаExtendedTooltip" id="110"/>
+				</LabelField>
+				<LabelField name="Номер" id="6">
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>8</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="НомерКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="НомерExtendedTooltip" id="111"/>
+				</LabelField>
+				<LabelField name="ТипДенежныхСредств" id="70">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип средств</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Financial resourses</v8:content>
+						</v8:item>
+					</Title>
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<ContextMenu name="ТипДенежныхСредствКонтекстноеМеню" id="71"/>
+					<ExtendedTooltip name="ТипДенежныхСредствExtendedTooltip" id="115"/>
+				</LabelField>
+				<LabelField name="ВидОперации" id="8">
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>20</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ВидОперацииКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="ВидОперацииExtendedTooltip" id="116"/>
+				</LabelField>
+				<LabelField name="Контрагент" id="12">
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<Width>20</Width>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="КонтрагентExtendedTooltip" id="119"/>
+				</LabelField>
+				<LabelField name="Касса" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Касса/счет</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Cashbox/score</v8:content>
+						</v8:item>
+					</Title>
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>15</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="КассаКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="КассаExtendedTooltip" id="118"/>
+				</LabelField>
+				<LabelField name="СуммаДокумента" id="18">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Amount</v8:content>
+						</v8:item>
+					</Title>
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>9</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="СуммаДокументаExtendedTooltip" id="114"/>
+				</LabelField>
+				<InputField name="НомерЧекаККМ" id="52">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№ чека ККМ</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Number of a receipt (cash register)</v8:content>
+						</v8:item>
+					</Title>
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>8</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="НомерЧекаККМКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="НомерЧекаККМExtendedTooltip" id="112"/>
+				</InputField>
+				<LabelField name="Статья" id="78">
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>15</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="СтатьяКонтекстноеМеню" id="79"/>
+					<ExtendedTooltip name="СтатьяExtendedTooltip" id="117"/>
+				</LabelField>
+				<LabelField name="НомерВходящегоДокумента" id="129">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вх. номер</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Incoming number</v8:content>
+						</v8:item>
+					</Title>
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>10</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="НомерВходящегоДокументаКонтекстноеМеню" id="130"/>
+					<ExtendedTooltip name="НомерВходящегоДокументаРасширеннаяПодсказка" id="131"/>
+				</LabelField>
+				<LabelField name="ДатаВходящегоДокумента" id="126">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вх. дата</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Incoming date</v8:content>
+						</v8:item>
+					</Title>
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>10</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ДатаВходящегоДокументаКонтекстноеМеню" id="127"/>
+					<ExtendedTooltip name="ДатаВходящегоДокументаРасширеннаяПодсказка" id="128"/>
+				</LabelField>
+				<LabelField name="Комментарий" id="20">
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>20</MaxWidth>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="КомментарийExtendedTooltip" id="121"/>
+				</LabelField>
+				<LabelField name="СтруктурнаяЕдиница" id="38">
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>20</MaxWidth>
+					<ContextMenu name="СтруктурнаяЕдиницаКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="СтруктурнаяЕдиницаExtendedTooltip" id="113"/>
+				</LabelField>
+				<InputField name="Автор" id="54">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Автор</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Author</v8:content>
+						</v8:item>
+					</Title>
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<FooterBackColor>style:FormBackColor</FooterBackColor>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>15</MaxWidth>
+					<ContextMenu name="АвторКонтекстноеМеню" id="55"/>
+					<ExtendedTooltip name="АвторExtendedTooltip" id="120"/>
+				</InputField>
+				<LabelField name="Ссылка" id="497">
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<TitleBackColor>style:FormBackColor</TitleBackColor>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="498"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="499"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes/>
+	<BaseForm version="2.20">
+		<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+		<VerticalScroll>useIfNecessary</VerticalScroll>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<Autofill>false</Autofill>
+		</AutoCommandBar>
+		<ChildItems>
+			<UsualGroup name="БыстрыеОтборы" id="40">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Быстрые отборы</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>Fast selections</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Быстрые отборы</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>Fast selections</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Group>Horizontal</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="БыстрыеОтборыExtendedTooltip" id="80"/>
+				<ChildItems>
+					<InputField name="СтрЕдиницаОтбор" id="41">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Структурная единица</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Structural unit</v8:content>
+							</v8:item>
+						</Title>
+						<TitleLocation>None</TitleLocation>
+						<ClearButton>true</ClearButton>
+						<OpenButton>false</OpenButton>
+						<InputHint>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Структурная единица</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Structural unit</v8:content>
+							</v8:item>
+						</InputHint>
+						<ContextMenu name="СтрЕдиницаОтборКонтекстноеМеню" id="42"/>
+						<ExtendedTooltip name="СтрЕдиницаОтборExtendedTooltip" id="81"/>
+					</InputField>
+					<InputField name="ОтборТипДенСредств" id="68">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Денежные средства</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Financial resources</v8:content>
+							</v8:item>
+						</Title>
+						<TitleLocation>None</TitleLocation>
+						<ClearButton>true</ClearButton>
+						<ListChoiceMode>true</ListChoiceMode>
+						<ChoiceList>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ТипыДенежныхСредств.EnumValue.Наличные</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ТипыДенежныхСредств.EnumValue.Безналичные</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ТипыДенежныхСредств.EnumValue.ПлатежнаяКарта</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ТипыДенежныхСредств.EnumValue.ЛицевойСчет</Value>
+								</xr:Value>
+							</xr:Item>
+						</ChoiceList>
+						<InputHint>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Тип денежных средств</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Type of cash funds</v8:content>
+							</v8:item>
+						</InputHint>
+						<ContextMenu name="ОтборТипДенСредствКонтекстноеМеню" id="69"/>
+						<ExtendedTooltip name="ОтборТипДенСредствExtendedTooltip" id="82"/>
+					</InputField>
+					<InputField name="ВидОперацииОтбор" id="43">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Вид операции</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Type of operation</v8:content>
+							</v8:item>
+						</Title>
+						<TitleLocation>None</TitleLocation>
+						<ClearButton>true</ClearButton>
+						<OpenButton>false</OpenButton>
+						<ListChoiceMode>true</ListChoiceMode>
+						<ChoiceList>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ОплатаОтКлиента</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратОплатыКлиенту</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВзносНаЛицевойСчет</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратОплатыОтПоставщика</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратОтПодотчетника</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратЗаработнойПлаты</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратЗайма</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратНалога</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВзносУчредителя</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПоступлениеОтЭквайера</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПоступлениеИзБанка</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПоступлениеИзКассы</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПоступлениеРозничнойВыручкиИзОперационнойКассы</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПоступлениеИзКассыПредприятия</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВводОстатков</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ПрочееПоступление</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ВозвратОтПринципала</Value>
+								</xr:Value>
+							</xr:Item>
+							<xr:Item>
+								<xr:Presentation/>
+								<xr:CheckState>0</xr:CheckState>
+								<xr:Value xsi:type="FormChoiceListDesTimeValue">
+									<Presentation/>
+									<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОпераций.EnumValue.ОплатаОтСтраховойКомпании</Value>
+								</xr:Value>
+							</xr:Item>
+						</ChoiceList>
+						<InputHint>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Вид операции</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Type of operation</v8:content>
+							</v8:item>
+						</InputHint>
+						<ContextMenu name="ВидОперацииОтборКонтекстноеМеню" id="44"/>
+						<ExtendedTooltip name="ВидОперацииОтборExtendedTooltip" id="83"/>
+					</InputField>
+					<InputField name="КассаОтбор" id="47">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Касса</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Cashbox</v8:content>
+							</v8:item>
+						</Title>
+						<TitleLocation>None</TitleLocation>
+						<ClearButton>true</ClearButton>
+						<OpenButton>false</OpenButton>
+						<InputHint>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Касса</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Cashbox</v8:content>
+							</v8:item>
+						</InputHint>
+						<ContextMenu name="КассаОтборКонтекстноеМеню" id="48"/>
+						<ExtendedTooltip name="КассаОтборExtendedTooltip" id="84"/>
+					</InputField>
+					<InputField name="КонтрагентОтбор" id="45">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Контрагент</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Counterparty</v8:content>
+							</v8:item>
+						</Title>
+						<TitleLocation>None</TitleLocation>
+						<ClearButton>true</ClearButton>
+						<OpenButton>false</OpenButton>
+						<InputHint>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Клиент</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Client</v8:content>
+							</v8:item>
+						</InputHint>
+						<ContextMenu name="КонтрагентОтборКонтекстноеМеню" id="46"/>
+						<ExtendedTooltip name="КонтрагентОтборExtendedTooltip" id="85"/>
+					</InputField>
+				</ChildItems>
+			</UsualGroup>
+			<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="161">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа пользовательских настроек</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>Group user settings</v8:content>
+					</v8:item>
+				</Title>
+				<VerticalStretch>false</VerticalStretch>
+				<Group>Vertical</Group>
+				<Behavior>Usual</Behavior>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="162"/>
+			</UsualGroup>
+			<CommandBar name="ГруппаКоманднаяПанель" id="705">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа командная панель</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа командная панель</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ExtendedTooltip name="ГруппаКоманднаяПанельРасширеннаяПодсказка" id="706"/>
+				<ChildItems>
+					<ButtonGroup name="ГруппаСоздать" id="709">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа создать</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа создать</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ГруппаСоздатьРасширеннаяПодсказка" id="710"/>
+						<ChildItems>
+							<Popup name="ГруппаОперации" id="302">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Создать</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Create</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа операции</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Group operations</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Picture>
+									<xr:Ref>StdPicture.CreateListItem</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<Representation>PictureAndText</Representation>
+								<ExtendedTooltip name="ГруппаОперацииExtendedTooltip" id="303"/>
+								<ChildItems>
+									<Popup name="СписокГруппаТипДенежныхСредствНаличные" id="304">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Наличные</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Cash</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Список группа тип денежных средств наличные</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>List group typeof cash cash</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="СписокГруппаТипДенежныхСредствНаличныеExtendedTooltip" id="305"/>
+										<ChildItems>
+											<Button name="СоздатьОплатаОтКлиентаНаличные" id="306">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Оплата от клиента</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Payment from client</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="СоздатьОплатаОтКлиентаНаличныеExtendedTooltip" id="307"/>
+											</Button>
+											<Button name="СоздатьВзносНаЛицевойСчетНаличные" id="308">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СоздатьВзносНаЛицевойСчетНаличныеExtendedTooltip" id="309"/>
+											</Button>
+											<Button name="СоздатьВозвратОтПоставщикаНаличные" id="310">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СоздатьВозвратОтПоставщикаНаличныеExtendedTooltip" id="311"/>
+											</Button>
+											<Button name="СоздатьВозвратОтПодотчетникаНаличные" id="312">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СоздатьВозвратОтПодотчетникаНаличныеExtendedTooltip" id="313"/>
+											</Button>
+											<Button name="СписокСоздатьНаличныеВозвратОтПринципала" id="314">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьНаличныеВозвратОтПринципалаРасширеннаяПодсказка" id="315"/>
+											</Button>
+											<Button name="СписокСоздатьНаличныеВозвратЗайма" id="316">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьНаличныеВозвратЗаймаРасширеннаяПодсказка" id="317"/>
+											</Button>
+											<Button name="СписокСоздатьНаличныеВозвратЗаработнойПлаты" id="318">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьНаличныеВозвратЗаработнойПлатыРасширеннаяПодсказка" id="319"/>
+											</Button>
+											<Button name="СписокСоздатьНаличныеВзносУчредителя" id="320">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьНаличныеВзносУчредителяРасширеннаяПодсказка" id="321"/>
+											</Button>
+											<Button name="СписокСоздатьНаличныеОплатаОтСтраховойКомпании" id="322">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьНаличныеОплатаОтСтраховойКомпанииРасширеннаяПодсказка" id="323"/>
+											</Button>
+											<Button name="СоздатьПоступлениеИзБанкаНаличные" id="324">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>true</xr:Common>
+													<xr:Value name="">false</xr:Value>
+												</UserVisible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СоздатьПоступлениеИзБанкаНаличныеExtendedTooltip" id="325"/>
+											</Button>
+											<Button name="СписокСоздатьНаличныеПоступлениеРозничнойВыручкиИзОперационнойКассы" id="326">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьНаличныеПоступлениеРозничнойВыручкиИзОперационнойКассыРасширеннаяПодсказка" id="327"/>
+											</Button>
+											<Button name="СписокСоздатьНаличныеПоступлениеИзКассыПредприятия" id="328">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьНаличныеПоступлениеИзКассыПредприятияРасширеннаяПодсказка" id="329"/>
+											</Button>
+											<Button name="СписокСоздатьНаличныеВводОстатков" id="330">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьНаличныеВводОстатковРасширеннаяПодсказка" id="331"/>
+											</Button>
+											<Button name="СоздатьПрочееПоступлениеНаличные" id="332">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СоздатьПрочееПоступлениеНаличныеExtendedTooltip" id="333"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<Popup name="СписокГруппаТипДенежныхСредствБезналичные" id="334">
+										<UserVisible>
+											<xr:Common>false</xr:Common>
+											<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+										</UserVisible>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Безналичные</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Cashless</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Список группа тип денежных средств безналичные</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>List group typeof cash cashless</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="СписокГруппаТипДенежныхСредствБезналичныеExtendedTooltip" id="335"/>
+										<ChildItems>
+											<Button name="СоздатьОплатаОтКлиентаБезналичные" id="336">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Оплата от клиента</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Payment from client</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="СоздатьОплатаОтКлиентаБезналичныеExtendedTooltip" id="337"/>
+											</Button>
+											<Button name="СоздатьВзносНаЛицевойСчетБезналичные" id="338">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СоздатьВзносНаЛицевойСчетБезналичныеExtendedTooltip" id="339"/>
+											</Button>
+											<Button name="СоздатьВозвратОтПоставщикаБезналичные" id="340">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>true</xr:Common>
+													<xr:Value name="">false</xr:Value>
+												</UserVisible>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СоздатьВозвратОтПоставщикаБезналичныеExtendedTooltip" id="341"/>
+											</Button>
+											<Button name="СоздатьБезналичныеВозвратОтПодотчетника" id="495">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СоздатьБезналичныеВозвратОтПодотчетникаРасширеннаяПодсказка" id="496"/>
+											</Button>
+											<Button name="СписокСоздатьБезналичныеВозвратОтПринципала" id="342">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьБезналичныеВозвратОтПринципалаРасширеннаяПодсказка" id="343"/>
+											</Button>
+											<Button name="СписокСоздатьБезналичныеПоступлениеОтЭквайера" id="344">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьБезналичныеПоступлениеОтЭквайераРасширеннаяПодсказка" id="345"/>
+											</Button>
+											<Button name="СписокСоздатьБезналичнаяВозвратНалога" id="346">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>true</xr:Common>
+													<xr:Value name="">false</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьБезналичнаяВозвратНалогаРасширеннаяПодсказка" id="347"/>
+											</Button>
+											<Button name="СписокСоздатьБезналичныеВозвратЗайма" id="348">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьБезналичныеВозвратЗаймаРасширеннаяПодсказка" id="349"/>
+											</Button>
+											<Button name="СписокСоздатьБезналичныеВозвратЗаработнойПлаты" id="350">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьБезналичныеВозвратЗаработнойПлатыРасширеннаяПодсказка" id="351"/>
+											</Button>
+											<Button name="СписокСоздатьБезналичныеВзносУчредителя" id="352">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьБезналичныеВзносУчредителяРасширеннаяПодсказка" id="353"/>
+											</Button>
+											<Button name="СписокСоздатьБезналичныеОплатаОтСтраховойКомпании" id="354">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьБезналичныеОплатаОтСтраховойКомпанииРасширеннаяПодсказка" id="355"/>
+											</Button>
+											<Button name="СписокСоздатьБезналичныеПоступлениеИзКассы" id="356">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьБезналичныеПоступлениеИзКассыРасширеннаяПодсказка" id="357"/>
+											</Button>
+											<Button name="СписокСоздатьБезналичныеВводОстатков" id="358">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьБезналичныеВводОстатковРасширеннаяПодсказка" id="359"/>
+											</Button>
+											<Button name="СписокСоздатьБезналичнаяПрочееПоступление" id="360">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>true</xr:Common>
+													<xr:Value name="">false</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьБезналичнаяПрочееПоступлениеРасширеннаяПодсказка" id="361"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<Popup name="СписокГруппаТипДенежныхСредствПлатежнаяКарта" id="362">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Платежная карта</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Payment card</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Список группа тип денежных средств платежная карта</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>List group typeof cash funds billing card</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="СписокГруппаТипДенежныхСредствПлатежнаяКартаExtendedTooltip" id="363"/>
+										<ChildItems>
+											<Button name="СоздатьОплатаОтКлиентаПлатежнаяКарта" id="364">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Оплата от клиента</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Payment from client</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="СоздатьОплатаОтКлиентаПлатежнаяКартаExtendedTooltip" id="365"/>
+											</Button>
+											<Button name="СоздатьВзносНаЛицевойСчетПлатежнаяКарта" id="366">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СоздатьВзносНаЛицевойСчетПлатежнаяКартаExtendedTooltip" id="367"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<Popup name="СписокГруппаТипДенежныхСредствЛицевойСчет" id="368">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Лицевой счет</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Personal account</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Список группа тип денежных средств лицевой счет</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>List group typeof cash funds personal account</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="СписокГруппаТипДенежныхСредствЛицевойСчетExtendedTooltip" id="369"/>
+										<ChildItems>
+											<Button name="СписокСоздатьЛицевойСчетПрочиеПоступления" id="370">
+												<Type>CommandBarButton</Type>
+												<UserVisible>
+													<xr:Common>false</xr:Common>
+													<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+												</UserVisible>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокСоздатьЛицевойСчетПрочиеПоступленияExtendedTooltip" id="371"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</Popup>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="Скопировать" id="269">
+						<Type>CommandBarButton</Type>
+						<Representation>Picture</Representation>
+						<CommandName>0</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Скопировать</v8:content>
+							</v8:item>
+						</Title>
+						<ShapeRepresentation>None</ShapeRepresentation>
+						<PictureLocation>Left</PictureLocation>
+						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+						<ExtendedTooltip name="СкопироватьРасширеннаяПодсказка" id="270"/>
+					</Button>
+					<Button name="Редактировать" id="271">
+						<Type>CommandBarButton</Type>
+						<Representation>Picture</Representation>
+						<CommandName>0</CommandName>
+						<Picture>
+							<xr:Ref>CommonPicture.Редактировать</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<ShapeRepresentation>None</ShapeRepresentation>
+						<PictureLocation>Left</PictureLocation>
+						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+						<ExtendedTooltip name="РедактироватьРасширеннаяПодсказка" id="272"/>
+					</Button>
+					<Button name="Удалить" id="273">
+						<Type>CommandBarButton</Type>
+						<Representation>Picture</Representation>
+						<CommandName>0</CommandName>
+						<Picture>
+							<xr:Ref>CommonPicture.ВКорзину</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Удалить</v8:content>
+							</v8:item>
+						</Title>
+						<ShapeRepresentation>None</ShapeRepresentation>
+						<PictureLocation>Left</PictureLocation>
+						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+						<ExtendedTooltip name="УдалитьРасширеннаяПодсказка" id="274"/>
+					</Button>
+					<ButtonGroup name="СписокГруппаПечать" id="552">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список группа печать</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список группа печать</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СписокГруппаПечатьРасширеннаяПодсказка" id="553"/>
+						<ChildItems>
+							<Popup name="ГруппаПечать" id="289">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Печать</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа печать</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Picture>
+									<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<Representation>PictureAndText</Representation>
+								<ShapeRepresentation>None</ShapeRepresentation>
+								<ExtendedTooltip name="ГруппаПечатьРасширеннаяПодсказка" id="290"/>
+								<ChildItems>
+									<Button name="ПриходныйОрдер" id="291">
+										<Type>CommandBarButton</Type>
+										<Representation>Text</Representation>
+										<CommandName>0</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.ДокументНаПечать</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<PictureLocation>Left</PictureLocation>
+										<ExtendedTooltip name="ПриходныйОрдерРасширеннаяПодсказка" id="292"/>
+									</Button>
+								</ChildItems>
+							</Popup>
+						</ChildItems>
+					</ButtonGroup>
+					<Popup name="ГруппаСоздатьНаОснованииМеню" id="281">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Создать на основании</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Создать на основании</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ShapeRepresentation>None</ShapeRepresentation>
+						<ExtendedTooltip name="ГруппаСоздатьНаОснованииМенюРасширеннаяПодсказка" id="282"/>
+						<ChildItems>
+							<Button name="ВозвратПоставщику" id="283">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="ВозвратПоставщикуРасширеннаяПодсказка" id="284"/>
+							</Button>
+							<Button name="ЧекКоррекции" id="285">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="ЧекКоррекцииРасширеннаяПодсказка" id="286"/>
+							</Button>
+						</ChildItems>
+					</Popup>
+					<ButtonGroup name="СписокГруппаЗагрузитьВыписку" id="554">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список группа загрузить выписку</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список группа загрузить выписку</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СписокГруппаЗагрузитьВыпискуРасширеннаяПодсказка" id="555"/>
+						<ChildItems>
+							<Button name="СписокЗагрузитьВыписку" id="372">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<Picture>
+									<xr:Ref>CommonPicture.ФайлЗагрузить</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<ShapeRepresentation>None</ShapeRepresentation>
+								<ExtendedTooltip name="СписокЗагрузитьВыпискуРасширеннаяПодсказка" id="373"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Popup name="ПодключаемыеКоманды" id="442">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Подключаемые команды</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Подключаемые команды</v8:content>
+							</v8:item>
+						</ToolTip>
+						<HorizontalStretch>false</HorizontalStretch>
+						<ExtendedTooltip name="ПодключаемыеКомандыРасширеннаяПодсказка" id="443"/>
+					</Popup>
+					<SearchStringAddition name="СтрокаПоиска" id="297">
+						<AdditionSource>
+							<Item>Список</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Строка поиска</v8:content>
+							</v8:item>
+						</Title>
+						<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+						<Width>20</Width>
+						<HorizontalStretch>false</HorizontalStretch>
+						<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+						<ContextMenu name="СтрокаПоискаКонтекстноеМеню" id="298"/>
+						<ExtendedTooltip name="СтрокаПоискаРасширеннаяПодсказка" id="299"/>
+					</SearchStringAddition>
+					<SearchControlAddition name="ДополнениеУправлениеПоиском" id="578">
+						<AdditionSource>
+							<Item>Список</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Управление поиском</v8:content>
+							</v8:item>
+						</Title>
+						<ContextMenu name="ДополнениеУправлениеПоискомКонтекстноеМеню" id="579"/>
+						<ExtendedTooltip name="ДополнениеУправлениеПоискомРасширеннаяПодсказка" id="580"/>
+					</SearchControlAddition>
+					<ButtonGroup name="ГруппаНастройкиСписка" id="556">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа настройки списка</v8:content>
+							</v8:item>
+						</Title>
+						<HorizontalStretch>false</HorizontalStretch>
+						<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+						<ExtendedTooltip name="ГруппаНастройкиСпискаРасширеннаяПодсказка" id="557"/>
+						<ChildItems>
+							<Button name="СписокКнопкаПолучитьСсылку" id="558">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="СписокКнопкаПолучитьСсылкуРасширеннаяПодсказка" id="559"/>
+							</Button>
+							<Popup name="СписокГруппаНастройкиСписка" id="560">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройки списка</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список группа настройки списка</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="СписокГруппаНастройкиСпискаРасширеннаяПодсказка" id="561"/>
+								<ChildItems>
+									<Button name="НастройкаСписка" id="562">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<HorizontalStretch>true</HorizontalStretch>
+										<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+										<CommandName>0</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.НастройкаВертикально</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Настроить список</v8:content>
+											</v8:item>
+										</Title>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<PictureLocation>Left</PictureLocation>
+										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="НастройкаСпискаРасширеннаяПодсказка" id="563"/>
+									</Button>
+									<Button name="СписокЗагрузитьНастройкиДинамическогоСписка" id="564">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="СписокЗагрузитьНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="565"/>
+									</Button>
+									<Button name="СписокСохранитьНастройкиДинамическогоСписка" id="566">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="СписокСохранитьНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="567"/>
+									</Button>
+									<Button name="СписокСтандартныеНастройкиДинамическогоСписка" id="568">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="СписокСтандартныеНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="569"/>
+									</Button>
+								</ChildItems>
+							</Popup>
+							<ButtonGroup name="СписокГруппаНастройки" id="570">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список группа настройки</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список группа настройки</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="СписокГруппаНастройкиРасширеннаяПодсказка" id="571"/>
+								<ChildItems>
+									<Button name="УстановитьИнтервал" id="295">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+										<CommandName>0</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.УстановитьПериод</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<PictureLocation>Left</PictureLocation>
+										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="УстановитьИнтервалРасширеннаяПодсказка" id="296"/>
+									</Button>
+								</ChildItems>
+							</ButtonGroup>
+							<Button name="СписокКнопкаОбновить" id="574">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<Picture>
+									<xr:Ref>CommonPicture.ОбновитьНовая</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="СписокКнопкаОбновитьРасширеннаяПодсказка" id="575"/>
+							</Button>
+							<Button name="СписокКнопкаВывестиСписок" id="576">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>0</CommandName>
+								<Picture>
+									<xr:Ref>CommonPicture.НаПечать</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<ShapeRepresentation>None</ShapeRepresentation>
+								<PictureLocation>Left</PictureLocation>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="СписокКнопкаВывестиСписокРасширеннаяПодсказка" id="577"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+				</ChildItems>
+			</CommandBar>
+			<Table name="Список" id="1">
+				<Representation>List</Representation>
+				<CommandBarLocation>Top</CommandBarLocation>
+				<DefaultItem>true</DefaultItem>
+				<HorizontalLines>false</HorizontalLines>
+				<VerticalLines>false</VerticalLines>
+				<InitialTreeView>ExpandTopLevel</InitialTreeView>
+				<EnableStartDrag>true</EnableStartDrag>
+				<FileDragMode>AsFile</FileDragMode>
+				<AutoRefresh>false</AutoRefresh>
+				<AutoRefreshPeriod>60</AutoRefreshPeriod>
+				<Period>
+					<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+					<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+					<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+				</Period>
+				<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+				<RestoreCurrentRow>false</RestoreCurrentRow>
+				<TopLevelParent xsi:nil="true"/>
+				<ShowRoot>true</ShowRoot>
+				<AllowRootChoice>false</AllowRootChoice>
+				<UpdateOnDataChange>Auto</UpdateOnDataChange>
+				<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+				<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+				<ContextMenu name="СписокКонтекстноеМеню" id="2">
+					<Autofill>false</Autofill>
+					<ChildItems>
+						<ButtonGroup name="СписокКонтекстноеМенюГруппаСоздать" id="581">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список контекстное меню группа создать</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список контекстное меню группа создать</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СписокКонтекстноеМенюГруппаСоздатьРасширеннаяПодсказка" id="582"/>
+							<ChildItems>
+								<Popup name="КонтекстноеМенюГруппаОперации" id="583">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Создать</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Create</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа операции</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Group operations</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Picture>
+										<xr:Ref>StdPicture.CreateListItem</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Representation>PictureAndText</Representation>
+									<ShapeRepresentation>None</ShapeRepresentation>
+									<ExtendedTooltip name="КонтекстноеМенюГруппаОперацииРасширеннаяПодсказка" id="584"/>
+									<ChildItems>
+										<Popup name="КонтекстноеМенюСписокГруппаТипДенежныхСредствНаличные" id="585">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Наличные</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Cash</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Список группа тип денежных средств наличные</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>List group typeof cash cash</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="КонтекстноеМенюСписокГруппаТипДенежныхСредствНаличныеРасширеннаяПодсказка" id="586"/>
+											<ChildItems>
+												<Button name="КонтекстноеМенюСоздатьОплатаОтКлиентаНаличные" id="587">
+													<Type>CommandBarButton</Type>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Оплата от клиента</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>en</v8:lang>
+															<v8:content>Payment from client</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьОплатаОтКлиентаНаличныеРасширеннаяПодсказка" id="588"/>
+												</Button>
+												<Button name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетНаличные" id="589">
+													<Type>CommandBarButton</Type>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетНаличныеРасширеннаяПодсказка" id="590"/>
+												</Button>
+												<Button name="КонтекстноеМенюСоздатьВозвратОтПоставщикаНаличные" id="591">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+														<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+													</UserVisible>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьВозвратОтПоставщикаНаличныеРасширеннаяПодсказка" id="592"/>
+												</Button>
+												<Button name="КонтекстноеМенюСоздатьВозвратОтПодотчетникаНаличные" id="593">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+														<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+													</UserVisible>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьВозвратОтПодотчетникаНаличныеРасширеннаяПодсказка" id="594"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьНаличныеВозвратОтПринципала" id="595">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеВозвратОтПринципалаРасширеннаяПодсказка" id="596"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьНаличныеВозвратЗайма" id="597">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+														<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+													</UserVisible>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеВозвратЗаймаРасширеннаяПодсказка" id="598"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьНаличныеВозвратЗаработнойПлаты" id="599">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+														<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+													</UserVisible>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеВозвратЗаработнойПлатыРасширеннаяПодсказка" id="600"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьНаличныеВзносУчредителя" id="601">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+														<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+													</UserVisible>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеВзносУчредителяРасширеннаяПодсказка" id="602"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьНаличныеОплатаОтСтраховойКомпании" id="603">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+														<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+													</UserVisible>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеОплатаОтСтраховойКомпанииРасширеннаяПодсказка" id="604"/>
+												</Button>
+												<Button name="КонтекстноеМенюСоздатьПоступлениеИзБанкаНаличные" id="605">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>true</xr:Common>
+														<xr:Value name="">false</xr:Value>
+													</UserVisible>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьПоступлениеИзБанкаНаличныеРасширеннаяПодсказка" id="606"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьНаличныеПоступлениеРозничнойВыручкиИзОперационнойКассы" id="607">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+														<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+													</UserVisible>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеПоступлениеРозничнойВыручкиИзОперационнойКассыРасширеннаяПодсказка" id="608"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьНаличныеПоступлениеИзКассыПредприятия" id="609">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеПоступлениеИзКассыПредприятияРасширеннаяПодсказка" id="610"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьНаличныеВводОстатков" id="611">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+														<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+													</UserVisible>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьНаличныеВводОстатковРасширеннаяПодсказка" id="612"/>
+												</Button>
+												<Button name="КонтекстноеМенюСоздатьПрочееПоступлениеНаличные" id="613">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+														<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+													</UserVisible>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьПрочееПоступлениеНаличныеРасширеннаяПодсказка" id="614"/>
+												</Button>
+											</ChildItems>
+										</Popup>
+										<Popup name="КонтекстноеМенюСписокГруппаТипДенежныхСредствБезналичные" id="615">
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+												<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+											</UserVisible>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Безналичные</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Cashless</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Список группа тип денежных средств безналичные</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>List group typeof cash cashless</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="КонтекстноеМенюСписокГруппаТипДенежныхСредствБезналичныеРасширеннаяПодсказка" id="616"/>
+											<ChildItems>
+												<Button name="КонтекстноеМенюСоздатьОплатаОтКлиентаБезналичные" id="617">
+													<Type>CommandBarButton</Type>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Оплата от клиента</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>en</v8:lang>
+															<v8:content>Payment from client</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьОплатаОтКлиентаБезналичныеРасширеннаяПодсказка" id="618"/>
+												</Button>
+												<Button name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетБезналичные" id="619">
+													<Type>CommandBarButton</Type>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетБезналичныеРасширеннаяПодсказка" id="620"/>
+												</Button>
+												<Button name="КонтекстноеМенюСоздатьВозвратОтПоставщикаБезналичные" id="621">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>true</xr:Common>
+														<xr:Value name="">false</xr:Value>
+													</UserVisible>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьВозвратОтПоставщикаБезналичныеРасширеннаяПодсказка" id="622"/>
+												</Button>
+												<Button name="КонтекстноеМенюСоздатьБезналичныеВозвратОтПодотчетника" id="623">
+													<Type>CommandBarButton</Type>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьБезналичныеВозвратОтПодотчетникаРасширеннаяПодсказка" id="624"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратОтПринципала" id="625">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратОтПринципалаРасширеннаяПодсказка" id="626"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьБезналичныеПоступлениеОтЭквайера" id="627">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеПоступлениеОтЭквайераРасширеннаяПодсказка" id="628"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьБезналичнаяВозвратНалога" id="629">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>true</xr:Common>
+														<xr:Value name="">false</xr:Value>
+													</UserVisible>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичнаяВозвратНалогаРасширеннаяПодсказка" id="630"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратЗайма" id="631">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратЗаймаРасширеннаяПодсказка" id="632"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратЗаработнойПлаты" id="633">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеВозвратЗаработнойПлатыРасширеннаяПодсказка" id="634"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьБезналичныеВзносУчредителя" id="635">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеВзносУчредителяРасширеннаяПодсказка" id="636"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьБезналичныеОплатаОтСтраховойКомпании" id="637">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеОплатаОтСтраховойКомпанииРасширеннаяПодсказка" id="638"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьБезналичныеПоступлениеИзКассы" id="639">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеПоступлениеИзКассыРасширеннаяПодсказка" id="640"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьБезналичныеВводОстатков" id="641">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичныеВводОстатковРасширеннаяПодсказка" id="642"/>
+												</Button>
+												<Button name="КонтекстноеМенюСписокСоздатьБезналичнаяПрочееПоступление" id="643">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>true</xr:Common>
+														<xr:Value name="">false</xr:Value>
+													</UserVisible>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьБезналичнаяПрочееПоступлениеРасширеннаяПодсказка" id="644"/>
+												</Button>
+											</ChildItems>
+										</Popup>
+										<Popup name="КонтекстноеМенюСписокГруппаТипДенежныхСредствПлатежнаяКарта" id="645">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Платежная карта</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Payment card</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Список группа тип денежных средств платежная карта</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>List group typeof cash funds billing card</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="КонтекстноеМенюСписокГруппаТипДенежныхСредствПлатежнаяКартаРасширеннаяПодсказка" id="646"/>
+											<ChildItems>
+												<Button name="КонтекстноеМенюСоздатьОплатаОтКлиентаПлатежнаяКарта" id="647">
+													<Type>CommandBarButton</Type>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Оплата от клиента</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>en</v8:lang>
+															<v8:content>Payment from client</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьОплатаОтКлиентаПлатежнаяКартаРасширеннаяПодсказка" id="648"/>
+												</Button>
+												<Button name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетПлатежнаяКарта" id="649">
+													<Type>CommandBarButton</Type>
+													<Representation>PictureAndText</Representation>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСоздатьВзносНаЛицевойСчетПлатежнаяКартаРасширеннаяПодсказка" id="650"/>
+												</Button>
+											</ChildItems>
+										</Popup>
+										<Popup name="КонтекстноеМенюСписокГруппаТипДенежныхСредствЛицевойСчет" id="651">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Лицевой счет</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Personal account</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Список группа тип денежных средств лицевой счет</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>List group typeof cash funds personal account</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="КонтекстноеМенюСписокГруппаТипДенежныхСредствЛицевойСчетРасширеннаяПодсказка" id="652"/>
+											<ChildItems>
+												<Button name="КонтекстноеМенюСписокСоздатьЛицевойСчетПрочиеПоступления" id="653">
+													<Type>CommandBarButton</Type>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+														<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+													</UserVisible>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="КонтекстноеМенюСписокСоздатьЛицевойСчетПрочиеПоступленияРасширеннаяПодсказка" id="654"/>
+												</Button>
+											</ChildItems>
+										</Popup>
+									</ChildItems>
+								</Popup>
+								<Button name="СписокКонтекстноеМенюКнопкаСкопировать" id="655">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаСкопироватьРасширеннаяПодсказка" id="656"/>
+								</Button>
+							</ChildItems>
+						</ButtonGroup>
+						<ButtonGroup name="СписокКонтекстноеМенюГруппаРедактирование" id="675">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список контекстное меню группа редактирование</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список контекстное меню группа редактирование</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СписокКонтекстноеМенюГруппаРедактированиеРасширеннаяПодсказка" id="676"/>
+							<ChildItems>
+								<Button name="СписокКонтекстноеМенюКнопкаИзменить" id="677">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<Picture>
+										<xr:Ref>CommonPicture.Редактировать</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаИзменитьРасширеннаяПодсказка" id="678"/>
+								</Button>
+								<Button name="СписокКонтекстноеМенюКнопкаУдалить" id="679">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<Picture>
+										<xr:Ref>CommonPicture.ВКорзину</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Удалить</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаУдалитьРасширеннаяПодсказка" id="680"/>
+								</Button>
+							</ChildItems>
+						</ButtonGroup>
+						<ButtonGroup name="СписокКонтекстноеМенюГруппаПроведение" id="657">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список контекстное меню группа создание</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список контекстное меню группа создание</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СписокКонтекстноеМенюГруппаПроведениеРасширеннаяПодсказка" id="658"/>
+							<ChildItems>
+								<Button name="СписокКонтекстноеМенюКнопкаПровести" id="659">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<Picture>
+										<xr:Ref>CommonPicture.ПровестиДокумент</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаПровестиРасширеннаяПодсказка" id="660"/>
+								</Button>
+								<Button name="СписокКонтекстноеМенюКнопкаОтменитьПроведение" id="661">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<Picture>
+										<xr:Ref>CommonPicture.ОтменитьПроведениеДокумента</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаОтменитьПроведениеРасширеннаяПодсказка" id="662"/>
+								</Button>
+							</ChildItems>
+						</ButtonGroup>
+						<ButtonGroup name="СписокКонтекстноеМенюГруппаСлужебные" id="663">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список контекстное меню группа служебные</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список контекстное меню группа служебные</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СписокКонтекстноеМенюГруппаСлужебныеРасширеннаяПодсказка" id="664"/>
+							<ChildItems>
+								<Button name="ФормаОбщаяКомандаСтруктураПодчиненности" id="665">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<Picture>
+										<xr:Ref>CommonPicture.СтруктураПодчиненностиНовая</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="ФормаОбщаяКомандаСтруктураПодчиненностиРасширеннаяПодсказка" id="666"/>
+								</Button>
+								<Button name="ФормаОбщаяКомандаОтчетПоДвижениям" id="667">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<Picture>
+										<xr:Ref>CommonPicture.ДвижениеПоРегиструНовая</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="ФормаОбщаяКомандаОтчетПоДвижениямРасширеннаяПодсказка" id="668"/>
+								</Button>
+							</ChildItems>
+						</ButtonGroup>
+						<Button name="СписокКонтекстноеМенюКнопкаУстановитьИнтервал" id="669">
+							<Type>CommandBarButton</Type>
+							<CommandName>0</CommandName>
+							<Picture>
+								<xr:Ref>CommonPicture.УстановитьПериод</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаУстановитьИнтервалРасширеннаяПодсказка" id="670"/>
+						</Button>
+						<ButtonGroup name="СписокКонтекстноеМенюГруппаНастройкаСписка" id="671">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список контекстное меню группа настройка списка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список контекстное меню группа настройка списка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СписокКонтекстноеМенюГруппаНастройкаСпискаРасширеннаяПодсказка" id="672"/>
+							<ChildItems>
+								<Button name="СписокКонтекстноеМенюКнопкаВывестиНастройкаФормы" id="673">
+									<Type>CommandBarButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>0</CommandName>
+									<ShapeRepresentation>None</ShapeRepresentation>
+									<PictureLocation>Left</PictureLocation>
+									<ExtendedTooltip name="СписокКонтекстноеМенюКнопкаВывестиНастройкаФормыРасширеннаяПодсказка" id="674"/>
+								</Button>
+							</ChildItems>
+						</ButtonGroup>
+					</ChildItems>
+				</ContextMenu>
+				<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+					<Autofill>false</Autofill>
+				</AutoCommandBar>
+				<ExtendedTooltip name="СписокExtendedTooltip" id="109"/>
+				<SearchStringAddition name="СписокСтрокаПоиска" id="148">
+					<AdditionSource>
+						<Item>Список</Item>
+						<Type>SearchStringRepresentation</Type>
+					</AdditionSource>
+					<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="149"/>
+					<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="150"/>
+				</SearchStringAddition>
+				<ViewStatusAddition name="СписокСостояниеПросмотра" id="151">
+					<AdditionSource>
+						<Item>Список</Item>
+						<Type>ViewStatusRepresentation</Type>
+					</AdditionSource>
+					<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="152"/>
+					<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="153"/>
+				</ViewStatusAddition>
+				<SearchControlAddition name="СписокУправлениеПоиском" id="154">
+					<AdditionSource>
+						<Item>Список</Item>
+						<Type>SearchControl</Type>
+					</AdditionSource>
+					<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="155"/>
+					<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="156"/>
+				</SearchControlAddition>
+				<ChildItems>
+					<LabelField name="Дата" id="4">
+						<DefaultItem>true</DefaultItem>
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>10</MaxWidth>
+						<HorizontalStretch>false</HorizontalStretch>
+						<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+						<ExtendedTooltip name="ДатаExtendedTooltip" id="110"/>
+					</LabelField>
+					<LabelField name="Номер" id="6">
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>8</MaxWidth>
+						<HorizontalStretch>false</HorizontalStretch>
+						<ContextMenu name="НомерКонтекстноеМеню" id="7"/>
+						<ExtendedTooltip name="НомерExtendedTooltip" id="111"/>
+					</LabelField>
+					<LabelField name="ТипДенежныхСредств" id="70">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Тип средств</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Financial resourses</v8:content>
+							</v8:item>
+						</Title>
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<ContextMenu name="ТипДенежныхСредствКонтекстноеМеню" id="71"/>
+						<ExtendedTooltip name="ТипДенежныхСредствExtendedTooltip" id="115"/>
+					</LabelField>
+					<LabelField name="ВидОперации" id="8">
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>20</MaxWidth>
+						<HorizontalStretch>false</HorizontalStretch>
+						<ContextMenu name="ВидОперацииКонтекстноеМеню" id="9"/>
+						<ExtendedTooltip name="ВидОперацииExtendedTooltip" id="116"/>
+					</LabelField>
+					<LabelField name="Контрагент" id="12">
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<Width>20</Width>
+						<HorizontalStretch>true</HorizontalStretch>
+						<ContextMenu name="КонтрагентКонтекстноеМеню" id="13"/>
+						<ExtendedTooltip name="КонтрагентExtendedTooltip" id="119"/>
+					</LabelField>
+					<LabelField name="Касса" id="10">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Касса/счет</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Cashbox/score</v8:content>
+							</v8:item>
+						</Title>
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>15</MaxWidth>
+						<HorizontalStretch>false</HorizontalStretch>
+						<ContextMenu name="КассаКонтекстноеМеню" id="11"/>
+						<ExtendedTooltip name="КассаExtendedTooltip" id="118"/>
+					</LabelField>
+					<LabelField name="СуммаДокумента" id="18">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Сумма</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Amount</v8:content>
+							</v8:item>
+						</Title>
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>9</MaxWidth>
+						<HorizontalStretch>false</HorizontalStretch>
+						<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="19"/>
+						<ExtendedTooltip name="СуммаДокументаExtendedTooltip" id="114"/>
+					</LabelField>
+					<InputField name="НомерЧекаККМ" id="52">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>№ чека ККМ</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Number of a receipt (cash register)</v8:content>
+							</v8:item>
+						</Title>
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>8</MaxWidth>
+						<HorizontalStretch>false</HorizontalStretch>
+						<ContextMenu name="НомерЧекаККМКонтекстноеМеню" id="53"/>
+						<ExtendedTooltip name="НомерЧекаККМExtendedTooltip" id="112"/>
+					</InputField>
+					<LabelField name="Статья" id="78">
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>15</MaxWidth>
+						<HorizontalStretch>false</HorizontalStretch>
+						<ContextMenu name="СтатьяКонтекстноеМеню" id="79"/>
+						<ExtendedTooltip name="СтатьяExtendedTooltip" id="117"/>
+					</LabelField>
+					<LabelField name="НомерВходящегоДокумента" id="129">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Вх. номер</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Incoming number</v8:content>
+							</v8:item>
+						</Title>
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>10</MaxWidth>
+						<HorizontalStretch>false</HorizontalStretch>
+						<ContextMenu name="НомерВходящегоДокументаКонтекстноеМеню" id="130"/>
+						<ExtendedTooltip name="НомерВходящегоДокументаРасширеннаяПодсказка" id="131"/>
+					</LabelField>
+					<LabelField name="ДатаВходящегоДокумента" id="126">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Вх. дата</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Incoming date</v8:content>
+							</v8:item>
+						</Title>
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>10</MaxWidth>
+						<HorizontalStretch>false</HorizontalStretch>
+						<ContextMenu name="ДатаВходящегоДокументаКонтекстноеМеню" id="127"/>
+						<ExtendedTooltip name="ДатаВходящегоДокументаРасширеннаяПодсказка" id="128"/>
+					</LabelField>
+					<LabelField name="Комментарий" id="20">
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>20</MaxWidth>
+						<ContextMenu name="КомментарийКонтекстноеМеню" id="21"/>
+						<ExtendedTooltip name="КомментарийExtendedTooltip" id="121"/>
+					</LabelField>
+					<LabelField name="СтруктурнаяЕдиница" id="38">
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>20</MaxWidth>
+						<ContextMenu name="СтруктурнаяЕдиницаКонтекстноеМеню" id="39"/>
+						<ExtendedTooltip name="СтруктурнаяЕдиницаExtendedTooltip" id="113"/>
+					</LabelField>
+					<InputField name="Автор" id="54">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Автор</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Author</v8:content>
+							</v8:item>
+						</Title>
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<FooterBackColor>style:FormBackColor</FooterBackColor>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<MaxWidth>15</MaxWidth>
+						<ContextMenu name="АвторКонтекстноеМеню" id="55"/>
+						<ExtendedTooltip name="АвторExtendedTooltip" id="120"/>
+					</InputField>
+					<LabelField name="Ссылка" id="497">
+						<UserVisible>
+							<xr:Common>false</xr:Common>
+						</UserVisible>
+						<TitleBackColor>style:FormBackColor</TitleBackColor>
+						<ContextMenu name="СсылкаКонтекстноеМеню" id="498"/>
+						<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="499"/>
+					</LabelField>
+				</ChildItems>
+			</Table>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

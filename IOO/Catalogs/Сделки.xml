@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="d0d9fbac-8bdb-4434-9581-efb30829b170">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Сделки" category="Object">
+				<xr:TypeId>afcb2238-1859-45cc-b053-11f88debb95c</xr:TypeId>
+				<xr:ValueId>e5b158ed-518d-40be-aeb5-f1563c56951b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Сделки" category="Ref">
+				<xr:TypeId>5e6270fb-4342-4ab7-b886-d452a4c40d5b</xr:TypeId>
+				<xr:ValueId>65a4e32a-fbf7-4015-98d4-792d27b6d495</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Сделки" category="Selection">
+				<xr:TypeId>dfca8d3e-356a-4018-82a1-c56ad07027e3</xr:TypeId>
+				<xr:ValueId>46c54274-aba1-42b6-980d-6a7c973c8bc4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Сделки" category="List">
+				<xr:TypeId>a54059d4-8d25-4017-b723-96c4931e6d8d</xr:TypeId>
+				<xr:ValueId>e3e9bff2-b9bf-434e-a4d7-bed0f464f0d6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Сделки" category="Manager">
+				<xr:TypeId>5ff4849b-534f-4db2-b4e8-ee92c17522a1</xr:TypeId>
+				<xr:ValueId>c99ebbcc-edfb-47d8-bde3-4411e279a57b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Сделки</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>3d0b10ed-fc06-4221-b245-d8d86fbae0dd</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаРезультатаСделки</Form>
+			<Form>ФормаВиджета</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

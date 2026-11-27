@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="dd2074f6-5952-4ea7-a484-8d37cd745064">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ЗакрытиеДня" category="Object">
+				<xr:TypeId>c6cb3544-0597-4be5-8bee-5fee99caf11b</xr:TypeId>
+				<xr:ValueId>0e3b8cb0-684b-432f-8e80-224b96d72c85</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ЗакрытиеДня" category="Ref">
+				<xr:TypeId>1c73a665-a255-47f0-bb28-49a061af11b0</xr:TypeId>
+				<xr:ValueId>a5c41c09-65ad-4950-8c00-cc2d2e6fe9ad</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ЗакрытиеДня" category="Selection">
+				<xr:TypeId>65c7219f-7f89-4ef3-986e-7a7cb36fcbb3</xr:TypeId>
+				<xr:ValueId>b04357bf-65f3-4004-b90a-1c53dc9ba996</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ЗакрытиеДня" category="List">
+				<xr:TypeId>d1f194d1-5321-4025-875a-32087974913d</xr:TypeId>
+				<xr:ValueId>096b6bca-9e69-43c7-8911-a1ca37bdf7bf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ЗакрытиеДня" category="Manager">
+				<xr:TypeId>415828cc-9b4a-427a-a1af-b1f36191363d</xr:TypeId>
+				<xr:ValueId>79b227b9-8fc9-45e5-b0c0-7382a39f3f61</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЗакрытиеДня</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>8803c304-5048-43bd-a4fb-f5bd9c2cd5c6</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

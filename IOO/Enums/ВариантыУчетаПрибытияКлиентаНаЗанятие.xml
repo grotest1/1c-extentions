@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="28dcf65a-e101-480a-8e26-dad9f2f01ac6">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВариантыУчетаПрибытияКлиентаНаЗанятие" category="Ref">
+				<xr:TypeId>e76cbc89-c8ca-4aee-9d78-fe0c48f813a6</xr:TypeId>
+				<xr:ValueId>0f1fad62-7686-44b7-a01d-cbe52ab9215b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВариантыУчетаПрибытияКлиентаНаЗанятие" category="Manager">
+				<xr:TypeId>202b4b96-8572-494d-aed7-d119856a86a3</xr:TypeId>
+				<xr:ValueId>91199d07-54d1-4171-a1a2-697d7b0aa184</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВариантыУчетаПрибытияКлиентаНаЗанятие" category="List">
+				<xr:TypeId>93ad5f1d-336a-415a-8c58-019a1329a27e</xr:TypeId>
+				<xr:ValueId>7d31781b-5d1f-4e26-9e41-6627b233edb4</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВариантыУчетаПрибытияКлиентаНаЗанятие</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>cfb5f44e-5bd2-4c93-ad23-271d5bbc0783</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="68823a08-675a-4c30-8cf2-01d20075222f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>АвтоматическиПриПосещенииКлуба</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>10bb0836-eec9-4daa-817b-a96bec2cf0c6</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2923adf6-0c90-4a12-bbdd-377059c752a8">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОтмечаетТренер</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>367e73d2-fe08-4817-825e-56719e9d3b6f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="ee7b8a69-687a-4f99-8561-bc870c72cb94">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ВидыВзаимодействий" category="Object">
+				<xr:TypeId>3d38c9ac-892b-46f7-9390-3d270e19564c</xr:TypeId>
+				<xr:ValueId>4446efe4-91b8-4e26-a5d7-ca279ed0ec80</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ВидыВзаимодействий" category="Ref">
+				<xr:TypeId>d16cc40b-fea3-4f35-8512-3592339ea59e</xr:TypeId>
+				<xr:ValueId>bb14a97f-f0e8-418c-9979-c02112c3f3c8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ВидыВзаимодействий" category="Selection">
+				<xr:TypeId>4369d441-bf03-4971-ab70-242121f1d659</xr:TypeId>
+				<xr:ValueId>84a29aa3-0069-4420-a822-0529ed79fc90</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ВидыВзаимодействий" category="List">
+				<xr:TypeId>a35aae5e-ecd7-47d9-9a4b-84e03d86b602</xr:TypeId>
+				<xr:ValueId>0f0e389e-a711-4338-a0b3-91c75a30b989</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ВидыВзаимодействий" category="Manager">
+				<xr:TypeId>644b38dd-4311-45cb-917f-809935a0485f</xr:TypeId>
+				<xr:ValueId>ba3bf78f-2138-4229-beeb-83282c4bb3e0</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыВзаимодействий</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c9064f6a-9e49-4df5-8f48-ad811d11f370</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="49f05191-227c-4e36-8590-a11a206b4667">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИндексКартинки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fdedf2ef-3c0d-455c-bce5-24d99c148ea0</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<DataProcessor uuid="51146b77-5a95-4a5e-83ee-7d18647b2dcc">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.ПомощникПроведенияОплаты" category="Object">
+				<xr:TypeId>49420854-4b79-4bd3-a3ed-e12ed30173b4</xr:TypeId>
+				<xr:ValueId>bf0ec9f9-c020-4033-af65-e991d9d0aa39</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.ПомощникПроведенияОплаты" category="Manager">
+				<xr:TypeId>2032c96d-b146-4775-baa1-192baf513c58</xr:TypeId>
+				<xr:ValueId>43b08f4f-1a18-4135-ad8f-493130cb6c8f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПомощникПроведенияОплаты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>996fd3de-8a52-401e-b734-63146fa0cc11</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаОтправкиПлатежейСБП</Form>
+			<Form>ФормаОплаты</Form>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>

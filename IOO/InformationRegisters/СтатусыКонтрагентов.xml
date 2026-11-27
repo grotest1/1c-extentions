@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="4fc413fb-d3ad-4c9a-93a8-83bf0faf242b">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.СтатусыКонтрагентов" category="Record">
+				<xr:TypeId>cb2e9741-bbb4-429f-9873-3eaae7625a2c</xr:TypeId>
+				<xr:ValueId>fa5c2a91-2263-440c-9b9d-6d984ce1c0bd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.СтатусыКонтрагентов" category="Manager">
+				<xr:TypeId>3c2e8b9d-7d8e-4992-aee0-6a5637fd7212</xr:TypeId>
+				<xr:ValueId>930afe8e-f911-4a8a-94ec-bd771aa14f0c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.СтатусыКонтрагентов" category="Selection">
+				<xr:TypeId>ba79d329-253f-41c2-8078-21968e7129c9</xr:TypeId>
+				<xr:ValueId>0bf2eb14-5864-48ac-b91e-0fa0724d0ab1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.СтатусыКонтрагентов" category="List">
+				<xr:TypeId>39f9bc66-1852-4b2a-bf25-c8ee9b237adc</xr:TypeId>
+				<xr:ValueId>fb0c2958-4258-4060-8b08-3314936eda2d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.СтатусыКонтрагентов" category="RecordSet">
+				<xr:TypeId>c26cbd3c-4220-45b2-8a92-cef5a6045e4e</xr:TypeId>
+				<xr:ValueId>098d2f8e-97d4-416b-aab0-08a059da347a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.СтатусыКонтрагентов" category="RecordKey">
+				<xr:TypeId>e5f8cc88-4729-4b67-a7cc-fca82f528de5</xr:TypeId>
+				<xr:ValueId>557eb116-bcf6-4b01-94e8-f8583cd85949</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.СтатусыКонтрагентов" category="RecordManager">
+				<xr:TypeId>312d7937-181f-467f-9904-b8e005b2fd21</xr:TypeId>
+				<xr:ValueId>e3ecea76-6322-44dc-9da6-2de8f501d1c7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>RecordSetModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтатусыКонтрагентов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>a9c97e5a-bf29-4eed-93f2-11227f748a5a</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Second</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="e1f97f4f-b39e-46bc-9689-1fa8ee521556">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Статус</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>49a88c4a-4d20-40cf-ab61-32fec9c1f0d7</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.СтатусыКлиентов</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="14c7c9d1-6cf7-4e25-95ed-39737ce56b3d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Контрагент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8924a5f0-5935-4f7e-aa28-dabc115a38b0</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

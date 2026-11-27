@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="62a451f5-050e-4df4-ac8a-64bd58a7a81f">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВариантыУсловийТриггерныхСобытий" category="Ref">
+				<xr:TypeId>e958cfec-1eac-4832-9fb2-5412f7766cf0</xr:TypeId>
+				<xr:ValueId>75979bff-a7ef-4f3c-accb-8c32d4543170</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВариантыУсловийТриггерныхСобытий" category="Manager">
+				<xr:TypeId>9c1c7e8a-f9a9-4955-83a4-612584dc64b2</xr:TypeId>
+				<xr:ValueId>1c21554b-7824-4a9b-acc0-37dcd898bb66</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВариантыУсловийТриггерныхСобытий" category="List">
+				<xr:TypeId>7b80235b-7667-48fb-a6ba-621236326a61</xr:TypeId>
+				<xr:ValueId>aa947a14-7cbf-4ee6-bca1-5e211c2abeeb</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВариантыУсловийТриггерныхСобытий</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f7bfdec8-e905-4b65-8570-7875cb9637ea</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="21e0c097-4b2c-4812-93c2-21320a180834">
+				<Properties>
+					<Name>СделкаДлитсяБолее</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Длится более</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Stage delay</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Триггер срабатывает один раз для каждой сделки в момент отсутствия смены этапа в течении определенного времени.</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f46a378d-0bb6-4f4a-b4b0-c03734eb6fca">
+				<Properties>
+					<Name>СоДоступ_ЧПУ_Активация</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Активация</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ace5d4c4-492b-4304-83c8-3092707ca81f">
+				<Properties>
+					<Name>СоДоступ_ЧПУ_ДобавлениеДоступности</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Добавление доступности</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6103d176-7c77-4cfe-ad8c-ea829a748b65">
+				<Properties>
+					<Name>СоДоступ_ЧПУ_ОкончаниеРучногоСрока</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Окончание ручного срока действия ЧПУ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="61a946ab-a63d-48b6-9344-1d58fb2501f5">
+				<Properties>
+					<Name>ВъездНаПарковку</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Въезд на парковку</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f91ad156-906b-4846-8a81-bdbe43996051">
+				<Properties>
+					<Name>КлиентПосещениеКлуба_Выход</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Посещение клуба (выход)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

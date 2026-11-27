@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="d8512926-d3fb-4a2c-a58e-ecf83dcf1ac8">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.HTTPСервисы" category="Ref">
+				<xr:TypeId>dbb41e93-5527-41f7-be0c-cc3dbb6e438b</xr:TypeId>
+				<xr:ValueId>473abe51-23d1-46d1-97ea-800daa375fcd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.HTTPСервисы" category="Manager">
+				<xr:TypeId>6d84cbce-9232-4636-8d2e-771d5ff9106c</xr:TypeId>
+				<xr:ValueId>1b6e56ce-b995-478d-8838-263ddec5c45e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.HTTPСервисы" category="List">
+				<xr:TypeId>cc456154-a91a-4de7-b875-4de339fdd8ed</xr:TypeId>
+				<xr:ValueId>56209dba-7bd6-4d3d-82c5-4e1c2bae93bb</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>HTTPСервисы</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>58664292-5f56-4ba0-ac46-a9635f2aef65</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="41b01b14-5a93-4842-8def-407a004ecbb9">
+				<Properties>
+					<Name>Salebot</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Salebot</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

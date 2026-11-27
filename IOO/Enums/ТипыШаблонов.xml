@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="b1c3862d-9423-40fb-8ac1-486d633af2e9">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыШаблонов" category="Ref">
+				<xr:TypeId>b88dac04-31f7-425d-88e6-1382665a26a4</xr:TypeId>
+				<xr:ValueId>42db745f-20db-439d-8f78-1960bbe03e42</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыШаблонов" category="Manager">
+				<xr:TypeId>f49aef62-dd05-49e4-8633-879bfd7fcf26</xr:TypeId>
+				<xr:ValueId>a98b0bdc-250d-4831-bc56-81d19d980605</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыШаблонов" category="List">
+				<xr:TypeId>4b2025f7-778b-4c8a-ae50-cf266239a10a</xr:TypeId>
+				<xr:ValueId>918b0046-9e08-4ab0-85e8-c3c0ead7b405</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыШаблонов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>32b19664-72f0-4266-8db2-057f613dd260</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="74f6ee9b-b1a9-487e-8c4d-cf2045ce98f3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сертификат</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0e411302-d5c6-47cc-bf79-93dcb1cfbbe2</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d7f9063d-852c-483f-9ad8-e600f55eba7d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Билет</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>28fce8dd-12f9-43d1-9ca4-a6d896c9cbf7</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

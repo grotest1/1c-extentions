@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="71822baa-b3d6-444e-afd1-138633c21d03">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыУслугНоменклатуры" category="Ref">
+				<xr:TypeId>31034464-c7e8-428b-bf68-e169d3025301</xr:TypeId>
+				<xr:ValueId>17ba51ee-ffaa-4668-930c-ef17779ccd6f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыУслугНоменклатуры" category="Manager">
+				<xr:TypeId>b40db8fe-7483-4d15-a8f6-da768b370eab</xr:TypeId>
+				<xr:ValueId>20dd4a6d-dba5-474e-8b0b-6f7ce3d4925c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыУслугНоменклатуры" category="List">
+				<xr:TypeId>1ba83ce2-c0d3-408f-ac37-159d6d5f31db</xr:TypeId>
+				<xr:ValueId>1611f657-b32b-4c8a-b7e2-4df40eb0e300</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыУслугНоменклатуры</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b49b58c0-8c28-49ca-bc6b-30a4ab228788</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="0fd6f905-8a87-4a6e-804d-1e59c6a05c75">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПерсональныеЗанятия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>69e89b72-3dc7-49d5-838a-013918764939</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9bf33497-3ab7-4d2e-b8ec-7e0e3a4e00e6">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>АрендаЗала</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2decee15-31ff-424c-b728-ede4d73298ea</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1baa0372-1c60-439b-b2b3-031ba03d7c91">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ГрупповыеЗанятия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>898274f9-936b-4211-90e2-f4d11d0489db</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8759e344-07b8-4b2b-bcd3-3832c4833cad">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПрочиеУслуги</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4723fc4a-8e24-40a0-8925-48854c9da37e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="54257158-5ebb-4c57-9809-331dc215d226">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УслугиСалона</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2fb6a05b-3918-49de-8872-3afc1e9737a6</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

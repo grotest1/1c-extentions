@@ -1,0 +1,3286 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<HorizontalAlign>Center</HorizontalAlign>
+	<ConversationsRepresentation>DontShow</ConversationsRepresentation>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen" callType="After">ИОО_ПриОткрытииПосле</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаВыравнивание" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа выравнивание</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group alignment</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа выравнивание</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Group alignment</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>false</HorizontalStretch>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>AlwaysHorizontal</Group>
+			<VerticalSpacing>Single</VerticalSpacing>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаВыравниваниеРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаЛеваяКолонка" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа левая колонка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа левая колонка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Width>25</Width>
+					<VerticalStretch>true</VerticalStretch>
+					<Group>Vertical</Group>
+					<VerticalSpacing>Double</VerticalSpacing>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<BackColor>style:БудущиеПодпискиЦвет</BackColor>
+					<ExtendedTooltip name="ГруппаЛеваяКолонкаРасширеннаяПодсказка" id="4"/>
+					<ChildItems>
+						<PictureDecoration name="Логотип" id="5">
+							<Width>25</Width>
+							<Height>5</Height>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Логотип</v8:content>
+								</v8:item>
+							</Title>
+							<PictureSize>Proportionally</PictureSize>
+							<Zoomable>true</Zoomable>
+							<ContextMenu name="ЛоготипКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="ЛоготипРасширеннаяПодсказка" id="7"/>
+						</PictureDecoration>
+						<LabelDecoration name="НазваниеИнтеграции" id="8">
+							<Width>25</Width>
+							<Font ref="style:РазделВариантовОтчетовШрифт" height="17" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>IntellectDialog</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="НазваниеИнтеграцииКонтекстноеМеню" id="9"/>
+							<ExtendedTooltip name="НазваниеИнтеграцииРасширеннаяПодсказка" id="10"/>
+						</LabelDecoration>
+						<LabelDecoration name="ОписаниеИнтеграции" id="11">
+							<Width>25</Width>
+							<Font ref="style:РазделВариантовОтчетовШрифт" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Платформа автоматизации персонализированного маркетинга</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ОписаниеИнтеграцииКонтекстноеМеню" id="12"/>
+							<ExtendedTooltip name="ОписаниеИнтеграцииРасширеннаяПодсказка" id="13"/>
+						</LabelDecoration>
+						<CheckBoxField name="Используется" id="14">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Используется</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<CheckBoxType>Switcher</CheckBoxType>
+							<ContextMenu name="ИспользуетсяКонтекстноеМеню" id="15"/>
+							<ExtendedTooltip name="ИспользуетсяРасширеннаяПодсказка" id="16"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПраваяКолонка" id="17">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основная информация</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Main information</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Group left speaker</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа правая колонка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<HorizontalAlign>Left</HorizontalAlign>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПраваяКолонкаРасширеннаяПодсказка" id="18"/>
+					<ChildItems>
+						<UsualGroup name="СтраницаНастройкиСистемныхПараметров" id="68">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница настройки системных параметров</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Page settings system parameters</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница настройки системных параметров</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Page settings system parameters</v8:content>
+								</v8:item>
+							</ToolTip>
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<Group>Vertical</Group>
+							<VerticalSpacing>Single</VerticalSpacing>
+							<Behavior>Usual</Behavior>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="СтраницаНастройкиСистемныхПараметровРасширеннаяПодсказка" id="69"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияЗаголовокОшибкаПодключения" id="70">
+									<Font ref="style:РазделВариантовОтчетовШрифт" height="12" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Для подключения мессенджера необходимо:</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>For connecting a messenger you need:</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияЗаголовокОшибкаПодключенияКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="ДекорацияЗаголовокОшибкаПодключенияРасширеннаяПодсказка" id="72"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаПроверкаАвторизацииЛК" id="73">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа проверка авторизации ЛК</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Group LC authorization check</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа проверка авторизации ЛК</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Group LC authorization check</v8:content>
+										</v8:item>
+									</ToolTip>
+									<VerticalSpacing>Double</VerticalSpacing>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПроверкаАвторизацииЛКРасширеннаяПодсказка" id="74"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияЗначокИнформации1" id="75">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Декорация значок информации1</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Scenery Information Icon1</v8:content>
+												</v8:item>
+											</Title>
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<ContextMenu name="ДекорацияЗначокИнформации1КонтекстноеМеню" id="76"/>
+											<ExtendedTooltip name="ДекорацияЗначокИнформации1РасширеннаяПодсказка" id="77"/>
+										</PictureDecoration>
+										<LabelDecoration name="ДекорацияВходВЛК" id="78">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>41</MaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Получить доступ к личному кабинету пользователя 1С:Фитнес клуб  </v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Get access to 1C: Fitness Club user account</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияВходВЛККонтекстноеМеню" id="79"/>
+											<ExtendedTooltip name="ДекорацияВходВЛКРасширеннаяПодсказка" id="80"/>
+										</LabelDecoration>
+										<UsualGroup name="ГруппаКнопкаЗарегистрироваться" id="81">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа кнопка зарегистрироваться</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Group button signup</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа кнопка зарегистрироваться</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Group button signup</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<BackColor>style:ФонРезультатовПоиска</BackColor>
+											<ExtendedTooltip name="ГруппаКнопкаЗарегистрироватьсяРасширеннаяПодсказка" id="82"/>
+											<ChildItems>
+												<Button name="КнопкаЗарегистрироваться" id="83">
+													<Type>UsualButton</Type>
+													<Width>16</Width>
+													<MaxWidth>60</MaxWidth>
+													<CommandName>0</CommandName>
+													<TextColor>style:ЦветТекстКнопки</TextColor>
+													<BackColor>style:ФонРезультатовПоиска</BackColor>
+													<ShapeRepresentation>None</ShapeRepresentation>
+													<ExtendedTooltip name="КнопкаЗарегистрироватьсяРасширеннаяПодсказка" id="84"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПроверкаВнешнейПубликации" id="85">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Внешняя публикация не настроена</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>External publication is not configured</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа проверка внешней публикации</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Group check external publication</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПроверкаВнешнейПубликацииРасширеннаяПодсказка" id="86"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияЗначокИнформации2" id="87">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Декорация значок информации2</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Decoration info icon2</v8:content>
+												</v8:item>
+											</Title>
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<ContextMenu name="ДекорацияЗначокИнформации2КонтекстноеМеню" id="88"/>
+											<ExtendedTooltip name="ДекорацияЗначокИнформации2РасширеннаяПодсказка" id="89"/>
+										</PictureDecoration>
+										<LabelDecoration name="ДекорацияНастройкаВС" id="90">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>41</MaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Указать путь внешней публикации.  </v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Specify an external publication path.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияНастройкаВСКонтекстноеМеню" id="91"/>
+											<ExtendedTooltip name="ДекорацияНастройкаВСРасширеннаяПодсказка" id="92"/>
+										</LabelDecoration>
+										<UsualGroup name="ГруппаКнопкавнешняяПубликация" id="93">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа кнопка зарегистрироваться</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Group button signup</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа кнопка зарегистрироваться</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Group button signup</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<BackColor>style:ImportantColor</BackColor>
+											<ExtendedTooltip name="ГруппаКнопкавнешняяПубликацияРасширеннаяПодсказка" id="94"/>
+											<ChildItems>
+												<Button name="КомандаНастроитьВнешнююПубликацию" id="95">
+													<Type>UsualButton</Type>
+													<Width>16</Width>
+													<CommandName>0</CommandName>
+													<TextColor>style:ЦветТекстКнопки</TextColor>
+													<BackColor>style:ФонРезультатовПоиска</BackColor>
+													<ShapeRepresentation>None</ShapeRepresentation>
+													<ExtendedTooltip name="КомандаНастроитьВнешнююПубликациюРасширеннаяПодсказка" id="96"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаОбщая" id="24">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа общая</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОбщаяРасширеннаяПодсказка" id="25"/>
+							<ChildItems>
+								<InputField name="ApiToken" id="36">
+									<TitleLocation>Left</TitleLocation>
+									<ContextMenu name="ApiTokenКонтекстноеМеню" id="37"/>
+									<ExtendedTooltip name="ApiTokenРасширеннаяПодсказка" id="38"/>
+								</InputField>
+								<InputField name="СтруктурнаяЕдиница" id="26">
+									<TitleLocation>Left</TitleLocation>
+									<ContextMenu name="СтруктурнаяЕдиницаКонтекстноеМеню" id="27"/>
+									<ExtendedTooltip name="СтруктурнаяЕдиницаРасширеннаяПодсказка" id="28"/>
+								</InputField>
+								<InputField name="СегментСотрудников" id="157">
+									<TitleLocation>Left</TitleLocation>
+									<ContextMenu name="СегментСотрудниковКонтекстноеМеню" id="158"/>
+									<ExtendedTooltip name="СегментСотрудниковРасширеннаяПодсказка" id="159"/>
+								</InputField>
+								<InputField name="СегментСотрудниковСПравомЧтения" id="422">
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СегментСотрудниковСПравомЧтенияКонтекстноеМеню" id="423"/>
+									<ExtendedTooltip name="СегментСотрудниковСПравомЧтенияРасширеннаяПодсказка" id="424"/>
+								</InputField>
+								<InputField name="ИдОператора" id="117">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Идентификатор оператора</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Left</TitleLocation>
+									<ContextMenu name="ИдОператораКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="ИдОператораРасширеннаяПодсказка" id="119"/>
+								</InputField>
+								<CheckBoxField name="НеСоздаватьЗаявку" id="163">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Не создавать заявки</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Left</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>При получении сообщения от неизвестного контакта не будет создана заявка</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>When receiving a message from an unknown contact, a request will not be created</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="НеСоздаватьЗаявкуКонтекстноеМеню" id="164"/>
+									<ExtendedTooltip name="НеСоздаватьЗаявкуРасширеннаяПодсказка" id="165"/>
+								</CheckBoxField>
+								<UsualGroup name="ГруппаДопПараметры" id="320">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Заявки - ответ на рассылки</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem" scale="100"/>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа доп параметры</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="ГруппаДопПараметрыРасширеннаяПодсказка" id="321"/>
+									<ChildItems>
+										<CheckBoxField name="СоздаватьЗаявкиПриОтветеНаРассылкуБота" id="339">
+											<DataPath>СоздаватьЗаявкиПриОтветеНаРассылкуБота</DataPath>
+											<CheckBoxType>Switcher</CheckBoxType>
+											<ContextMenu name="СоздаватьЗаявкиПриОтветеНаРассылкуБотаКонтекстноеМеню" id="340"/>
+											<ExtendedTooltip name="СоздаватьЗаявкиПриОтветеНаРассылкуБотаРасширеннаяПодсказка" id="341"/>
+											<Events>
+												<Event name="OnChange" callType="After">ИОО_СоздаватьЗаявкиПриОтветеНаРассылкуБотаПриИзмененииПосле</Event>
+											</Events>
+										</CheckBoxField>
+										<UsualGroup name="ГруппаСоздаватьЗаявкиПриОтвете" id="328">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа создавать заявки при ответе</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Если клиент не писал в мессенджер в течении N (от 24 до 170) часов и наконец-то написал, то будет создана заявка</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<Group>AlwaysHorizontal</Group>
+											<VerticalAlign>Center</VerticalAlign>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаСоздаватьЗаявкиПриОтветеРасширеннаяПодсказка" id="329"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияЗаявки1" id="336">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Создавать заявки при реакции клиента</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияЗаявки1КонтекстноеМеню" id="337"/>
+													<ExtendedTooltip name="ДекорацияЗаявки1РасширеннаяПодсказка" id="338"/>
+												</LabelDecoration>
+												<CheckBoxField name="СоздаватьЗаявкиПриОтветеПослеПаузы" id="325">
+													<DataPath>СоздаватьЗаявкиПриОтветеПослеПаузы</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Создавать заявки при реакции клиента </v8:content>
+														</v8:item>
+													</Title>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Switcher</CheckBoxType>
+													<ContextMenu name="СоздаватьЗаявкиПриОтветеПослеПаузыКонтекстноеМеню" id="326"/>
+													<ExtendedTooltip name="СоздаватьЗаявкиПриОтветеПослеПаузыРасширеннаяПодсказка" id="327"/>
+													<Events>
+														<Event name="OnChange" callType="After">ИОО_СоздаватьЗаявкиПриОтветеПослеПаузыПриИзмененииПосле</Event>
+													</Events>
+												</CheckBoxField>
+												<UsualGroup name="ГруппаЗаявкиДоп" id="342">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа заявки доп</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа заявки доп</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>AlwaysHorizontal</Group>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаЗаявкиДопРасширеннаяПодсказка" id="343"/>
+													<ChildItems>
+														<LabelDecoration name="ДекорацияЗаявки2" id="333">
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>если</v8:content>
+																</v8:item>
+															</Title>
+															<ContextMenu name="ДекорацияЗаявки2КонтекстноеМеню" id="334"/>
+															<ExtendedTooltip name="ДекорацияЗаявки2РасширеннаяПодсказка" id="335"/>
+														</LabelDecoration>
+														<InputField name="КоличествоЧасовПаузыПриОтвете" id="322">
+															<DataPath>КоличествоЧасовПаузыПриОтвете</DataPath>
+															<TitleLocation>None</TitleLocation>
+															<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+															<AutoMarkIncomplete>true</AutoMarkIncomplete>
+															<ContextMenu name="КоличествоЧасовПаузыПриОтветеКонтекстноеМеню" id="323"/>
+															<ExtendedTooltip name="КоличествоЧасовПаузыПриОтветеРасширеннаяПодсказка" id="324"/>
+															<Events>
+																<Event name="OnChange" callType="After">ИОО_КоличествоЧасовПаузыПриОтветеПриИзмененииПосле</Event>
+															</Events>
+														</InputField>
+														<LabelDecoration name="ДекорацияЗаявки3" id="330">
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>ч. до реации он не писал</v8:content>
+																</v8:item>
+															</Title>
+															<ContextMenu name="ДекорацияЗаявки3КонтекстноеМеню" id="331"/>
+															<ExtendedTooltip name="ДекорацияЗаявки3РасширеннаяПодсказка" id="332"/>
+														</LabelDecoration>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="КаналПривлечения" id="314">
+											<DataPath>КаналПривлечения</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="КаналПривлеченияКонтекстноеМеню" id="315"/>
+											<ExtendedTooltip name="КаналПривлеченияРасширеннаяПодсказка" id="316"/>
+										</InputField>
+										<InputField name="РекламныйИсточник" id="317">
+											<DataPath>РекламныйИсточник</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="РекламныйИсточникКонтекстноеМеню" id="318"/>
+											<ExtendedTooltip name="РекламныйИсточникРасширеннаяПодсказка" id="319"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="НастройкиДиалогов" id="166">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настройки диалогов</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+									<Group>Vertical</Group>
+									<VerticalSpacing>Half</VerticalSpacing>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowLeftMargin>false</ShowLeftMargin>
+									<ExtendedTooltip name="НастройкиДиалоговРасширеннаяПодсказка" id="167"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаВозобновлениеДиалога" id="168">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа открытый диалог</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа возобновление диалога</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<HorizontalSpacing>Half</HorizontalSpacing>
+											<Behavior>Usual</Behavior>
+											<Representation>NormalSeparation</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ThroughAlign>Use</ThroughAlign>
+											<ExtendedTooltip name="ГруппаВозобновлениеДиалогаРасширеннаяПодсказка" id="169"/>
+											<ChildItems>
+												<InputField name="ВремяВозобновленияДиалогаЧасы" id="170">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Время возобноления закрытого диалога</v8:content>
+														</v8:item>
+													</Title>
+													<TitleLocation>Left</TitleLocation>
+													<EditFormat>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ЧН=</v8:content>
+														</v8:item>
+													</EditFormat>
+													<ContextMenu name="ВремяВозобновленияДиалогаЧасыКонтекстноеМеню" id="171"/>
+													<ExtendedTooltip name="ВремяВозобновленияДиалогаЧасыРасширеннаяПодсказка" id="172"/>
+												</InputField>
+												<LabelDecoration name="ВозобновлениеДиалогаДекорацияЧасы" id="173">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ч.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ВозобновлениеДиалогаДекорацияЧасыКонтекстноеМеню" id="174"/>
+													<ExtendedTooltip name="ВозобновлениеДиалогаДекорацияЧасыРасширеннаяПодсказка" id="175"/>
+												</LabelDecoration>
+												<InputField name="ВремяВозобновленияДиалогаМинуты" id="176">
+													<TitleLocation>None</TitleLocation>
+													<EditFormat>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ЧН=</v8:content>
+														</v8:item>
+													</EditFormat>
+													<ContextMenu name="ВремяВозобновленияДиалогаМинутыКонтекстноеМеню" id="177"/>
+													<ExtendedTooltip name="ВремяВозобновленияДиалогаМинутыРасширеннаяПодсказка" id="178"/>
+												</InputField>
+												<LabelDecoration name="ВозобновлениеДиалогаДекорацияМинуты" id="179">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>мин.</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<ContextMenu name="ВозобновлениеДиалогаДекорацияМинутыКонтекстноеМеню" id="180"/>
+													<ExtendedTooltip name="ВозобновлениеДиалогаДекорацияМинутыРасширеннаяПодсказка" id="181"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="НастройкиАвтоматическогоЗакрытияДиалогов" id="182">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Автоматическое закрытие диалогов</v8:content>
+												</v8:item>
+											</Title>
+											<TitleFont ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+											<Group>Vertical</Group>
+											<VerticalSpacing>Half</VerticalSpacing>
+											<Behavior>Usual</Behavior>
+											<Representation>NormalSeparation</Representation>
+											<ThroughAlign>Use</ThroughAlign>
+											<ExtendedTooltip name="НастройкиАвтоматическогоЗакрытияДиалоговРасширеннаяПодсказка" id="183"/>
+											<ChildItems>
+												<UsualGroup name="ГруппаОткрытыйДиалог" id="184">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа открытый диалог</v8:content>
+														</v8:item>
+													</Title>
+													<Group>AlwaysHorizontal</Group>
+													<HorizontalSpacing>Half</HorizontalSpacing>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаОткрытыйДиалогРасширеннаяПодсказка" id="185"/>
+													<ChildItems>
+														<InputField name="ВремяЗакрытияОткрытогоДиалогаЧасы" id="186">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Время закрытия открытого диалога</v8:content>
+																</v8:item>
+															</Title>
+															<TitleLocation>Left</TitleLocation>
+															<EditFormat>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>ЧН=</v8:content>
+																</v8:item>
+															</EditFormat>
+															<ContextMenu name="ВремяЗакрытияОткрытогоДиалогаЧасыКонтекстноеМеню" id="187"/>
+															<ExtendedTooltip name="ВремяЗакрытияОткрытогоДиалогаЧасыРасширеннаяПодсказка" id="188"/>
+														</InputField>
+														<LabelDecoration name="ОткрытыйДиалогДекорацияЧасы" id="189">
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>ч.</v8:content>
+																</v8:item>
+															</Title>
+															<ContextMenu name="ОткрытыйДиалогДекорацияЧасыКонтекстноеМеню" id="190"/>
+															<ExtendedTooltip name="ОткрытыйДиалогДекорацияЧасыРасширеннаяПодсказка" id="191"/>
+														</LabelDecoration>
+														<InputField name="ВремяЗакрытияОткрытогоДиалогаМинуты" id="192">
+															<TitleLocation>None</TitleLocation>
+															<EditFormat>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>ЧН=</v8:content>
+																</v8:item>
+															</EditFormat>
+															<ContextMenu name="ВремяЗакрытияОткрытогоДиалогаМинутыКонтекстноеМеню" id="193"/>
+															<ExtendedTooltip name="ВремяЗакрытияОткрытогоДиалогаМинутыРасширеннаяПодсказка" id="194"/>
+														</InputField>
+														<LabelDecoration name="ОткрытыйДиалогДекорацияМинуты" id="195">
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>мин.</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Время, по прошествии которого, диалог будет закрыт автоматически.
+Диалоги без ответа не будут закрыты автоматически.
+Чтобы отключить автоматическое закрытие диалогов, оставьте поля пустыми.</v8:content>
+																</v8:item>
+															</ToolTip>
+															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<ContextMenu name="ОткрытыйДиалогДекорацияМинутыКонтекстноеМеню" id="196"/>
+															<ExtendedTooltip name="ОткрытыйДиалогДекорацияМинутыРасширеннаяПодсказка" id="197"/>
+														</LabelDecoration>
+													</ChildItems>
+												</UsualGroup>
+												<UsualGroup name="ГруппаОтложенныйДиалог" id="198">
+													<Group>AlwaysHorizontal</Group>
+													<HorizontalSpacing>Half</HorizontalSpacing>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаОтложенныйДиалогРасширеннаяПодсказка" id="199"/>
+													<ChildItems>
+														<InputField name="ВремяЗакрытияОтложенногоДиалогаЧасы" id="200">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Время закрытия отложенного диалога</v8:content>
+																</v8:item>
+															</Title>
+															<TitleLocation>Left</TitleLocation>
+															<EditFormat>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>ЧН=</v8:content>
+																</v8:item>
+															</EditFormat>
+															<ContextMenu name="ВремяЗакрытияОтложенногоДиалогаЧасыКонтекстноеМеню" id="201"/>
+															<ExtendedTooltip name="ВремяЗакрытияОтложенногоДиалогаЧасыРасширеннаяПодсказка" id="202"/>
+														</InputField>
+														<LabelDecoration name="ОтложенныйДиалогДекорацияЧасы" id="203">
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>ч.</v8:content>
+																</v8:item>
+															</Title>
+															<ContextMenu name="ОтложенныйДиалогДекорацияЧасыКонтекстноеМеню" id="204"/>
+															<ExtendedTooltip name="ОтложенныйДиалогДекорацияЧасыРасширеннаяПодсказка" id="205"/>
+														</LabelDecoration>
+														<InputField name="ВремяЗакрытияОтложенногоДиалогаМинуты" id="206">
+															<TitleLocation>None</TitleLocation>
+															<EditFormat>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>ЧН=</v8:content>
+																</v8:item>
+															</EditFormat>
+															<ContextMenu name="ВремяЗакрытияОтложенногоДиалогаМинутыКонтекстноеМеню" id="207"/>
+															<ExtendedTooltip name="ВремяЗакрытияОтложенногоДиалогаМинутыРасширеннаяПодсказка" id="208"/>
+														</InputField>
+														<LabelDecoration name="ОтложенныйДиалогДекорацияМинуты" id="209">
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>мин.</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<ContextMenu name="ОтложенныйДиалогДекорацияМинутыКонтекстноеМеню" id="210"/>
+															<ExtendedTooltip name="ОтложенныйДиалогДекорацияМинутыРасширеннаяПодсказка" id="211"/>
+														</LabelDecoration>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаНазначениеОператоров" id="212">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Автоматическое назначение операторов</v8:content>
+												</v8:item>
+											</Title>
+											<TitleFont ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа назначение операторов</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<VerticalSpacing>OneAndHalf</VerticalSpacing>
+											<Behavior>Usual</Behavior>
+											<Representation>NormalSeparation</Representation>
+											<ThroughAlign>Use</ThroughAlign>
+											<ExtendedTooltip name="ГруппаНазначениеОператоровРасширеннаяПодсказка" id="213"/>
+											<ChildItems>
+												<CheckBoxField name="ИспользоватьАвтоматическоеНазначениеОператоров" id="214">
+													<TitleLocation>Left</TitleLocation>
+													<CheckBoxType>Switcher</CheckBoxType>
+													<ContextMenu name="ИспользоватьАвтоматическоеНазначениеОператоровКонтекстноеМеню" id="215"/>
+													<ExtendedTooltip name="ИспользоватьАвтоматическоеНазначениеОператоровРасширеннаяПодсказка" id="216"/>
+												</CheckBoxField>
+												<UsualGroup name="НастройкиНазначенияОператоров" id="217">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Настройки назначения операторов</v8:content>
+														</v8:item>
+													</Title>
+													<Group>Vertical</Group>
+													<VerticalSpacing>Half</VerticalSpacing>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="НастройкиНазначенияОператоровРасширеннаяПодсказка" id="218"/>
+													<ChildItems>
+														<InputField name="ПравилоНазначенияОператоров" id="219">
+															<TitleLocation>Left</TitleLocation>
+															<AutoMaxWidth>false</AutoMaxWidth>
+															<MaxWidth>20</MaxWidth>
+															<ListChoiceMode>true</ListChoiceMode>
+															<ChoiceList>
+																<xr:Item>
+																	<xr:Presentation/>
+																	<xr:CheckState>0</xr:CheckState>
+																	<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																		<Presentation>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>по очереди</v8:content>
+																			</v8:item>
+																		</Presentation>
+																		<Value xsi:type="xr:DesignTimeRef">Enum.ПравилаНазначенияОператоров.EnumValue.ПоОчереди</Value>
+																	</xr:Value>
+																</xr:Item>
+																<xr:Item>
+																	<xr:Presentation/>
+																	<xr:CheckState>0</xr:CheckState>
+																	<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																		<Presentation>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>по приоритету</v8:content>
+																			</v8:item>
+																		</Presentation>
+																		<Value xsi:type="xr:DesignTimeRef">Enum.ПравилаНазначенияОператоров.EnumValue.ПоПриоритету</Value>
+																	</xr:Value>
+																</xr:Item>
+																<xr:Item>
+																	<xr:Presentation/>
+																	<xr:CheckState>0</xr:CheckState>
+																	<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																		<Presentation>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>по загруженности</v8:content>
+																			</v8:item>
+																		</Presentation>
+																		<Value xsi:type="xr:DesignTimeRef">Enum.ПравилаНазначенияОператоров.EnumValue.ПоЗагруженности</Value>
+																	</xr:Value>
+																</xr:Item>
+																<xr:Item>
+																	<xr:Presentation/>
+																	<xr:CheckState>0</xr:CheckState>
+																	<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																		<Presentation>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>оператор последнего диалога</v8:content>
+																			</v8:item>
+																		</Presentation>
+																		<Value xsi:type="xr:DesignTimeRef">Enum.ПравилаНазначенияОператоров.EnumValue.ОператорПоследнегоДиалога</Value>
+																	</xr:Value>
+																</xr:Item>
+															</ChoiceList>
+															<ContextMenu name="ПравилоНазначенияОператоровКонтекстноеМеню" id="220"/>
+															<ExtendedTooltip name="ПравилоНазначенияОператоровРасширеннаяПодсказка" id="221"/>
+														</InputField>
+														<UsualGroup name="ГруппаВремяНаПервыйОтвет" id="222">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа время на первый ответ</v8:content>
+																</v8:item>
+															</Title>
+															<Group>AlwaysHorizontal</Group>
+															<HorizontalSpacing>Half</HorizontalSpacing>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаВремяНаПервыйОтветРасширеннаяПодсказка" id="223"/>
+															<ChildItems>
+																<InputField name="ВремяНаПервыйОтветЧасы" id="224">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Время на первый ответ</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>Left</TitleLocation>
+																	<EditFormat>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>ЧН=</v8:content>
+																		</v8:item>
+																	</EditFormat>
+																	<ContextMenu name="ВремяНаПервыйОтветЧасыКонтекстноеМеню" id="225"/>
+																	<ExtendedTooltip name="ВремяНаПервыйОтветЧасыРасширеннаяПодсказка" id="226"/>
+																</InputField>
+																<LabelDecoration name="ОжиданиеОтветаДекорацияЧасы" id="227">
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>ч.</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="ОжиданиеОтветаДекорацияЧасыКонтекстноеМеню" id="228"/>
+																	<ExtendedTooltip name="ОжиданиеОтветаДекорацияЧасыРасширеннаяПодсказка" id="229"/>
+																</LabelDecoration>
+																<InputField name="ВремяНаПервыйОтветМинуты" id="230">
+																	<TitleLocation>None</TitleLocation>
+																	<EditFormat>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>ЧН=</v8:content>
+																		</v8:item>
+																	</EditFormat>
+																	<ContextMenu name="ВремяНаПервыйОтветМинутыКонтекстноеМеню" id="231"/>
+																	<ExtendedTooltip name="ВремяНаПервыйОтветМинутыРасширеннаяПодсказка" id="232"/>
+																</InputField>
+																<LabelDecoration name="ОжиданиеОтветаДекорацияМинуты" id="233">
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>мин.</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Если оператор не успеет ответить клиенту в течение указанного промежутка времени, диалог будет переведен на другого сотрудника</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<ContextMenu name="ОжиданиеОтветаДекорацияМинутыКонтекстноеМеню" id="234"/>
+																	<ExtendedTooltip name="ОжиданиеОтветаДекорацияМинутыРасширеннаяПодсказка" id="235"/>
+																</LabelDecoration>
+															</ChildItems>
+														</UsualGroup>
+														<CheckBoxField name="ПроверятьДоступностьОператора" id="236">
+															<TitleLocation>Left</TitleLocation>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Диалог будет назначен оператору, только если он авторизован в системе</v8:content>
+																</v8:item>
+															</ToolTip>
+															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Switcher</CheckBoxType>
+															<ContextMenu name="ПроверятьДоступностьОператораКонтекстноеМеню" id="237"/>
+															<ExtendedTooltip name="ПроверятьДоступностьОператораРасширеннаяПодсказка" id="238"/>
+														</CheckBoxField>
+														<UsualGroup name="КоманднаяПанельПорядокОператоров" id="239">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Операторы диалогов</v8:content>
+																</v8:item>
+															</Title>
+															<HorizontalStretch>true</HorizontalStretch>
+															<Group>AlwaysHorizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ExtendedTooltip name="КоманднаяПанельПорядокОператоровРасширеннаяПодсказка" id="240"/>
+															<ChildItems>
+																<Button name="ДобавитьОператора" id="241">
+																	<Type>UsualButton</Type>
+																	<CommandName>0</CommandName>
+																	<Picture>
+																		<xr:Ref>CommonPicture.ДобавитьДополнительный</xr:Ref>
+																		<xr:LoadTransparent>true</xr:LoadTransparent>
+																	</Picture>
+																	<ShapeRepresentation>None</ShapeRepresentation>
+																	<ExtendedTooltip name="ДобавитьОператораРасширеннаяПодсказка" id="242"/>
+																</Button>
+																<UsualGroup name="ГруппаИнтервал" id="243">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа интервал</v8:content>
+																		</v8:item>
+																	</Title>
+																	<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+																	<Group>AlwaysHorizontal</Group>
+																	<HorizontalSpacing>Double</HorizontalSpacing>
+																	<Behavior>Usual</Behavior>
+																	<Representation>None</Representation>
+																	<ShowTitle>false</ShowTitle>
+																	<ExtendedTooltip name="ГруппаИнтервалРасширеннаяПодсказка" id="244"/>
+																	<ChildItems>
+																		<Button name="ЗаполнитьПоСегменту" id="245">
+																			<Type>UsualButton</Type>
+																			<CommandName>0</CommandName>
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Заполнить по сегменту</v8:content>
+																				</v8:item>
+																			</Title>
+																			<ShapeRepresentation>None</ShapeRepresentation>
+																			<ExtendedTooltip name="ЗаполнитьПоСегментуРасширеннаяПодсказка" id="246"/>
+																		</Button>
+																		<UsualGroup name="ГруппаКнопкиПеремещения" id="247">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Группа кнопки перемещения</v8:content>
+																				</v8:item>
+																			</Title>
+																			<ToolTip>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Группа кнопки перемещения</v8:content>
+																				</v8:item>
+																			</ToolTip>
+																			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+																			<Group>AlwaysHorizontal</Group>
+																			<HorizontalSpacing>None</HorizontalSpacing>
+																			<Behavior>Usual</Behavior>
+																			<Representation>None</Representation>
+																			<ShowTitle>false</ShowTitle>
+																			<ExtendedTooltip name="ГруппаКнопкиПеремещенияРасширеннаяПодсказка" id="248"/>
+																			<ChildItems>
+																				<Button name="ПорядокОператоровПереместитьВверх" id="249">
+																					<Type>UsualButton</Type>
+																					<Representation>Picture</Representation>
+																					<CommandName>0</CommandName>
+																					<Picture>
+																						<xr:Ref>CommonPicture.НоваяСтрелкаВверх</xr:Ref>
+																						<xr:LoadTransparent>true</xr:LoadTransparent>
+																					</Picture>
+																					<RepresentationInContextMenu>OnlyInContextMenu</RepresentationInContextMenu>
+																					<ShapeRepresentation>None</ShapeRepresentation>
+																					<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+																					<ExtendedTooltip name="ПорядокОператоровПереместитьВверхРасширеннаяПодсказка" id="250"/>
+																				</Button>
+																				<Button name="ПорядокОператоровПереместитьВниз" id="251">
+																					<Type>UsualButton</Type>
+																					<Representation>Picture</Representation>
+																					<CommandName>0</CommandName>
+																					<Picture>
+																						<xr:Ref>CommonPicture.НоваяСтрелкаВниз</xr:Ref>
+																						<xr:LoadTransparent>true</xr:LoadTransparent>
+																					</Picture>
+																					<RepresentationInContextMenu>OnlyInContextMenu</RepresentationInContextMenu>
+																					<ShapeRepresentation>None</ShapeRepresentation>
+																					<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+																					<ExtendedTooltip name="ПорядокОператоровПереместитьВнизРасширеннаяПодсказка" id="252"/>
+																				</Button>
+																			</ChildItems>
+																		</UsualGroup>
+																	</ChildItems>
+																</UsualGroup>
+															</ChildItems>
+														</UsualGroup>
+														<Table name="ПорядокОператоров" id="253">
+															<Representation>List</Representation>
+															<Height>4</Height>
+															<MaxHeight>10</MaxHeight>
+															<HeightControlVariant>UseContentHeight</HeightControlVariant>
+															<AutoMaxRowsCount>false</AutoMaxRowsCount>
+															<MaxRowsCount>7</MaxRowsCount>
+															<Header>false</Header>
+															<VerticalLines>false</VerticalLines>
+															<AutoInsertNewRow>true</AutoInsertNewRow>
+															<VerticalStretch>false</VerticalStretch>
+															<EnableStartDrag>true</EnableStartDrag>
+															<EnableDrag>true</EnableDrag>
+															<RowFilter xsi:nil="true"/>
+															<ContextMenu name="ПорядокОператоровКонтекстноеМеню" id="254">
+																<Autofill>false</Autofill>
+																<ChildItems>
+																	<ButtonGroup name="ПорядокОператоровКонтекстноеМенюГруппаСоздать" id="387">
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Порядок операторов контекстное меню группа создать</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ToolTip>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Порядок операторов контекстное меню группа создать</v8:content>
+																			</v8:item>
+																		</ToolTip>
+																		<ExtendedTooltip name="ПорядокОператоровКонтекстноеМенюГруппаСоздатьРасширеннаяПодсказка" id="388"/>
+																		<ChildItems>
+																			<Button name="ДобавитьОператора1" id="269">
+																				<Type>CommandBarButton</Type>
+																				<CommandName>0</CommandName>
+																				<ShapeRepresentation>None</ShapeRepresentation>
+																				<ExtendedTooltip name="ДобавитьОператора1РасширеннаяПодсказка" id="270"/>
+																			</Button>
+																		</ChildItems>
+																	</ButtonGroup>
+																	<Button name="УдалитьОператора1" id="271">
+																		<Type>CommandBarButton</Type>
+																		<Representation>PictureAndText</Representation>
+																		<CommandName>0</CommandName>
+																		<Picture>
+																			<xr:Ref>CommonPicture.ВКорзину</xr:Ref>
+																			<xr:LoadTransparent>true</xr:LoadTransparent>
+																		</Picture>
+																		<ShapeRepresentation>None</ShapeRepresentation>
+																		<ExtendedTooltip name="УдалитьОператора1РасширеннаяПодсказка" id="272"/>
+																	</Button>
+																	<ButtonGroup name="ПорядокОператоровКонтекстноеМенюГруппаПереместить" id="389">
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Порядок операторов контекстное меню группа переместить</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ToolTip>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Порядок операторов контекстное меню группа переместить</v8:content>
+																			</v8:item>
+																		</ToolTip>
+																		<ExtendedTooltip name="ПорядокОператоровКонтекстноеМенюГруппаПереместитьРасширеннаяПодсказка" id="390"/>
+																		<ChildItems>
+																			<Button name="ПорядокОператоровПереместитьВверх1" id="273">
+																				<Type>CommandBarButton</Type>
+																				<Representation>Picture</Representation>
+																				<CommandName>0</CommandName>
+																				<Picture>
+																					<xr:Ref>CommonPicture.НоваяСтрелкаВверх</xr:Ref>
+																					<xr:LoadTransparent>true</xr:LoadTransparent>
+																				</Picture>
+																				<ShapeRepresentation>WhenActive</ShapeRepresentation>
+																				<ExtendedTooltip name="ПорядокОператоровПереместитьВверх1РасширеннаяПодсказка" id="274"/>
+																			</Button>
+																			<Button name="ПорядокОператоровПереместитьВниз1" id="275">
+																				<Type>CommandBarButton</Type>
+																				<Representation>Picture</Representation>
+																				<CommandName>0</CommandName>
+																				<Picture>
+																					<xr:Ref>CommonPicture.НоваяСтрелкаВниз</xr:Ref>
+																					<xr:LoadTransparent>true</xr:LoadTransparent>
+																				</Picture>
+																				<RepresentationInContextMenu>OnlyInContextMenu</RepresentationInContextMenu>
+																				<ShapeRepresentation>WhenActive</ShapeRepresentation>
+																				<ExtendedTooltip name="ПорядокОператоровПереместитьВниз1РасширеннаяПодсказка" id="276"/>
+																			</Button>
+																		</ChildItems>
+																	</ButtonGroup>
+																</ChildItems>
+															</ContextMenu>
+															<AutoCommandBar name="ПорядокОператоровКоманднаяПанель" id="255">
+																<Autofill>false</Autofill>
+															</AutoCommandBar>
+															<ExtendedTooltip name="ПорядокОператоровРасширеннаяПодсказка" id="256"/>
+															<SearchStringAddition name="ПорядокОператоровСтрокаПоиска" id="257">
+																<AdditionSource>
+																	<Item>ПорядокОператоров</Item>
+																	<Type>SearchStringRepresentation</Type>
+																</AdditionSource>
+																<ContextMenu name="ПорядокОператоровСтрокаПоискаКонтекстноеМеню" id="258"/>
+																<ExtendedTooltip name="ПорядокОператоровСтрокаПоискаРасширеннаяПодсказка" id="259"/>
+															</SearchStringAddition>
+															<ViewStatusAddition name="ПорядокОператоровСостояниеПросмотра" id="260">
+																<AdditionSource>
+																	<Item>ПорядокОператоров</Item>
+																	<Type>ViewStatusRepresentation</Type>
+																</AdditionSource>
+																<ContextMenu name="ПорядокОператоровСостояниеПросмотраКонтекстноеМеню" id="261"/>
+																<ExtendedTooltip name="ПорядокОператоровСостояниеПросмотраРасширеннаяПодсказка" id="262"/>
+															</ViewStatusAddition>
+															<SearchControlAddition name="ПорядокОператоровУправлениеПоиском" id="263">
+																<AdditionSource>
+																	<Item>ПорядокОператоров</Item>
+																	<Type>SearchControl</Type>
+																</AdditionSource>
+																<ContextMenu name="ПорядокОператоровУправлениеПоискомКонтекстноеМеню" id="264"/>
+																<ExtendedTooltip name="ПорядокОператоровУправлениеПоискомРасширеннаяПодсказка" id="265"/>
+															</SearchControlAddition>
+															<ChildItems>
+																<InputField name="ПорядокОператоровОператор" id="277">
+																	<EditMode>EnterOnInput</EditMode>
+																	<ContextMenu name="ПорядокОператоровОператорКонтекстноеМеню" id="278"/>
+																	<ExtendedTooltip name="ПорядокОператоровОператорРасширеннаяПодсказка" id="279"/>
+																</InputField>
+															</ChildItems>
+														</Table>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<LabelDecoration name="ДекорацияОтступ" id="147">
+									<Font ref="style:NormalTextFont" height="10" kind="StyleItem" scale="50"/>
+									<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="148"/>
+									<ExtendedTooltip name="ДекорацияОтступРасширеннаяПодсказка" id="149"/>
+								</LabelDecoration>
+								<InputField name="Наименование" id="160">
+									<TitleLocation>Left</TitleLocation>
+									<ContextMenu name="НаименованиеКонтекстноеМеню" id="161"/>
+									<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="162"/>
+								</InputField>
+								<InputField name="КлючПриложения" id="150">
+									<TitleLocation>Left</TitleLocation>
+									<ContextMenu name="КлючПриложенияКонтекстноеМеню" id="151"/>
+									<ExtendedTooltip name="КлючПриложенияРасширеннаяПодсказка" id="152"/>
+								</InputField>
+								<UsualGroup name="ГруппаКлючШифрования" id="490">
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКлючШифрованияРасширеннаяПодсказка" id="491"/>
+									<ChildItems>
+										<InputField name="ТокенДоступа" id="498">
+											<Width>1</Width>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ТокенДоступаКонтекстноеМеню" id="499"/>
+											<ExtendedTooltip name="ТокенДоступаРасширеннаяПодсказка" id="500"/>
+										</InputField>
+										<Button name="СоздатьКлючШифрования" id="496">
+											<Type>UsualButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.КлючШифрования</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<ExtendedTooltip name="СоздатьКлючШифрованияРасширеннаяПодсказка" id="497"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаИдентификаторыКаналов" id="280">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа идентификаторы каналов</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа идентификаторы каналов</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<VerticalSpacing>Half</VerticalSpacing>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаИдентификаторыКаналовРасширеннаяПодсказка" id="281"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаЗаголовокТаблицы" id="282">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа заголовок таблицы</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>AlwaysHorizontal</Group>
+											<VerticalSpacing>Half</VerticalSpacing>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаЗаголовокТаблицыРасширеннаяПодсказка" id="283"/>
+											<ChildItems>
+												<LabelDecoration name="ЗаголовокТаблицы" id="284">
+													<TextColor>#1C1C1F</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Идентификаторы каналов:</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ЗаголовокТаблицыКонтекстноеМеню" id="285"/>
+													<ExtendedTooltip name="ЗаголовокТаблицыРасширеннаяПодсказка" id="286"/>
+												</LabelDecoration>
+												<UsualGroup name="ГруппаПолучитьКаналы" id="287">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа получить каналы</v8:content>
+														</v8:item>
+													</Title>
+													<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<BackColor>style:ФонРезультатовПоиска</BackColor>
+													<ExtendedTooltip name="ГруппаПолучитьКаналыРасширеннаяПодсказка" id="288"/>
+													<ChildItems>
+														<Button name="ПолучитьКаналы" id="289">
+															<Type>UsualButton</Type>
+															<Width>16</Width>
+															<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+															<CommandName>0</CommandName>
+															<TextColor>style:ЦветТекстКнопки</TextColor>
+															<BackColor>style:ФонРезультатовПоиска</BackColor>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Получить каналы</v8:content>
+																</v8:item>
+															</Title>
+															<ShapeRepresentation>None</ShapeRepresentation>
+															<ExtendedTooltip name="ПолучитьКаналыРасширеннаяПодсказка" id="290"/>
+														</Button>
+													</ChildItems>
+												</UsualGroup>
+												<UsualGroup name="ГруппаДобавитьКанал" id="291">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа добавить канал</v8:content>
+														</v8:item>
+													</Title>
+													<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<BackColor>style:ФонРезультатовПоиска</BackColor>
+													<ExtendedTooltip name="ГруппаДобавитьКаналРасширеннаяПодсказка" id="292"/>
+													<ChildItems>
+														<Button name="ДобавитьКанал" id="293">
+															<Type>UsualButton</Type>
+															<Width>16</Width>
+															<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+															<CommandName>0</CommandName>
+															<TextColor>style:ЦветТекстКнопки</TextColor>
+															<BackColor>style:ФонРезультатовПоиска</BackColor>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Добавить канал</v8:content>
+																</v8:item>
+															</Title>
+															<ShapeRepresentation>None</ShapeRepresentation>
+															<ExtendedTooltip name="ДобавитьКаналРасширеннаяПодсказка" id="294"/>
+														</Button>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+										<Table name="ИдентификаторыКаналов" id="295">
+											<Representation>List</Representation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<Height>4</Height>
+											<HeightControlVariant>UseContentHeight</HeightControlVariant>
+											<AutoMaxRowsCount>false</AutoMaxRowsCount>
+											<MaxRowsCount>4</MaxRowsCount>
+											<HorizontalScrollBar>DontUse</HorizontalScrollBar>
+											<VerticalLines>false</VerticalLines>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ИдентификаторыКаналовКонтекстноеМеню" id="296"/>
+											<AutoCommandBar name="ИдентификаторыКаналовКоманднаяПанель" id="297"/>
+											<ExtendedTooltip name="ИдентификаторыКаналовРасширеннаяПодсказка" id="298"/>
+											<SearchStringAddition name="ИдентификаторыКаналовСтрокаПоиска" id="299">
+												<AdditionSource>
+													<Item>ИдентификаторыКаналов</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ИдентификаторыКаналовСтрокаПоискаКонтекстноеМеню" id="300"/>
+												<ExtendedTooltip name="ИдентификаторыКаналовСтрокаПоискаРасширеннаяПодсказка" id="301"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ИдентификаторыКаналовСостояниеПросмотра" id="302">
+												<AdditionSource>
+													<Item>ИдентификаторыКаналов</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ИдентификаторыКаналовСостояниеПросмотраКонтекстноеМеню" id="303"/>
+												<ExtendedTooltip name="ИдентификаторыКаналовСостояниеПросмотраРасширеннаяПодсказка" id="304"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ИдентификаторыКаналовУправлениеПоиском" id="305">
+												<AdditionSource>
+													<Item>ИдентификаторыКаналов</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ИдентификаторыКаналовУправлениеПоискомКонтекстноеМеню" id="306"/>
+												<ExtendedTooltip name="ИдентификаторыКаналовУправлениеПоискомРасширеннаяПодсказка" id="307"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ИдентификаторыКаналовИдентификатор" id="308">
+													<TitleBackColor>style:TableHeaderBackColor</TitleBackColor>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ContextMenu name="ИдентификаторыКаналовИдентификаторКонтекстноеМеню" id="309"/>
+													<ExtendedTooltip name="ИдентификаторыКаналовИдентификаторРасширеннаяПодсказка" id="310"/>
+												</InputField>
+												<InputField name="ИдентификаторыКаналовНаименованиеКанала" id="352">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Наименование</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="ИдентификаторыКаналовНаименованиеКаналаКонтекстноеМеню" id="353"/>
+													<ExtendedTooltip name="ИдентификаторыКаналовНаименованиеКаналаРасширеннаяПодсказка" id="354"/>
+												</InputField>
+												<InputField name="ИдентификаторыКаналовТипКанала" id="311">
+													<TitleBackColor>style:TableHeaderBackColor</TitleBackColor>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ChooseType>false</ChooseType>
+													<ContextMenu name="ИдентификаторыКаналовТипКаналаКонтекстноеМеню" id="312"/>
+													<ExtendedTooltip name="ИдентификаторыКаналовТипКаналаРасширеннаяПодсказка" id="313"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаИнструкцияIntellectDialog" id="97">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа инструкция IntellectDialog</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа инструкция telegram</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Behavior>Usual</Behavior>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаИнструкцияIntellectDialogРасширеннаяПодсказка" id="98"/>
+									<ChildItems>
+										<LabelDecoration name="Декорация3" id="99">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>60</MaxWidth>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>&lt;fontsize 12&gt;Для подключения мессенджера IntellectDialog &lt;/&gt;&lt;fontsize 12&gt;настройте внешнюю систему согласно &lt;/&gt;&lt;fontsize 12&gt;следующей &lt;/&gt;&lt;link https://intellectdialog.atlassian.net/wiki/spaces/Bazaznaniy/pages/6782989/6.+1&gt;&lt;fontsize 12&gt;инструкции&lt;/&gt;&lt;/&gt;&lt;fontsize 12&gt;.&lt;/&gt;</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="Декорация3КонтекстноеМеню" id="100"/>
+											<ExtendedTooltip name="Декорация3РасширеннаяПодсказка" id="101"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<LabelDecoration name="ДекорацияВысота" id="29">
+							<ContextMenu name="ДекорацияВысотаКонтекстноеМеню" id="30"/>
+							<ExtendedTooltip name="ДекорацияВысотаРасширеннаяПодсказка" id="31"/>
+						</LabelDecoration>
+						<UsualGroup name="ГруппаЗаписатьИПодключить" id="58">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа записать и подключить</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа записать и подключить</v8:content>
+								</v8:item>
+							</ToolTip>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Behavior>Usual</Behavior>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаЗаписатьИПодключитьРасширеннаяПодсказка" id="59"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаСозданияПодключения" id="60">
+									<Enabled>false</Enabled>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа создания подключения</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Group create connect</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа создания подключения</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Group create connect</v8:content>
+										</v8:item>
+									</ToolTip>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<BackColor>#F2F2F2</BackColor>
+									<ExtendedTooltip name="ГруппаСозданияПодключенияРасширеннаяПодсказка" id="61"/>
+									<ChildItems>
+										<Button name="ПодключитьМессенджер" id="62">
+											<Type>UsualButton</Type>
+											<Width>16</Width>
+											<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+											<CommandName>0</CommandName>
+											<BackColor>#F2F2F2</BackColor>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Подключить</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Connect</v8:content>
+												</v8:item>
+											</Title>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<ExtendedTooltip name="ПодключитьМессенджерРасширеннаяПодсказка" id="63"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаСохранитьИЗакрыть" id="64">
+									<Title>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Group card toadd</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа сохранить и закрыть</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа сохранить текст заметки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Group save text notes</v8:content>
+										</v8:item>
+									</ToolTip>
+									<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+									<GroupVerticalAlign>Bottom</GroupVerticalAlign>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<BackColor>style:ФонРезультатовПоиска</BackColor>
+									<ExtendedTooltip name="ГруппаСохранитьИЗакрытьРасширеннаяПодсказка" id="65"/>
+									<ChildItems>
+										<Button name="Сохранить" id="66">
+											<Type>UsualButton</Type>
+											<DefaultButton>true</DefaultButton>
+											<Width>15</Width>
+											<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+											<CommandName>0</CommandName>
+											<TextColor>style:ЦветТекстКнопки</TextColor>
+											<Font ref="style:РазделВариантовОтчетовШрифт" height="10" kind="StyleItem"/>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сохранить</v8:content>
+												</v8:item>
+											</Title>
+											<ShapeRepresentation>None</ShapeRepresentation>
+											<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="67"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаУдалить" id="153">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа удалить</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа удалить</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Behavior>Usual</Behavior>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаУдалитьРасширеннаяПодсказка" id="154"/>
+							<ChildItems>
+								<Button name="УдалитьВнешнююСистему" id="155">
+									<Type>UsualButton</Type>
+									<Width>15</Width>
+									<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+									<CommandName>0</CommandName>
+									<TextColor>#FF0000</TextColor>
+									<BackColor>#FF0000</BackColor>
+									<Font ref="style:РазделВариантовОтчетовШрифт" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Удалить</v8:content>
+										</v8:item>
+									</Title>
+									<ShapeRepresentation>None</ShapeRepresentation>
+									<ExtendedTooltip name="УдалитьВнешнююСистемуРасширеннаяПодсказка" id="156"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="КаналПривлечения" id="1000001">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Канал привлечения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.КаналыПривлечения</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РекламныйИсточник" id="1000002">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рекламный источник</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.РекламныеИсточники</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СоздаватьЗаявкиПриОтветеПослеПаузы" id="1000003">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создавать заявки при ответе после паузы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КоличествоЧасовПаузыПриОтвете" id="1000004">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество часов паузы при ответе</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>3</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СоздаватьЗаявкиПриОтветеНаРассылкуБота" id="1000005">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создавать заявки при ответе на рассылку бота</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<BaseForm version="2.20">
+		<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+		<HorizontalAlign>Center</HorizontalAlign>
+		<ConversationsRepresentation>DontShow</ConversationsRepresentation>
+		<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<Autofill>false</Autofill>
+		</AutoCommandBar>
+		<ChildItems>
+			<UsualGroup name="ГруппаВыравнивание" id="1">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа выравнивание</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>Group alignment</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа выравнивание</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>Group alignment</v8:content>
+					</v8:item>
+				</ToolTip>
+				<HorizontalStretch>false</HorizontalStretch>
+				<VerticalStretch>false</VerticalStretch>
+				<Group>AlwaysHorizontal</Group>
+				<VerticalSpacing>Single</VerticalSpacing>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаВыравниваниеРасширеннаяПодсказка" id="2"/>
+				<ChildItems>
+					<UsualGroup name="ГруппаЛеваяКолонка" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа левая колонка</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа левая колонка</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Width>25</Width>
+						<VerticalStretch>true</VerticalStretch>
+						<Group>Vertical</Group>
+						<VerticalSpacing>Double</VerticalSpacing>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<BackColor>style:БудущиеПодпискиЦвет</BackColor>
+						<ExtendedTooltip name="ГруппаЛеваяКолонкаРасширеннаяПодсказка" id="4"/>
+						<ChildItems>
+							<PictureDecoration name="Логотип" id="5">
+								<Width>25</Width>
+								<Height>5</Height>
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Логотип</v8:content>
+									</v8:item>
+								</Title>
+								<PictureSize>Proportionally</PictureSize>
+								<Zoomable>true</Zoomable>
+								<ContextMenu name="ЛоготипКонтекстноеМеню" id="6"/>
+								<ExtendedTooltip name="ЛоготипРасширеннаяПодсказка" id="7"/>
+							</PictureDecoration>
+							<LabelDecoration name="НазваниеИнтеграции" id="8">
+								<Width>25</Width>
+								<Font ref="style:РазделВариантовОтчетовШрифт" height="17" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>IntellectDialog</v8:content>
+									</v8:item>
+								</Title>
+								<ContextMenu name="НазваниеИнтеграцииКонтекстноеМеню" id="9"/>
+								<ExtendedTooltip name="НазваниеИнтеграцииРасширеннаяПодсказка" id="10"/>
+							</LabelDecoration>
+							<LabelDecoration name="ОписаниеИнтеграции" id="11">
+								<Width>25</Width>
+								<Font ref="style:РазделВариантовОтчетовШрифт" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Платформа автоматизации персонализированного маркетинга</v8:content>
+									</v8:item>
+								</Title>
+								<ContextMenu name="ОписаниеИнтеграцииКонтекстноеМеню" id="12"/>
+								<ExtendedTooltip name="ОписаниеИнтеграцииРасширеннаяПодсказка" id="13"/>
+							</LabelDecoration>
+							<CheckBoxField name="Используется" id="14">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Используется</v8:content>
+									</v8:item>
+								</Title>
+								<TitleLocation>Right</TitleLocation>
+								<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+								<CheckBoxType>Switcher</CheckBoxType>
+								<ContextMenu name="ИспользуетсяКонтекстноеМеню" id="15"/>
+								<ExtendedTooltip name="ИспользуетсяРасширеннаяПодсказка" id="16"/>
+							</CheckBoxField>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="ГруппаПраваяКолонка" id="17">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Основная информация</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Main information</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>en</v8:lang>
+								<v8:content>Group left speaker</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа правая колонка</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Vertical</Group>
+						<HorizontalAlign>Left</HorizontalAlign>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаПраваяКолонкаРасширеннаяПодсказка" id="18"/>
+						<ChildItems>
+							<UsualGroup name="СтраницаНастройкиСистемныхПараметров" id="68">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Страница настройки системных параметров</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Page settings system parameters</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Страница настройки системных параметров</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Page settings system parameters</v8:content>
+									</v8:item>
+								</ToolTip>
+								<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+								<Group>Vertical</Group>
+								<VerticalSpacing>Single</VerticalSpacing>
+								<Behavior>Usual</Behavior>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="СтраницаНастройкиСистемныхПараметровРасширеннаяПодсказка" id="69"/>
+								<ChildItems>
+									<LabelDecoration name="ДекорацияЗаголовокОшибкаПодключения" id="70">
+										<Font ref="style:РазделВариантовОтчетовШрифт" height="12" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Для подключения мессенджера необходимо:</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>For connecting a messenger you need:</v8:content>
+											</v8:item>
+										</Title>
+										<ContextMenu name="ДекорацияЗаголовокОшибкаПодключенияКонтекстноеМеню" id="71"/>
+										<ExtendedTooltip name="ДекорацияЗаголовокОшибкаПодключенияРасширеннаяПодсказка" id="72"/>
+									</LabelDecoration>
+									<UsualGroup name="ГруппаПроверкаАвторизацииЛК" id="73">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа проверка авторизации ЛК</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Group LC authorization check</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа проверка авторизации ЛК</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Group LC authorization check</v8:content>
+											</v8:item>
+										</ToolTip>
+										<VerticalSpacing>Double</VerticalSpacing>
+										<Behavior>Usual</Behavior>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаПроверкаАвторизацииЛКРасширеннаяПодсказка" id="74"/>
+										<ChildItems>
+											<PictureDecoration name="ДекорацияЗначокИнформации1" id="75">
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Декорация значок информации1</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Scenery Information Icon1</v8:content>
+													</v8:item>
+												</Title>
+												<GroupVerticalAlign>Center</GroupVerticalAlign>
+												<ContextMenu name="ДекорацияЗначокИнформации1КонтекстноеМеню" id="76"/>
+												<ExtendedTooltip name="ДекорацияЗначокИнформации1РасширеннаяПодсказка" id="77"/>
+											</PictureDecoration>
+											<LabelDecoration name="ДекорацияВходВЛК" id="78">
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<MaxWidth>41</MaxWidth>
+												<HorizontalStretch>true</HorizontalStretch>
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Получить доступ к личному кабинету пользователя 1С:Фитнес клуб  </v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Get access to 1C: Fitness Club user account</v8:content>
+													</v8:item>
+												</Title>
+												<ContextMenu name="ДекорацияВходВЛККонтекстноеМеню" id="79"/>
+												<ExtendedTooltip name="ДекорацияВходВЛКРасширеннаяПодсказка" id="80"/>
+											</LabelDecoration>
+											<UsualGroup name="ГруппаКнопкаЗарегистрироваться" id="81">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа кнопка зарегистрироваться</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Group button signup</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа кнопка зарегистрироваться</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Group button signup</v8:content>
+													</v8:item>
+												</ToolTip>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<BackColor>style:ФонРезультатовПоиска</BackColor>
+												<ExtendedTooltip name="ГруппаКнопкаЗарегистрироватьсяРасширеннаяПодсказка" id="82"/>
+												<ChildItems>
+													<Button name="КнопкаЗарегистрироваться" id="83">
+														<Type>UsualButton</Type>
+														<Width>16</Width>
+														<MaxWidth>60</MaxWidth>
+														<CommandName>0</CommandName>
+														<TextColor>style:ЦветТекстКнопки</TextColor>
+														<BackColor>style:ФонРезультатовПоиска</BackColor>
+														<ShapeRepresentation>None</ShapeRepresentation>
+														<ExtendedTooltip name="КнопкаЗарегистрироватьсяРасширеннаяПодсказка" id="84"/>
+													</Button>
+												</ChildItems>
+											</UsualGroup>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаПроверкаВнешнейПубликации" id="85">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Внешняя публикация не настроена</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>External publication is not configured</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа проверка внешней публикации</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Group check external publication</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Behavior>Usual</Behavior>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаПроверкаВнешнейПубликацииРасширеннаяПодсказка" id="86"/>
+										<ChildItems>
+											<PictureDecoration name="ДекорацияЗначокИнформации2" id="87">
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Декорация значок информации2</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Decoration info icon2</v8:content>
+													</v8:item>
+												</Title>
+												<GroupVerticalAlign>Center</GroupVerticalAlign>
+												<ContextMenu name="ДекорацияЗначокИнформации2КонтекстноеМеню" id="88"/>
+												<ExtendedTooltip name="ДекорацияЗначокИнформации2РасширеннаяПодсказка" id="89"/>
+											</PictureDecoration>
+											<LabelDecoration name="ДекорацияНастройкаВС" id="90">
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<MaxWidth>41</MaxWidth>
+												<HorizontalStretch>true</HorizontalStretch>
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Указать путь внешней публикации.  </v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Specify an external publication path.</v8:content>
+													</v8:item>
+												</Title>
+												<ContextMenu name="ДекорацияНастройкаВСКонтекстноеМеню" id="91"/>
+												<ExtendedTooltip name="ДекорацияНастройкаВСРасширеннаяПодсказка" id="92"/>
+											</LabelDecoration>
+											<UsualGroup name="ГруппаКнопкавнешняяПубликация" id="93">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа кнопка зарегистрироваться</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Group button signup</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа кнопка зарегистрироваться</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Group button signup</v8:content>
+													</v8:item>
+												</ToolTip>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<BackColor>style:ImportantColor</BackColor>
+												<ExtendedTooltip name="ГруппаКнопкавнешняяПубликацияРасширеннаяПодсказка" id="94"/>
+												<ChildItems>
+													<Button name="КомандаНастроитьВнешнююПубликацию" id="95">
+														<Type>UsualButton</Type>
+														<Width>16</Width>
+														<CommandName>0</CommandName>
+														<TextColor>style:ЦветТекстКнопки</TextColor>
+														<BackColor>style:ФонРезультатовПоиска</BackColor>
+														<ShapeRepresentation>None</ShapeRepresentation>
+														<ExtendedTooltip name="КомандаНастроитьВнешнююПубликациюРасширеннаяПодсказка" id="96"/>
+													</Button>
+												</ChildItems>
+											</UsualGroup>
+										</ChildItems>
+									</UsualGroup>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="ГруппаОбщая" id="24">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа общая</v8:content>
+									</v8:item>
+								</Title>
+								<Group>Vertical</Group>
+								<Behavior>Usual</Behavior>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаОбщаяРасширеннаяПодсказка" id="25"/>
+								<ChildItems>
+									<InputField name="ApiToken" id="36">
+										<TitleLocation>Left</TitleLocation>
+										<ContextMenu name="ApiTokenКонтекстноеМеню" id="37"/>
+										<ExtendedTooltip name="ApiTokenРасширеннаяПодсказка" id="38"/>
+									</InputField>
+									<InputField name="СтруктурнаяЕдиница" id="26">
+										<TitleLocation>Left</TitleLocation>
+										<ContextMenu name="СтруктурнаяЕдиницаКонтекстноеМеню" id="27"/>
+										<ExtendedTooltip name="СтруктурнаяЕдиницаРасширеннаяПодсказка" id="28"/>
+									</InputField>
+									<InputField name="СегментСотрудников" id="157">
+										<TitleLocation>Left</TitleLocation>
+										<ContextMenu name="СегментСотрудниковКонтекстноеМеню" id="158"/>
+										<ExtendedTooltip name="СегментСотрудниковРасширеннаяПодсказка" id="159"/>
+									</InputField>
+									<InputField name="СегментСотрудниковСПравомЧтения" id="422">
+										<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+										<ContextMenu name="СегментСотрудниковСПравомЧтенияКонтекстноеМеню" id="423"/>
+										<ExtendedTooltip name="СегментСотрудниковСПравомЧтенияРасширеннаяПодсказка" id="424"/>
+									</InputField>
+									<InputField name="ИдОператора" id="117">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Идентификатор оператора</v8:content>
+											</v8:item>
+										</Title>
+										<TitleLocation>Left</TitleLocation>
+										<ContextMenu name="ИдОператораКонтекстноеМеню" id="118"/>
+										<ExtendedTooltip name="ИдОператораРасширеннаяПодсказка" id="119"/>
+									</InputField>
+									<CheckBoxField name="НеСоздаватьЗаявку" id="163">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Не создавать заявки</v8:content>
+											</v8:item>
+										</Title>
+										<TitleLocation>Left</TitleLocation>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>При получении сообщения от неизвестного контакта не будет создана заявка</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>When receiving a message from an unknown contact, a request will not be created</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ToolTipRepresentation>Button</ToolTipRepresentation>
+										<CheckBoxType>Switcher</CheckBoxType>
+										<ContextMenu name="НеСоздаватьЗаявкуКонтекстноеМеню" id="164"/>
+										<ExtendedTooltip name="НеСоздаватьЗаявкуРасширеннаяПодсказка" id="165"/>
+									</CheckBoxField>
+									<UsualGroup name="НастройкиДиалогов" id="166">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Настройки диалогов</v8:content>
+											</v8:item>
+										</Title>
+										<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+										<Group>Vertical</Group>
+										<VerticalSpacing>Half</VerticalSpacing>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowLeftMargin>false</ShowLeftMargin>
+										<ExtendedTooltip name="НастройкиДиалоговРасширеннаяПодсказка" id="167"/>
+										<ChildItems>
+											<UsualGroup name="ГруппаВозобновлениеДиалога" id="168">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа открытый диалог</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа возобновление диалога</v8:content>
+													</v8:item>
+												</ToolTip>
+												<Group>AlwaysHorizontal</Group>
+												<HorizontalSpacing>Half</HorizontalSpacing>
+												<Behavior>Usual</Behavior>
+												<Representation>NormalSeparation</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ThroughAlign>Use</ThroughAlign>
+												<ExtendedTooltip name="ГруппаВозобновлениеДиалогаРасширеннаяПодсказка" id="169"/>
+												<ChildItems>
+													<InputField name="ВремяВозобновленияДиалогаЧасы" id="170">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Время возобноления закрытого диалога</v8:content>
+															</v8:item>
+														</Title>
+														<TitleLocation>Left</TitleLocation>
+														<AutoMaxWidth>false</AutoMaxWidth>
+														<MaxWidth>4</MaxWidth>
+														<EditFormat>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>ЧН=</v8:content>
+															</v8:item>
+														</EditFormat>
+														<ContextMenu name="ВремяВозобновленияДиалогаЧасыКонтекстноеМеню" id="171"/>
+														<ExtendedTooltip name="ВремяВозобновленияДиалогаЧасыРасширеннаяПодсказка" id="172"/>
+													</InputField>
+													<LabelDecoration name="ВозобновлениеДиалогаДекорацияЧасы" id="173">
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>ч.</v8:content>
+															</v8:item>
+														</Title>
+														<ContextMenu name="ВозобновлениеДиалогаДекорацияЧасыКонтекстноеМеню" id="174"/>
+														<ExtendedTooltip name="ВозобновлениеДиалогаДекорацияЧасыРасширеннаяПодсказка" id="175"/>
+													</LabelDecoration>
+													<InputField name="ВремяВозобновленияДиалогаМинуты" id="176">
+														<TitleLocation>None</TitleLocation>
+														<AutoMaxWidth>false</AutoMaxWidth>
+														<MaxWidth>4</MaxWidth>
+														<EditFormat>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>ЧН=</v8:content>
+															</v8:item>
+														</EditFormat>
+														<ContextMenu name="ВремяВозобновленияДиалогаМинутыКонтекстноеМеню" id="177"/>
+														<ExtendedTooltip name="ВремяВозобновленияДиалогаМинутыРасширеннаяПодсказка" id="178"/>
+													</InputField>
+													<LabelDecoration name="ВозобновлениеДиалогаДекорацияМинуты" id="179">
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>мин.</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTipRepresentation>Button</ToolTipRepresentation>
+														<ContextMenu name="ВозобновлениеДиалогаДекорацияМинутыКонтекстноеМеню" id="180"/>
+														<ExtendedTooltip name="ВозобновлениеДиалогаДекорацияМинутыРасширеннаяПодсказка" id="181"/>
+													</LabelDecoration>
+												</ChildItems>
+											</UsualGroup>
+											<UsualGroup name="НастройкиАвтоматическогоЗакрытияДиалогов" id="182">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Автоматическое закрытие диалогов</v8:content>
+													</v8:item>
+												</Title>
+												<TitleFont ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+												<Group>Vertical</Group>
+												<VerticalSpacing>Half</VerticalSpacing>
+												<Behavior>Usual</Behavior>
+												<Representation>NormalSeparation</Representation>
+												<ThroughAlign>Use</ThroughAlign>
+												<ExtendedTooltip name="НастройкиАвтоматическогоЗакрытияДиалоговРасширеннаяПодсказка" id="183"/>
+												<ChildItems>
+													<UsualGroup name="ГруппаОткрытыйДиалог" id="184">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Группа открытый диалог</v8:content>
+															</v8:item>
+														</Title>
+														<Group>AlwaysHorizontal</Group>
+														<HorizontalSpacing>Half</HorizontalSpacing>
+														<Behavior>Usual</Behavior>
+														<Representation>None</Representation>
+														<ShowTitle>false</ShowTitle>
+														<ExtendedTooltip name="ГруппаОткрытыйДиалогРасширеннаяПодсказка" id="185"/>
+														<ChildItems>
+															<InputField name="ВремяЗакрытияОткрытогоДиалогаЧасы" id="186">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Время закрытия открытого диалога</v8:content>
+																	</v8:item>
+																</Title>
+																<TitleLocation>Left</TitleLocation>
+																<AutoMaxWidth>false</AutoMaxWidth>
+																<MaxWidth>4</MaxWidth>
+																<EditFormat>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>ЧН=</v8:content>
+																	</v8:item>
+																</EditFormat>
+																<ContextMenu name="ВремяЗакрытияОткрытогоДиалогаЧасыКонтекстноеМеню" id="187"/>
+																<ExtendedTooltip name="ВремяЗакрытияОткрытогоДиалогаЧасыРасширеннаяПодсказка" id="188"/>
+															</InputField>
+															<LabelDecoration name="ОткрытыйДиалогДекорацияЧасы" id="189">
+																<Title formatted="false">
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>ч.</v8:content>
+																	</v8:item>
+																</Title>
+																<ContextMenu name="ОткрытыйДиалогДекорацияЧасыКонтекстноеМеню" id="190"/>
+																<ExtendedTooltip name="ОткрытыйДиалогДекорацияЧасыРасширеннаяПодсказка" id="191"/>
+															</LabelDecoration>
+															<InputField name="ВремяЗакрытияОткрытогоДиалогаМинуты" id="192">
+																<TitleLocation>None</TitleLocation>
+																<AutoMaxWidth>false</AutoMaxWidth>
+																<MaxWidth>4</MaxWidth>
+																<EditFormat>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>ЧН=</v8:content>
+																	</v8:item>
+																</EditFormat>
+																<ContextMenu name="ВремяЗакрытияОткрытогоДиалогаМинутыКонтекстноеМеню" id="193"/>
+																<ExtendedTooltip name="ВремяЗакрытияОткрытогоДиалогаМинутыРасширеннаяПодсказка" id="194"/>
+															</InputField>
+															<LabelDecoration name="ОткрытыйДиалогДекорацияМинуты" id="195">
+																<Title formatted="false">
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>мин.</v8:content>
+																	</v8:item>
+																</Title>
+																<ToolTip>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Время, по прошествии которого, диалог будет закрыт автоматически.
+Диалоги без ответа не будут закрыты автоматически.
+Чтобы отключить автоматическое закрытие диалогов, оставьте поля пустыми.</v8:content>
+																	</v8:item>
+																</ToolTip>
+																<ToolTipRepresentation>Button</ToolTipRepresentation>
+																<ContextMenu name="ОткрытыйДиалогДекорацияМинутыКонтекстноеМеню" id="196"/>
+																<ExtendedTooltip name="ОткрытыйДиалогДекорацияМинутыРасширеннаяПодсказка" id="197"/>
+															</LabelDecoration>
+														</ChildItems>
+													</UsualGroup>
+													<UsualGroup name="ГруппаОтложенныйДиалог" id="198">
+														<Group>AlwaysHorizontal</Group>
+														<HorizontalSpacing>Half</HorizontalSpacing>
+														<Behavior>Usual</Behavior>
+														<Representation>None</Representation>
+														<ShowTitle>false</ShowTitle>
+														<ExtendedTooltip name="ГруппаОтложенныйДиалогРасширеннаяПодсказка" id="199"/>
+														<ChildItems>
+															<InputField name="ВремяЗакрытияОтложенногоДиалогаЧасы" id="200">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Время закрытия отложенного диалога</v8:content>
+																	</v8:item>
+																</Title>
+																<TitleLocation>Left</TitleLocation>
+																<AutoMaxWidth>false</AutoMaxWidth>
+																<MaxWidth>4</MaxWidth>
+																<EditFormat>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>ЧН=</v8:content>
+																	</v8:item>
+																</EditFormat>
+																<ContextMenu name="ВремяЗакрытияОтложенногоДиалогаЧасыКонтекстноеМеню" id="201"/>
+																<ExtendedTooltip name="ВремяЗакрытияОтложенногоДиалогаЧасыРасширеннаяПодсказка" id="202"/>
+															</InputField>
+															<LabelDecoration name="ОтложенныйДиалогДекорацияЧасы" id="203">
+																<Title formatted="false">
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>ч.</v8:content>
+																	</v8:item>
+																</Title>
+																<ContextMenu name="ОтложенныйДиалогДекорацияЧасыКонтекстноеМеню" id="204"/>
+																<ExtendedTooltip name="ОтложенныйДиалогДекорацияЧасыРасширеннаяПодсказка" id="205"/>
+															</LabelDecoration>
+															<InputField name="ВремяЗакрытияОтложенногоДиалогаМинуты" id="206">
+																<TitleLocation>None</TitleLocation>
+																<AutoMaxWidth>false</AutoMaxWidth>
+																<MaxWidth>4</MaxWidth>
+																<EditFormat>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>ЧН=</v8:content>
+																	</v8:item>
+																</EditFormat>
+																<ContextMenu name="ВремяЗакрытияОтложенногоДиалогаМинутыКонтекстноеМеню" id="207"/>
+																<ExtendedTooltip name="ВремяЗакрытияОтложенногоДиалогаМинутыРасширеннаяПодсказка" id="208"/>
+															</InputField>
+															<LabelDecoration name="ОтложенныйДиалогДекорацияМинуты" id="209">
+																<Title formatted="false">
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>мин.</v8:content>
+																	</v8:item>
+																</Title>
+																<ToolTipRepresentation>Button</ToolTipRepresentation>
+																<ContextMenu name="ОтложенныйДиалогДекорацияМинутыКонтекстноеМеню" id="210"/>
+																<ExtendedTooltip name="ОтложенныйДиалогДекорацияМинутыРасширеннаяПодсказка" id="211"/>
+															</LabelDecoration>
+														</ChildItems>
+													</UsualGroup>
+												</ChildItems>
+											</UsualGroup>
+											<UsualGroup name="ГруппаНазначениеОператоров" id="212">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Автоматическое назначение операторов</v8:content>
+													</v8:item>
+												</Title>
+												<TitleFont ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа назначение операторов</v8:content>
+													</v8:item>
+												</ToolTip>
+												<Group>Vertical</Group>
+												<VerticalSpacing>OneAndHalf</VerticalSpacing>
+												<Behavior>Usual</Behavior>
+												<Representation>NormalSeparation</Representation>
+												<ThroughAlign>Use</ThroughAlign>
+												<ExtendedTooltip name="ГруппаНазначениеОператоровРасширеннаяПодсказка" id="213"/>
+												<ChildItems>
+													<CheckBoxField name="ИспользоватьАвтоматическоеНазначениеОператоров" id="214">
+														<TitleLocation>Left</TitleLocation>
+														<CheckBoxType>Switcher</CheckBoxType>
+														<ContextMenu name="ИспользоватьАвтоматическоеНазначениеОператоровКонтекстноеМеню" id="215"/>
+														<ExtendedTooltip name="ИспользоватьАвтоматическоеНазначениеОператоровРасширеннаяПодсказка" id="216"/>
+													</CheckBoxField>
+													<UsualGroup name="НастройкиНазначенияОператоров" id="217">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Настройки назначения операторов</v8:content>
+															</v8:item>
+														</Title>
+														<Group>Vertical</Group>
+														<VerticalSpacing>Half</VerticalSpacing>
+														<Behavior>Usual</Behavior>
+														<Representation>None</Representation>
+														<ShowTitle>false</ShowTitle>
+														<ExtendedTooltip name="НастройкиНазначенияОператоровРасширеннаяПодсказка" id="218"/>
+														<ChildItems>
+															<InputField name="ПравилоНазначенияОператоров" id="219">
+																<TitleLocation>Left</TitleLocation>
+																<AutoMaxWidth>false</AutoMaxWidth>
+																<MaxWidth>20</MaxWidth>
+																<ListChoiceMode>true</ListChoiceMode>
+																<ChoiceList>
+																	<xr:Item>
+																		<xr:Presentation/>
+																		<xr:CheckState>0</xr:CheckState>
+																		<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																			<Presentation>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>по очереди</v8:content>
+																				</v8:item>
+																			</Presentation>
+																			<Value xsi:type="xr:DesignTimeRef">Enum.ПравилаНазначенияОператоров.EnumValue.ПоОчереди</Value>
+																		</xr:Value>
+																	</xr:Item>
+																	<xr:Item>
+																		<xr:Presentation/>
+																		<xr:CheckState>0</xr:CheckState>
+																		<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																			<Presentation>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>по приоритету</v8:content>
+																				</v8:item>
+																			</Presentation>
+																			<Value xsi:type="xr:DesignTimeRef">Enum.ПравилаНазначенияОператоров.EnumValue.ПоПриоритету</Value>
+																		</xr:Value>
+																	</xr:Item>
+																	<xr:Item>
+																		<xr:Presentation/>
+																		<xr:CheckState>0</xr:CheckState>
+																		<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																			<Presentation>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>по загруженности</v8:content>
+																				</v8:item>
+																			</Presentation>
+																			<Value xsi:type="xr:DesignTimeRef">Enum.ПравилаНазначенияОператоров.EnumValue.ПоЗагруженности</Value>
+																		</xr:Value>
+																	</xr:Item>
+																	<xr:Item>
+																		<xr:Presentation/>
+																		<xr:CheckState>0</xr:CheckState>
+																		<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																			<Presentation>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>оператор последнего диалога</v8:content>
+																				</v8:item>
+																			</Presentation>
+																			<Value xsi:type="xr:DesignTimeRef">Enum.ПравилаНазначенияОператоров.EnumValue.ОператорПоследнегоДиалога</Value>
+																		</xr:Value>
+																	</xr:Item>
+																</ChoiceList>
+																<ContextMenu name="ПравилоНазначенияОператоровКонтекстноеМеню" id="220"/>
+																<ExtendedTooltip name="ПравилоНазначенияОператоровРасширеннаяПодсказка" id="221"/>
+															</InputField>
+															<UsualGroup name="ГруппаВремяНаПервыйОтвет" id="222">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Группа время на первый ответ</v8:content>
+																	</v8:item>
+																</Title>
+																<Group>AlwaysHorizontal</Group>
+																<HorizontalSpacing>Half</HorizontalSpacing>
+																<Behavior>Usual</Behavior>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="ГруппаВремяНаПервыйОтветРасширеннаяПодсказка" id="223"/>
+																<ChildItems>
+																	<InputField name="ВремяНаПервыйОтветЧасы" id="224">
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Время на первый ответ</v8:content>
+																			</v8:item>
+																		</Title>
+																		<TitleLocation>Left</TitleLocation>
+																		<AutoMaxWidth>false</AutoMaxWidth>
+																		<MaxWidth>4</MaxWidth>
+																		<EditFormat>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>ЧН=</v8:content>
+																			</v8:item>
+																		</EditFormat>
+																		<ContextMenu name="ВремяНаПервыйОтветЧасыКонтекстноеМеню" id="225"/>
+																		<ExtendedTooltip name="ВремяНаПервыйОтветЧасыРасширеннаяПодсказка" id="226"/>
+																	</InputField>
+																	<LabelDecoration name="ОжиданиеОтветаДекорацияЧасы" id="227">
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>ч.</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="ОжиданиеОтветаДекорацияЧасыКонтекстноеМеню" id="228"/>
+																		<ExtendedTooltip name="ОжиданиеОтветаДекорацияЧасыРасширеннаяПодсказка" id="229"/>
+																	</LabelDecoration>
+																	<InputField name="ВремяНаПервыйОтветМинуты" id="230">
+																		<TitleLocation>None</TitleLocation>
+																		<AutoMaxWidth>false</AutoMaxWidth>
+																		<MaxWidth>4</MaxWidth>
+																		<EditFormat>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>ЧН=</v8:content>
+																			</v8:item>
+																		</EditFormat>
+																		<ContextMenu name="ВремяНаПервыйОтветМинутыКонтекстноеМеню" id="231"/>
+																		<ExtendedTooltip name="ВремяНаПервыйОтветМинутыРасширеннаяПодсказка" id="232"/>
+																	</InputField>
+																	<LabelDecoration name="ОжиданиеОтветаДекорацияМинуты" id="233">
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>мин.</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ToolTip>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Если оператор не успеет ответить клиенту в течение указанного промежутка времени, диалог будет переведен на другого сотрудника</v8:content>
+																			</v8:item>
+																		</ToolTip>
+																		<ToolTipRepresentation>Button</ToolTipRepresentation>
+																		<ContextMenu name="ОжиданиеОтветаДекорацияМинутыКонтекстноеМеню" id="234"/>
+																		<ExtendedTooltip name="ОжиданиеОтветаДекорацияМинутыРасширеннаяПодсказка" id="235"/>
+																	</LabelDecoration>
+																</ChildItems>
+															</UsualGroup>
+															<CheckBoxField name="ПроверятьДоступностьОператора" id="236">
+																<TitleLocation>Left</TitleLocation>
+																<ToolTip>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Диалог будет назначен оператору, только если он авторизован в системе</v8:content>
+																	</v8:item>
+																</ToolTip>
+																<ToolTipRepresentation>Button</ToolTipRepresentation>
+																<CheckBoxType>Switcher</CheckBoxType>
+																<ContextMenu name="ПроверятьДоступностьОператораКонтекстноеМеню" id="237"/>
+																<ExtendedTooltip name="ПроверятьДоступностьОператораРасширеннаяПодсказка" id="238"/>
+															</CheckBoxField>
+															<UsualGroup name="КоманднаяПанельПорядокОператоров" id="239">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Операторы диалогов</v8:content>
+																	</v8:item>
+																</Title>
+																<HorizontalStretch>true</HorizontalStretch>
+																<Group>AlwaysHorizontal</Group>
+																<Behavior>Usual</Behavior>
+																<Representation>None</Representation>
+																<ExtendedTooltip name="КоманднаяПанельПорядокОператоровРасширеннаяПодсказка" id="240"/>
+																<ChildItems>
+																	<Button name="ДобавитьОператора" id="241">
+																		<Type>UsualButton</Type>
+																		<CommandName>0</CommandName>
+																		<Picture>
+																			<xr:Ref>CommonPicture.ДобавитьДополнительный</xr:Ref>
+																			<xr:LoadTransparent>true</xr:LoadTransparent>
+																		</Picture>
+																		<ShapeRepresentation>None</ShapeRepresentation>
+																		<ExtendedTooltip name="ДобавитьОператораРасширеннаяПодсказка" id="242"/>
+																	</Button>
+																	<UsualGroup name="ГруппаИнтервал" id="243">
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Группа интервал</v8:content>
+																			</v8:item>
+																		</Title>
+																		<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+																		<Group>AlwaysHorizontal</Group>
+																		<HorizontalSpacing>Double</HorizontalSpacing>
+																		<Behavior>Usual</Behavior>
+																		<Representation>None</Representation>
+																		<ShowTitle>false</ShowTitle>
+																		<ExtendedTooltip name="ГруппаИнтервалРасширеннаяПодсказка" id="244"/>
+																		<ChildItems>
+																			<Button name="ЗаполнитьПоСегменту" id="245">
+																				<Type>UsualButton</Type>
+																				<CommandName>0</CommandName>
+																				<Title>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Заполнить по сегменту</v8:content>
+																					</v8:item>
+																				</Title>
+																				<ShapeRepresentation>None</ShapeRepresentation>
+																				<ExtendedTooltip name="ЗаполнитьПоСегментуРасширеннаяПодсказка" id="246"/>
+																			</Button>
+																			<UsualGroup name="ГруппаКнопкиПеремещения" id="247">
+																				<Title>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Группа кнопки перемещения</v8:content>
+																					</v8:item>
+																				</Title>
+																				<ToolTip>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Группа кнопки перемещения</v8:content>
+																					</v8:item>
+																				</ToolTip>
+																				<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+																				<Group>AlwaysHorizontal</Group>
+																				<HorizontalSpacing>None</HorizontalSpacing>
+																				<Behavior>Usual</Behavior>
+																				<Representation>None</Representation>
+																				<ShowTitle>false</ShowTitle>
+																				<ExtendedTooltip name="ГруппаКнопкиПеремещенияРасширеннаяПодсказка" id="248"/>
+																				<ChildItems>
+																					<Button name="ПорядокОператоровПереместитьВверх" id="249">
+																						<Type>UsualButton</Type>
+																						<Representation>Picture</Representation>
+																						<CommandName>0</CommandName>
+																						<Picture>
+																							<xr:Ref>CommonPicture.НоваяСтрелкаВверх</xr:Ref>
+																							<xr:LoadTransparent>true</xr:LoadTransparent>
+																						</Picture>
+																						<RepresentationInContextMenu>OnlyInContextMenu</RepresentationInContextMenu>
+																						<ShapeRepresentation>None</ShapeRepresentation>
+																						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+																						<ExtendedTooltip name="ПорядокОператоровПереместитьВверхРасширеннаяПодсказка" id="250"/>
+																					</Button>
+																					<Button name="ПорядокОператоровПереместитьВниз" id="251">
+																						<Type>UsualButton</Type>
+																						<Representation>Picture</Representation>
+																						<CommandName>0</CommandName>
+																						<Picture>
+																							<xr:Ref>CommonPicture.НоваяСтрелкаВниз</xr:Ref>
+																							<xr:LoadTransparent>true</xr:LoadTransparent>
+																						</Picture>
+																						<RepresentationInContextMenu>OnlyInContextMenu</RepresentationInContextMenu>
+																						<ShapeRepresentation>None</ShapeRepresentation>
+																						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+																						<ExtendedTooltip name="ПорядокОператоровПереместитьВнизРасширеннаяПодсказка" id="252"/>
+																					</Button>
+																				</ChildItems>
+																			</UsualGroup>
+																		</ChildItems>
+																	</UsualGroup>
+																</ChildItems>
+															</UsualGroup>
+															<Table name="ПорядокОператоров" id="253">
+																<Representation>List</Representation>
+																<Height>4</Height>
+																<MaxHeight>10</MaxHeight>
+																<HeightControlVariant>UseContentHeight</HeightControlVariant>
+																<AutoMaxRowsCount>false</AutoMaxRowsCount>
+																<MaxRowsCount>7</MaxRowsCount>
+																<Header>false</Header>
+																<VerticalLines>false</VerticalLines>
+																<AutoInsertNewRow>true</AutoInsertNewRow>
+																<VerticalStretch>false</VerticalStretch>
+																<EnableStartDrag>true</EnableStartDrag>
+																<EnableDrag>true</EnableDrag>
+																<RowFilter xsi:nil="true"/>
+																<ContextMenu name="ПорядокОператоровКонтекстноеМеню" id="254">
+																	<Autofill>false</Autofill>
+																	<ChildItems>
+																		<ButtonGroup name="ПорядокОператоровКонтекстноеМенюГруппаСоздать" id="387">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Порядок операторов контекстное меню группа создать</v8:content>
+																				</v8:item>
+																			</Title>
+																			<ToolTip>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Порядок операторов контекстное меню группа создать</v8:content>
+																				</v8:item>
+																			</ToolTip>
+																			<ExtendedTooltip name="ПорядокОператоровКонтекстноеМенюГруппаСоздатьРасширеннаяПодсказка" id="388"/>
+																			<ChildItems>
+																				<Button name="ДобавитьОператора1" id="269">
+																					<Type>CommandBarButton</Type>
+																					<CommandName>0</CommandName>
+																					<ShapeRepresentation>None</ShapeRepresentation>
+																					<ExtendedTooltip name="ДобавитьОператора1РасширеннаяПодсказка" id="270"/>
+																				</Button>
+																			</ChildItems>
+																		</ButtonGroup>
+																		<Button name="УдалитьОператора1" id="271">
+																			<Type>CommandBarButton</Type>
+																			<Representation>PictureAndText</Representation>
+																			<CommandName>0</CommandName>
+																			<Picture>
+																				<xr:Ref>CommonPicture.ВКорзину</xr:Ref>
+																				<xr:LoadTransparent>true</xr:LoadTransparent>
+																			</Picture>
+																			<ShapeRepresentation>None</ShapeRepresentation>
+																			<ExtendedTooltip name="УдалитьОператора1РасширеннаяПодсказка" id="272"/>
+																		</Button>
+																		<ButtonGroup name="ПорядокОператоровКонтекстноеМенюГруппаПереместить" id="389">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Порядок операторов контекстное меню группа переместить</v8:content>
+																				</v8:item>
+																			</Title>
+																			<ToolTip>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Порядок операторов контекстное меню группа переместить</v8:content>
+																				</v8:item>
+																			</ToolTip>
+																			<ExtendedTooltip name="ПорядокОператоровКонтекстноеМенюГруппаПереместитьРасширеннаяПодсказка" id="390"/>
+																			<ChildItems>
+																				<Button name="ПорядокОператоровПереместитьВверх1" id="273">
+																					<Type>CommandBarButton</Type>
+																					<Representation>Picture</Representation>
+																					<CommandName>0</CommandName>
+																					<Picture>
+																						<xr:Ref>CommonPicture.НоваяСтрелкаВверх</xr:Ref>
+																						<xr:LoadTransparent>true</xr:LoadTransparent>
+																					</Picture>
+																					<ShapeRepresentation>WhenActive</ShapeRepresentation>
+																					<ExtendedTooltip name="ПорядокОператоровПереместитьВверх1РасширеннаяПодсказка" id="274"/>
+																				</Button>
+																				<Button name="ПорядокОператоровПереместитьВниз1" id="275">
+																					<Type>CommandBarButton</Type>
+																					<Representation>Picture</Representation>
+																					<CommandName>0</CommandName>
+																					<Picture>
+																						<xr:Ref>CommonPicture.НоваяСтрелкаВниз</xr:Ref>
+																						<xr:LoadTransparent>true</xr:LoadTransparent>
+																					</Picture>
+																					<RepresentationInContextMenu>OnlyInContextMenu</RepresentationInContextMenu>
+																					<ShapeRepresentation>WhenActive</ShapeRepresentation>
+																					<ExtendedTooltip name="ПорядокОператоровПереместитьВниз1РасширеннаяПодсказка" id="276"/>
+																				</Button>
+																			</ChildItems>
+																		</ButtonGroup>
+																	</ChildItems>
+																</ContextMenu>
+																<AutoCommandBar name="ПорядокОператоровКоманднаяПанель" id="255">
+																	<Autofill>false</Autofill>
+																</AutoCommandBar>
+																<ExtendedTooltip name="ПорядокОператоровРасширеннаяПодсказка" id="256"/>
+																<SearchStringAddition name="ПорядокОператоровСтрокаПоиска" id="257">
+																	<AdditionSource>
+																		<Item>ПорядокОператоров</Item>
+																		<Type>SearchStringRepresentation</Type>
+																	</AdditionSource>
+																	<ContextMenu name="ПорядокОператоровСтрокаПоискаКонтекстноеМеню" id="258"/>
+																	<ExtendedTooltip name="ПорядокОператоровСтрокаПоискаРасширеннаяПодсказка" id="259"/>
+																</SearchStringAddition>
+																<ViewStatusAddition name="ПорядокОператоровСостояниеПросмотра" id="260">
+																	<AdditionSource>
+																		<Item>ПорядокОператоров</Item>
+																		<Type>ViewStatusRepresentation</Type>
+																	</AdditionSource>
+																	<ContextMenu name="ПорядокОператоровСостояниеПросмотраКонтекстноеМеню" id="261"/>
+																	<ExtendedTooltip name="ПорядокОператоровСостояниеПросмотраРасширеннаяПодсказка" id="262"/>
+																</ViewStatusAddition>
+																<SearchControlAddition name="ПорядокОператоровУправлениеПоиском" id="263">
+																	<AdditionSource>
+																		<Item>ПорядокОператоров</Item>
+																		<Type>SearchControl</Type>
+																	</AdditionSource>
+																	<ContextMenu name="ПорядокОператоровУправлениеПоискомКонтекстноеМеню" id="264"/>
+																	<ExtendedTooltip name="ПорядокОператоровУправлениеПоискомРасширеннаяПодсказка" id="265"/>
+																</SearchControlAddition>
+																<ChildItems>
+																	<InputField name="ПорядокОператоровОператор" id="277">
+																		<EditMode>EnterOnInput</EditMode>
+																		<ContextMenu name="ПорядокОператоровОператорКонтекстноеМеню" id="278"/>
+																		<ExtendedTooltip name="ПорядокОператоровОператорРасширеннаяПодсказка" id="279"/>
+																	</InputField>
+																</ChildItems>
+															</Table>
+														</ChildItems>
+													</UsualGroup>
+												</ChildItems>
+											</UsualGroup>
+										</ChildItems>
+									</UsualGroup>
+									<LabelDecoration name="ДекорацияОтступ" id="147">
+										<Font ref="style:NormalTextFont" height="10" kind="StyleItem" scale="50"/>
+										<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="148"/>
+										<ExtendedTooltip name="ДекорацияОтступРасширеннаяПодсказка" id="149"/>
+									</LabelDecoration>
+									<InputField name="Наименование" id="160">
+										<TitleLocation>Left</TitleLocation>
+										<ContextMenu name="НаименованиеКонтекстноеМеню" id="161"/>
+										<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="162"/>
+									</InputField>
+									<InputField name="КлючПриложения" id="150">
+										<TitleLocation>Left</TitleLocation>
+										<ContextMenu name="КлючПриложенияКонтекстноеМеню" id="151"/>
+										<ExtendedTooltip name="КлючПриложенияРасширеннаяПодсказка" id="152"/>
+									</InputField>
+									<UsualGroup name="ГруппаКлючШифрования" id="490">
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаКлючШифрованияРасширеннаяПодсказка" id="491"/>
+										<ChildItems>
+											<InputField name="ТокенДоступа" id="498">
+												<Width>1</Width>
+												<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+												<ContextMenu name="ТокенДоступаКонтекстноеМеню" id="499"/>
+												<ExtendedTooltip name="ТокенДоступаРасширеннаяПодсказка" id="500"/>
+											</InputField>
+											<Button name="СоздатьКлючШифрования" id="496">
+												<Type>UsualButton</Type>
+												<Representation>Picture</Representation>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>CommonPicture.КлючШифрования</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<ShapeRepresentation>None</ShapeRepresentation>
+												<ExtendedTooltip name="СоздатьКлючШифрованияРасширеннаяПодсказка" id="497"/>
+											</Button>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаИдентификаторыКаналов" id="280">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа идентификаторы каналов</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа идентификаторы каналов</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Vertical</Group>
+										<VerticalSpacing>Half</VerticalSpacing>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаИдентификаторыКаналовРасширеннаяПодсказка" id="281"/>
+										<ChildItems>
+											<UsualGroup name="ГруппаЗаголовокТаблицы" id="282">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа заголовок таблицы</v8:content>
+													</v8:item>
+												</Title>
+												<HorizontalStretch>true</HorizontalStretch>
+												<Group>AlwaysHorizontal</Group>
+												<VerticalSpacing>Half</VerticalSpacing>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="ГруппаЗаголовокТаблицыРасширеннаяПодсказка" id="283"/>
+												<ChildItems>
+													<LabelDecoration name="ЗаголовокТаблицы" id="284">
+														<TextColor>#1C1C1F</TextColor>
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Идентификаторы каналов:</v8:content>
+															</v8:item>
+														</Title>
+														<ContextMenu name="ЗаголовокТаблицыКонтекстноеМеню" id="285"/>
+														<ExtendedTooltip name="ЗаголовокТаблицыРасширеннаяПодсказка" id="286"/>
+													</LabelDecoration>
+													<UsualGroup name="ГруппаПолучитьКаналы" id="287">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Группа получить каналы</v8:content>
+															</v8:item>
+														</Title>
+														<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+														<Behavior>Usual</Behavior>
+														<Representation>None</Representation>
+														<ShowTitle>false</ShowTitle>
+														<BackColor>style:ФонРезультатовПоиска</BackColor>
+														<ExtendedTooltip name="ГруппаПолучитьКаналыРасширеннаяПодсказка" id="288"/>
+														<ChildItems>
+															<Button name="ПолучитьКаналы" id="289">
+																<Type>UsualButton</Type>
+																<Width>16</Width>
+																<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+																<CommandName>0</CommandName>
+																<TextColor>style:ЦветТекстКнопки</TextColor>
+																<BackColor>style:ФонРезультатовПоиска</BackColor>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Получить каналы</v8:content>
+																	</v8:item>
+																</Title>
+																<ShapeRepresentation>None</ShapeRepresentation>
+																<ExtendedTooltip name="ПолучитьКаналыРасширеннаяПодсказка" id="290"/>
+															</Button>
+														</ChildItems>
+													</UsualGroup>
+													<UsualGroup name="ГруппаДобавитьКанал" id="291">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Группа добавить канал</v8:content>
+															</v8:item>
+														</Title>
+														<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+														<Behavior>Usual</Behavior>
+														<Representation>None</Representation>
+														<ShowTitle>false</ShowTitle>
+														<BackColor>style:ФонРезультатовПоиска</BackColor>
+														<ExtendedTooltip name="ГруппаДобавитьКаналРасширеннаяПодсказка" id="292"/>
+														<ChildItems>
+															<Button name="ДобавитьКанал" id="293">
+																<Type>UsualButton</Type>
+																<Width>16</Width>
+																<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+																<CommandName>0</CommandName>
+																<TextColor>style:ЦветТекстКнопки</TextColor>
+																<BackColor>style:ФонРезультатовПоиска</BackColor>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Добавить канал</v8:content>
+																	</v8:item>
+																</Title>
+																<ShapeRepresentation>None</ShapeRepresentation>
+																<ExtendedTooltip name="ДобавитьКаналРасширеннаяПодсказка" id="294"/>
+															</Button>
+														</ChildItems>
+													</UsualGroup>
+												</ChildItems>
+											</UsualGroup>
+											<Table name="ИдентификаторыКаналов" id="295">
+												<Representation>List</Representation>
+												<CommandBarLocation>None</CommandBarLocation>
+												<Height>4</Height>
+												<HeightControlVariant>UseContentHeight</HeightControlVariant>
+												<AutoMaxRowsCount>false</AutoMaxRowsCount>
+												<MaxRowsCount>4</MaxRowsCount>
+												<HorizontalScrollBar>DontUse</HorizontalScrollBar>
+												<VerticalLines>false</VerticalLines>
+												<SearchStringLocation>None</SearchStringLocation>
+												<ViewStatusLocation>None</ViewStatusLocation>
+												<SearchControlLocation>None</SearchControlLocation>
+												<RowFilter xsi:nil="true"/>
+												<ContextMenu name="ИдентификаторыКаналовКонтекстноеМеню" id="296"/>
+												<AutoCommandBar name="ИдентификаторыКаналовКоманднаяПанель" id="297"/>
+												<ExtendedTooltip name="ИдентификаторыКаналовРасширеннаяПодсказка" id="298"/>
+												<SearchStringAddition name="ИдентификаторыКаналовСтрокаПоиска" id="299">
+													<AdditionSource>
+														<Item>ИдентификаторыКаналов</Item>
+														<Type>SearchStringRepresentation</Type>
+													</AdditionSource>
+													<ContextMenu name="ИдентификаторыКаналовСтрокаПоискаКонтекстноеМеню" id="300"/>
+													<ExtendedTooltip name="ИдентификаторыКаналовСтрокаПоискаРасширеннаяПодсказка" id="301"/>
+												</SearchStringAddition>
+												<ViewStatusAddition name="ИдентификаторыКаналовСостояниеПросмотра" id="302">
+													<AdditionSource>
+														<Item>ИдентификаторыКаналов</Item>
+														<Type>ViewStatusRepresentation</Type>
+													</AdditionSource>
+													<ContextMenu name="ИдентификаторыКаналовСостояниеПросмотраКонтекстноеМеню" id="303"/>
+													<ExtendedTooltip name="ИдентификаторыКаналовСостояниеПросмотраРасширеннаяПодсказка" id="304"/>
+												</ViewStatusAddition>
+												<SearchControlAddition name="ИдентификаторыКаналовУправлениеПоиском" id="305">
+													<AdditionSource>
+														<Item>ИдентификаторыКаналов</Item>
+														<Type>SearchControl</Type>
+													</AdditionSource>
+													<ContextMenu name="ИдентификаторыКаналовУправлениеПоискомКонтекстноеМеню" id="306"/>
+													<ExtendedTooltip name="ИдентификаторыКаналовУправлениеПоискомРасширеннаяПодсказка" id="307"/>
+												</SearchControlAddition>
+												<ChildItems>
+													<InputField name="ИдентификаторыКаналовИдентификатор" id="308">
+														<TitleBackColor>style:TableHeaderBackColor</TitleBackColor>
+														<AutoMarkIncomplete>true</AutoMarkIncomplete>
+														<ContextMenu name="ИдентификаторыКаналовИдентификаторКонтекстноеМеню" id="309"/>
+														<ExtendedTooltip name="ИдентификаторыКаналовИдентификаторРасширеннаяПодсказка" id="310"/>
+													</InputField>
+													<InputField name="ИдентификаторыКаналовНаименованиеКанала" id="352">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Наименование</v8:content>
+															</v8:item>
+														</Title>
+														<EditMode>EnterOnInput</EditMode>
+														<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+														<ContextMenu name="ИдентификаторыКаналовНаименованиеКаналаКонтекстноеМеню" id="353"/>
+														<ExtendedTooltip name="ИдентификаторыКаналовНаименованиеКаналаРасширеннаяПодсказка" id="354"/>
+													</InputField>
+													<InputField name="ИдентификаторыКаналовТипКанала" id="311">
+														<TitleBackColor>style:TableHeaderBackColor</TitleBackColor>
+														<AutoMarkIncomplete>true</AutoMarkIncomplete>
+														<ChooseType>false</ChooseType>
+														<ContextMenu name="ИдентификаторыКаналовТипКаналаКонтекстноеМеню" id="312"/>
+														<ExtendedTooltip name="ИдентификаторыКаналовТипКаналаРасширеннаяПодсказка" id="313"/>
+													</InputField>
+												</ChildItems>
+											</Table>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаИнструкцияIntellectDialog" id="97">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа инструкция IntellectDialog</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа инструкция telegram</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Behavior>Usual</Behavior>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаИнструкцияIntellectDialogРасширеннаяПодсказка" id="98"/>
+										<ChildItems>
+											<LabelDecoration name="Декорация3" id="99">
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<MaxWidth>60</MaxWidth>
+												<Title formatted="true">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>&lt;fontsize 12&gt;Для подключения мессенджера IntellectDialog &lt;/&gt;&lt;fontsize 12&gt;настройте внешнюю систему согласно &lt;/&gt;&lt;fontsize 12&gt;следующей &lt;/&gt;&lt;link https://intellectdialog.atlassian.net/wiki/spaces/Bazaznaniy/pages/6782989/6.+1&gt;&lt;fontsize 12&gt;инструкции&lt;/&gt;&lt;/&gt;&lt;fontsize 12&gt;.&lt;/&gt;</v8:content>
+													</v8:item>
+												</Title>
+												<ContextMenu name="Декорация3КонтекстноеМеню" id="100"/>
+												<ExtendedTooltip name="Декорация3РасширеннаяПодсказка" id="101"/>
+											</LabelDecoration>
+										</ChildItems>
+									</UsualGroup>
+								</ChildItems>
+							</UsualGroup>
+							<LabelDecoration name="ДекорацияВысота" id="29">
+								<ContextMenu name="ДекорацияВысотаКонтекстноеМеню" id="30"/>
+								<ExtendedTooltip name="ДекорацияВысотаРасширеннаяПодсказка" id="31"/>
+							</LabelDecoration>
+							<UsualGroup name="ГруппаЗаписатьИПодключить" id="58">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа записать и подключить</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа записать и подключить</v8:content>
+									</v8:item>
+								</ToolTip>
+								<HorizontalStretch>true</HorizontalStretch>
+								<Behavior>Usual</Behavior>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаЗаписатьИПодключитьРасширеннаяПодсказка" id="59"/>
+								<ChildItems>
+									<UsualGroup name="ГруппаСозданияПодключения" id="60">
+										<Enabled>false</Enabled>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа создания подключения</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Group create connect</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа создания подключения</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Group create connect</v8:content>
+											</v8:item>
+										</ToolTip>
+										<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<BackColor>#F2F2F2</BackColor>
+										<ExtendedTooltip name="ГруппаСозданияПодключенияРасширеннаяПодсказка" id="61"/>
+										<ChildItems>
+											<Button name="ПодключитьМессенджер" id="62">
+												<Type>UsualButton</Type>
+												<Width>16</Width>
+												<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+												<CommandName>0</CommandName>
+												<BackColor>#F2F2F2</BackColor>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Подключить</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Connect</v8:content>
+													</v8:item>
+												</Title>
+												<ShapeRepresentation>None</ShapeRepresentation>
+												<ExtendedTooltip name="ПодключитьМессенджерРасширеннаяПодсказка" id="63"/>
+											</Button>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаСохранитьИЗакрыть" id="64">
+										<Title>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Group card toadd</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа сохранить и закрыть</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа сохранить текст заметки</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Group save text notes</v8:content>
+											</v8:item>
+										</ToolTip>
+										<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+										<GroupVerticalAlign>Bottom</GroupVerticalAlign>
+										<Group>Horizontal</Group>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<BackColor>style:ФонРезультатовПоиска</BackColor>
+										<ExtendedTooltip name="ГруппаСохранитьИЗакрытьРасширеннаяПодсказка" id="65"/>
+										<ChildItems>
+											<Button name="Сохранить" id="66">
+												<Type>UsualButton</Type>
+												<DefaultButton>true</DefaultButton>
+												<Width>15</Width>
+												<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+												<CommandName>0</CommandName>
+												<TextColor>style:ЦветТекстКнопки</TextColor>
+												<Font ref="style:РазделВариантовОтчетовШрифт" height="10" kind="StyleItem"/>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Сохранить</v8:content>
+													</v8:item>
+												</Title>
+												<ShapeRepresentation>None</ShapeRepresentation>
+												<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="67"/>
+											</Button>
+										</ChildItems>
+									</UsualGroup>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="ГруппаУдалить" id="153">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа удалить</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа удалить</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Behavior>Usual</Behavior>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаУдалитьРасширеннаяПодсказка" id="154"/>
+								<ChildItems>
+									<Button name="УдалитьВнешнююСистему" id="155">
+										<Type>UsualButton</Type>
+										<Width>15</Width>
+										<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+										<CommandName>0</CommandName>
+										<TextColor>#FF0000</TextColor>
+										<BackColor>#FF0000</BackColor>
+										<Font ref="style:РазделВариантовОтчетовШрифт" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Удалить</v8:content>
+											</v8:item>
+										</Title>
+										<ShapeRepresentation>None</ShapeRepresentation>
+										<ExtendedTooltip name="УдалитьВнешнююСистемуРасширеннаяПодсказка" id="156"/>
+									</Button>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</UsualGroup>
+				</ChildItems>
+			</UsualGroup>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

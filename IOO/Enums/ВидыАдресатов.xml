@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="c96fd814-bed4-4012-b7ab-a382945e1f5c">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыАдресатов" category="Ref">
+				<xr:TypeId>4a5297b5-ddbb-4b37-9641-6fe23a6cefe1</xr:TypeId>
+				<xr:ValueId>dae85ceb-e596-4849-b7f2-a7f6bc4a0008</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыАдресатов" category="Manager">
+				<xr:TypeId>6dee95c1-f4a8-4439-a6ef-14430d9e5bed</xr:TypeId>
+				<xr:ValueId>8ff11fcf-cc5e-46bb-a490-a9b6887264f0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыАдресатов" category="List">
+				<xr:TypeId>7c2cb798-d9e3-4583-a822-9b9d3df22886</xr:TypeId>
+				<xr:ValueId>e1fa017e-7d0b-4f90-bda4-ee46da2024eb</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыАдресатов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>0664bcfe-970a-4281-8353-f05093d545c8</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="c1ab750e-2e93-46bf-9df8-3544de2704d7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сотрудник</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>397ace9c-d99b-45ca-81f7-1b4f40af6055</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fdb89044-3005-467c-a7f0-4aee1246abe5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СегментСотрудников</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>cee0c61a-dc4e-4ac1-969e-5435207af8a2</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

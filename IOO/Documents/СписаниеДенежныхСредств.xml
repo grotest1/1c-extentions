@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="9bd2e00e-4e0c-432f-abd1-766d0672a749">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.СписаниеДенежныхСредств" category="Object">
+				<xr:TypeId>728116d3-40b4-40ca-80cb-1cd9474574ef</xr:TypeId>
+				<xr:ValueId>fd598246-554d-40f8-9174-ac19b91f435b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.СписаниеДенежныхСредств" category="Ref">
+				<xr:TypeId>8fb1f43a-5739-4461-8445-7e8475aff7c7</xr:TypeId>
+				<xr:ValueId>cd246f91-7af7-4167-83d3-c7c4d62179fd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.СписаниеДенежныхСредств" category="Selection">
+				<xr:TypeId>887283c0-494b-4371-8e44-9a0c1ec5da01</xr:TypeId>
+				<xr:ValueId>48537382-1e5f-43ab-a416-be610dac7b75</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.СписаниеДенежныхСредств" category="List">
+				<xr:TypeId>dd3057e6-080b-4f7f-9b0a-045a1ad3b466</xr:TypeId>
+				<xr:ValueId>89d5688c-5627-40ac-bb00-b3eff9539bc8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.СписаниеДенежныхСредств" category="Manager">
+				<xr:TypeId>fff90198-254b-4e75-b823-b6ff5d40f9c9</xr:TypeId>
+				<xr:ValueId>baed9286-c0fa-44a2-b683-2f6498ff8949</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СписаниеДенежныхСредств</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>47cce84f-4fb2-44ca-b3dd-6183d734f7ba</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="296b87f7-b784-4d64-a5bd-89e73727dd6d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыплатаЗПДокументОснования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>54a43018-e481-494f-8b9c-7edf158f8b7a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.НачислениеЗарплаты</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f0ca5d00-417b-46d9-9b11-95f2c6004bd4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КассоваяСмена</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>67c5da64-ac42-4819-b573-53d0e6d3aee9</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.КассоваяСмена</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаСписка</Form>
+			<Form>ФормаСпискаТакси</Form>
+			<TabularSection uuid="46294cfc-f8c5-4507-913e-5c5dfc3bdab6">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.СписаниеДенежныхСредств.РасшифровкаПлатежа" category="TabularSection">
+						<xr:TypeId>c38cb4b6-bbef-4dfc-ad20-b72408d31cb1</xr:TypeId>
+						<xr:ValueId>74641e34-eac0-4049-94c5-4846ae73e837</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.СписаниеДенежныхСредств.РасшифровкаПлатежа" category="TabularSectionRow">
+						<xr:TypeId>a63f1b4c-3846-4c32-99f9-2757a83dd1f5</xr:TypeId>
+						<xr:ValueId>a5b59a7c-a2f5-46c6-940a-e82e22761c93</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>РасшифровкаПлатежа</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9eb399e5-54fa-4316-ad4c-3840fb9c44de</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="b50d0316-3198-423a-976f-d31b725208cf">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Основание</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>90fd0f7d-2221-4520-8018-27e98f491e65</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="d19ca4e1-4efb-44d7-92ba-cc418ccc2054">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОснованиеДополнительное</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>85f018ec-41af-4209-8f31-342b5a37b824</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:DocumentRef.ПоступлениеДенежныхСредств</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="b6a2a74c-e41c-4b9e-ac8e-d0c6198c0e90">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.АвансовыйОтчет" category="Object">
+				<xr:TypeId>585cdd92-ccc1-452e-8661-c72c1cfe207a</xr:TypeId>
+				<xr:ValueId>5f0f604a-1a21-42e1-bb9a-d2992281b19a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.АвансовыйОтчет" category="Ref">
+				<xr:TypeId>9500094c-e056-4d13-b8f3-3eb1d95021f6</xr:TypeId>
+				<xr:ValueId>ba44e1f6-8d01-4ffc-9e14-a6d07df595ed</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.АвансовыйОтчет" category="Selection">
+				<xr:TypeId>5b31b955-de47-4e2c-8061-cd17cfa89b1a</xr:TypeId>
+				<xr:ValueId>68c78304-4bbb-450b-aec4-c7e5edc3cd7c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.АвансовыйОтчет" category="List">
+				<xr:TypeId>01de43fd-ed2d-47f3-bc19-3ecaaa7f805e</xr:TypeId>
+				<xr:ValueId>453434bc-7aa0-40c8-9d58-734baa4fb369</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.АвансовыйОтчет" category="Manager">
+				<xr:TypeId>45ffae61-1669-48ef-92cb-24a32d952606</xr:TypeId>
+				<xr:ValueId>0d98fa64-aae5-4e9c-83ed-657017070a0d</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>АвансовыйОтчет</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>0299075e-373a-468f-ab4c-c8ca1be9897a</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="3010af73-37bc-48d4-830d-4aca43b618df">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументОснование</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2b12ad84-e8c4-494f-91f6-826cbd992dc0</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.Поступление</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="a8405bce-4c54-4d4a-a054-8d01477c0b7f">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.АвансовыйОтчет.ВыданныеАвансы" category="TabularSection">
+						<xr:TypeId>a235e9f0-68c9-4eda-abbb-db8f21b9fe6b</xr:TypeId>
+						<xr:ValueId>49be4301-116e-4bef-b9d4-fe38c1b85169</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.АвансовыйОтчет.ВыданныеАвансы" category="TabularSectionRow">
+						<xr:TypeId>f2ea25ba-9d6b-4ded-a9cd-a874febf6fc0</xr:TypeId>
+						<xr:ValueId>51a11dac-1439-43e1-9645-b4fe0dff16cb</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыданныеАвансы</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>22c63dda-dd99-4900-a964-e0cb00486a1f</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="e4da742f-c8a2-414c-b886-61761e109212">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Документ</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>315e8772-d124-49a5-9354-22fffc2bc2e9</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:DocumentRef.СписаниеДенежныхСредств</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

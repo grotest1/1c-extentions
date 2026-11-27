@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="02117e6d-7230-4970-9cfb-461218209269">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.НачисленияИУдержанияСотрудников" category="Record">
+				<xr:TypeId>b97e5172-0bd4-46ff-b431-e2bbe0c53b7a</xr:TypeId>
+				<xr:ValueId>c62018ce-a4d9-40a2-af8f-66341ed7cc8c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.НачисленияИУдержанияСотрудников" category="Manager">
+				<xr:TypeId>309c3f69-0a09-448f-80ff-2f5c89b0d94c</xr:TypeId>
+				<xr:ValueId>ccb371db-1c53-4814-bf0d-5a37b35aea44</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.НачисленияИУдержанияСотрудников" category="Selection">
+				<xr:TypeId>3c17fd1d-79aa-4b6b-85da-924960fdd353</xr:TypeId>
+				<xr:ValueId>2f2013b5-9578-4e75-aece-5f89982fd195</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.НачисленияИУдержанияСотрудников" category="List">
+				<xr:TypeId>73258d68-3dfe-436e-b082-1d07b7062e9a</xr:TypeId>
+				<xr:ValueId>39baf0da-3320-40e1-bd75-b13d9a3c936f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.НачисленияИУдержанияСотрудников" category="RecordSet">
+				<xr:TypeId>fc8cdf92-47cc-4f0c-8346-8d10b9834d86</xr:TypeId>
+				<xr:ValueId>0ac7e9df-1faa-4dcf-be1a-93545fbc818d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.НачисленияИУдержанияСотрудников" category="RecordKey">
+				<xr:TypeId>7edc13c3-782f-4788-8546-7a0639816fb7</xr:TypeId>
+				<xr:ValueId>56736045-2115-4466-a635-bc3cae31c567</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.НачисленияИУдержанияСотрудников" category="RecordManager">
+				<xr:TypeId>69541cce-0328-41b8-9eb9-76dacfa2b0be</xr:TypeId>
+				<xr:ValueId>a80225e4-9555-497c-a8d9-0b991060c6a5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>НачисленияИУдержанияСотрудников</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>382dbb2e-222b-40e6-b011-d132b707992f</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

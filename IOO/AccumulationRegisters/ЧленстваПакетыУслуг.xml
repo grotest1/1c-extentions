@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AccumulationRegister uuid="2250d52b-e03e-4d1b-9d3c-2f0d9cbf77ff">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.ЧленстваПакетыУслуг" category="Record">
+				<xr:TypeId>0b3d4637-cf4c-4033-a50c-909d257d462c</xr:TypeId>
+				<xr:ValueId>645dee0f-cf4c-4565-95bf-7b8b51ea7cd1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.ЧленстваПакетыУслуг" category="Manager">
+				<xr:TypeId>d306e21c-d91b-4eaa-b70a-596f523f2bc4</xr:TypeId>
+				<xr:ValueId>d86921a2-190b-4d05-ac19-df04c2193147</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.ЧленстваПакетыУслуг" category="Selection">
+				<xr:TypeId>2a1d7efb-5a7d-49b1-826d-973db389e9ba</xr:TypeId>
+				<xr:ValueId>1d3704f6-6994-4e33-8d54-2d4a360a949c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.ЧленстваПакетыУслуг" category="List">
+				<xr:TypeId>702f4c55-ff53-4f15-baf9-c8bffd3940a7</xr:TypeId>
+				<xr:ValueId>e4293969-5046-44e8-bbad-9d140f4033e6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.ЧленстваПакетыУслуг" category="RecordSet">
+				<xr:TypeId>f01e4f4e-0287-483a-9480-144a825c8fcf</xr:TypeId>
+				<xr:ValueId>86f2e2de-234a-4cda-8f6a-a873645a2c1b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.ЧленстваПакетыУслуг" category="RecordKey">
+				<xr:TypeId>429b4010-c108-4f4a-9347-3cd1e2c3cdd1</xr:TypeId>
+				<xr:ValueId>f8ebfe22-d462-4d80-a870-a24ba23b3d97</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЧленстваПакетыУслуг</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ecb2b9d0-3641-4586-8bc2-4920e721a331</ExtendedConfigurationObject>
+			<RegisterType>Balance</RegisterType>
+		</Properties>
+		<ChildObjects/>
+	</AccumulationRegister>
+</MetaDataObject>

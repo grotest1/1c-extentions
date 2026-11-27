@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="8e75d2e5-9227-43ae-967f-bea16f9ff697">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.СтатусыЧленствПакетовУслуг" category="Record">
+				<xr:TypeId>2f89ddbe-29e4-4162-b10d-aba5c1437732</xr:TypeId>
+				<xr:ValueId>52138005-d13d-43d1-b5ad-7208df9e6503</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.СтатусыЧленствПакетовУслуг" category="Manager">
+				<xr:TypeId>afdf2f4d-be8d-4a2e-b0c2-cee747b6d61e</xr:TypeId>
+				<xr:ValueId>518e7ec3-de9c-40c8-b30c-226f18a522bd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.СтатусыЧленствПакетовУслуг" category="Selection">
+				<xr:TypeId>10721cc6-35f6-4b44-8181-0f08c05d4446</xr:TypeId>
+				<xr:ValueId>c332697f-938a-4deb-a305-8400367c278d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.СтатусыЧленствПакетовУслуг" category="List">
+				<xr:TypeId>b8436139-74a2-47fe-a09e-ee2dc0629fd5</xr:TypeId>
+				<xr:ValueId>01cc8430-ccd2-4f75-9f37-1e8f0d629f34</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.СтатусыЧленствПакетовУслуг" category="RecordSet">
+				<xr:TypeId>0408c775-a906-4d9e-89fe-02979dc6c64f</xr:TypeId>
+				<xr:ValueId>f937be12-8302-4839-9713-390adcd1139b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.СтатусыЧленствПакетовУслуг" category="RecordKey">
+				<xr:TypeId>a6abd556-77a9-433c-8b0b-8bce9f00983a</xr:TypeId>
+				<xr:ValueId>ce25c5d6-6063-4cd3-9912-078767e39a7b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.СтатусыЧленствПакетовУслуг" category="RecordManager">
+				<xr:TypeId>fda83aad-1501-40c5-9172-955f0bd7a65f</xr:TypeId>
+				<xr:ValueId>d4407688-dcc3-4267-9e28-745b818f3016</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>RecordSetModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтатусыЧленствПакетовУслуг</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6e083ceb-b913-4913-81f7-e29875ffafca</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>RecorderPosition</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

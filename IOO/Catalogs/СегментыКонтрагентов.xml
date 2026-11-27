@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="ba742239-4fce-438d-b806-de22bfe867a3">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.СегментыКонтрагентов" category="Object">
+				<xr:TypeId>797632fa-b1e4-4d58-94ff-9fb89ae9c8fe</xr:TypeId>
+				<xr:ValueId>5f3c9990-a478-4bf0-a064-e7ba17d69162</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.СегментыКонтрагентов" category="Ref">
+				<xr:TypeId>1e23606b-7b92-4cfc-a590-20cd470e6aa0</xr:TypeId>
+				<xr:ValueId>d866e747-5afb-4029-9e74-769f9b845789</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.СегментыКонтрагентов" category="Selection">
+				<xr:TypeId>8e99306f-d6fe-438e-a9c3-fd698de1aa4d</xr:TypeId>
+				<xr:ValueId>8986c121-31f4-4256-966e-8df6eb149874</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.СегментыКонтрагентов" category="List">
+				<xr:TypeId>a2fdc81d-cf7a-4175-a8c0-5d54cdc31f47</xr:TypeId>
+				<xr:ValueId>26786f69-226a-4e0d-97c3-28ae50b42ed8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.СегментыКонтрагентов" category="Manager">
+				<xr:TypeId>4403ba8d-bb35-4f42-b552-40402cb7c15a</xr:TypeId>
+				<xr:ValueId>5b0bb6ed-7358-493c-8846-e90f8d25740e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СегментыКонтрагентов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ca1eece4-87f3-4716-83e7-f5cc622f8a6c</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаЭлемента</Form>
+			<Form>ФормаЭлементаТакси</Form>
+			<Template>ОсновнаяСхема_Изменено</Template>
+			<Template>ОсновнаяСхема_Изменено_52_1</Template>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

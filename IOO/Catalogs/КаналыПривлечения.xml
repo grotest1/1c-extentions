@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="4ccc4122-d4d4-4328-ae2a-1e5d9c646401">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.КаналыПривлечения" category="Object">
+				<xr:TypeId>077bdab3-1f83-47fe-938b-1bb7a018cdfc</xr:TypeId>
+				<xr:ValueId>069f4739-d227-424e-b4a0-9773b678cb04</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.КаналыПривлечения" category="Ref">
+				<xr:TypeId>28df2a22-c19d-45dd-89e4-21d86e85de35</xr:TypeId>
+				<xr:ValueId>55d2a7a0-3276-4380-bc82-1fe6ca8f9f58</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.КаналыПривлечения" category="Selection">
+				<xr:TypeId>9317088c-eb1a-40cc-914c-5aaef0ead21e</xr:TypeId>
+				<xr:ValueId>4502dd79-be06-4dbb-bc60-4ad23af660c6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.КаналыПривлечения" category="List">
+				<xr:TypeId>0eb9f85c-0bdd-4438-9dd4-640dd91c2040</xr:TypeId>
+				<xr:ValueId>2415b85e-4cf3-4017-a681-ef2399aea44b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.КаналыПривлечения" category="Manager">
+				<xr:TypeId>d8545f9c-6aa5-46a5-af4b-152afbd8ae30</xr:TypeId>
+				<xr:ValueId>3f38c54d-a46c-46cd-a64c-4729ab913912</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КаналыПривлечения</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>4eb87a2e-bc74-469d-a0b4-fc9b87d05c51</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

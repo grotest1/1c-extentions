@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Task uuid="bb02f9d2-3897-4490-accd-a9b584a5430a">
+		<InternalInfo>
+			<xr:GeneratedType name="TaskObject.Взаимодействие" category="Object">
+				<xr:TypeId>31966090-38fa-4c38-95fe-1e05fa76c492</xr:TypeId>
+				<xr:ValueId>5ab796c6-a860-4916-ae38-a1c2d0cd9a24</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="TaskRef.Взаимодействие" category="Ref">
+				<xr:TypeId>ef3b1929-5090-4afd-978b-3474d40db19a</xr:TypeId>
+				<xr:ValueId>5844a98f-775a-4f60-b7ce-7252a730ae64</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="TaskSelection.Взаимодействие" category="Selection">
+				<xr:TypeId>6ad97749-1a05-46d8-a22b-2010bcaa93bb</xr:TypeId>
+				<xr:ValueId>135bec18-22ff-4d2f-ad6c-5bd59a21d00a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="TaskList.Взаимодействие" category="List">
+				<xr:TypeId>2f5c2a85-e161-48c8-a066-e52f4a3b9d90</xr:TypeId>
+				<xr:ValueId>dc7126a3-c91e-4065-a8c5-90bcceaaa350</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="TaskManager.Взаимодействие" category="Manager">
+				<xr:TypeId>d54568d1-b6b2-4af5-b61d-5434e6452f1f</xr:TypeId>
+				<xr:ValueId>1967bd7e-2243-42b1-b248-40a4a8fba597</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Взаимодействие</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>707a0f77-2d74-4d4f-b501-c3043d299313</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="12cd8324-5dff-4a54-b01f-ead8872b0bbb">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗадачаОписание</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>781c1f02-3df7-4932-b407-e16e37efdcef</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="02967a2d-2d4e-456f-8ce7-630391dd2061">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаИсполнения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1c3c6e6a-037d-4de3-be1d-1e6b120d28a5</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="7bb33abd-f089-4373-a086-7acabfe2d473">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗадачаТема</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1017ac60-4b64-40eb-83dd-985e95ad097e</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>1024</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="655e9a31-8580-49b3-9889-00376f340a97">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗадачаНазначеннаяДата</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a9f78e3c-88be-4ee4-9b20-42da6bcf5d76</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="c2389fdf-64b5-45a6-b13c-085874732156">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КоличествоПереносов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f5c3a174-0941-42d9-a7cc-4e5e25516f9a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>3</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3fe6f5cd-28b5-45df-ac2b-a5d6d2f6dbf2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидВзаимодействияСправочник</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ec30f8d7-d54c-4491-bc73-021c05395445</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ВидыВзаимодействий</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="fb99ae3c-8633-41fd-b2d0-57bacb6c64d6">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗадачаПредмет</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e7ab958e-2bf2-446a-badc-329b57abf86e</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаЗадачиБыстрая</Form>
+			<Form>ФормаЗадачи</Form>
+		</ChildObjects>
+	</Task>
+</MetaDataObject>
