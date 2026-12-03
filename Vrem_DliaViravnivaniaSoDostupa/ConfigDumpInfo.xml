@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Контрагенты" id="39e68210-8409-4fce-bd45-d1be2bab7fed" configVersion="1d742b6b2c621fccfae836380c22fc0638157e1b">
+			<Metadata name="Catalog.Контрагенты.Attribute.ВремДляВыравнивания_НомерГруппы" id="c7e4eb4a-6c32-467d-8d19-3a09896e626c"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.ВремДляВыравнивания_ТекстГруппы" id="4e168600-cf80-4dc5-a43e-b3b59c7d4669"/>
+			<Metadata name="Catalog.Контрагенты.TabularSection.УИДыДублей" id="91214ab3-5835-4aa3-8d92-1b8aec137e47">
+				<Metadata name="Catalog.Контрагенты.TabularSection.УИДыДублей.Attribute.УИД" id="8a8edb12-ec00-4a1c-a8ce-1d08af282619"/>
+				<Metadata name="Catalog.Контрагенты.TabularSection.УИДыДублей.Attribute.СтруктурнаяЕдиница" id="3e056251-68de-4ee9-9df7-e77e6f55b1a4"/>
+			</Metadata>
+		</Metadata>
+		<Metadata name="Catalog.СтруктурныеЕдиницы" id="8f5db3bb-5c2f-4b13-bc0b-cfa06d0ba390"/>
+		<Metadata name="Configuration.Врем_ДляВыравниванияСоДоступа" id="144b9685-bd5e-4cf4-9517-516d4dc3d849" configVersion="17faf0a2f30b6ec4a6756c7316300fa07549e1f7"/>
+		<Metadata name="InformationRegister.АктуализированныеКлиенты" id="15abb650-a089-4298-ac0f-1dbf3de591a2" configVersion="39342900e7e3b30a5d012b1be45310daa63050d4">
+			<Metadata name="InformationRegister.АктуализированныеКлиенты.Dimension.Контрагент" id="5da77f22-b94f-45e3-a7d7-931e4c5084cb"/>
+		</Metadata>
+		<Metadata name="InformationRegister.АктуализированныеКлиенты.ManagerModule" id="15abb650-a089-4298-ac0f-1dbf3de591a2.2" configVersion="84e973453fd414e6a39d4d2b51d02f3b8deb608c"/>
+		<Metadata name="Language.Русский" id="97bab030-10f4-452a-a2c2-8cb55d84aaca" configVersion="007f2a42a80b78c93080d8d540384c58c6f81113"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

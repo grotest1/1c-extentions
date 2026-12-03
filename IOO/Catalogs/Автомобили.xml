@@ -22,6 +22,10 @@
 				<xr:TypeId>30dc59a0-40f5-4144-be0a-a5be4ff41625</xr:TypeId>
 				<xr:ValueId>4e5430d6-7653-4780-acdb-de02ded9971f</xr:ValueId>
 			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
 		</InternalInfo>
 		<Properties>
 			<ObjectBelonging>Adopted</ObjectBelonging>
