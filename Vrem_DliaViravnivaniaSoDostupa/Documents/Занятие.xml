@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="75a20d2c-5594-4305-86b3-676fe7f17375">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.Занятие" category="Object">
+				<xr:TypeId>ff6fbd1c-5fc1-4970-9f53-a8fe29ee603e</xr:TypeId>
+				<xr:ValueId>7e06fdd5-d324-4e8c-8129-d78824539d24</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.Занятие" category="Ref">
+				<xr:TypeId>6ba4440b-4775-4a72-b8c5-f2d9c12f6856</xr:TypeId>
+				<xr:ValueId>e442abc2-cbe3-4d76-8466-66cd756b8ec5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.Занятие" category="Selection">
+				<xr:TypeId>6993fc59-d054-4f40-95d7-1f4ddfe0a7e9</xr:TypeId>
+				<xr:ValueId>64d8ff08-d34e-4aa2-8cb0-fb50e8feed0d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.Занятие" category="List">
+				<xr:TypeId>93973aa7-99f2-48b3-8e00-7e6c02338fd8</xr:TypeId>
+				<xr:ValueId>63e689b9-8b61-4ee0-adb7-de5ebe16d5e8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.Занятие" category="Manager">
+				<xr:TypeId>f51ced23-c12b-4d90-8371-6c8f9f006d4d</xr:TypeId>
+				<xr:ValueId>b5760805-3360-4a7c-a6a1-fd6e6ff48ba3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Занятие</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>42b08c8b-e567-469a-a359-ab625d37ac7b</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

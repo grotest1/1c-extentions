@@ -51,7 +51,7 @@
 			</UsePurposes>
 			<ScriptVariant>Russian</ScriptVariant>
 			<Vendor/>
-			<Version/>
+			<Version>4</Version>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation/>
 			<DetailedInformation/>
@@ -62,8 +62,17 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<StyleItem>ПоясняющийТекст</StyleItem>
+			<CommonPicture>УдалитьИнформация</CommonPicture>
+			<CommonPicture>Предупреждение</CommonPicture>
+			<SessionParameter>ИОО_ВыполняетсяУдалениеДублей</SessionParameter>
+			<CommonModule>ИОО_ПоискИУдалениеДублейСервер</CommonModule>
+			<CommonModule>ОбщегоНазначенияПереопределяемый</CommonModule>
+			<Catalog>Договоры</Catalog>
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>СтруктурныеЕдиницы</Catalog>
+			<Document>Занятие</Document>
+			<DataProcessor>ПоискИУдалениеДублей</DataProcessor>
 			<InformationRegister>АктуализированныеКлиенты</InformationRegister>
 		</ChildObjects>
 	</Configuration>
