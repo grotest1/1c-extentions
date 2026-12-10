@@ -72,6 +72,7 @@
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>СтруктурныеЕдиницы</Catalog>
 			<Document>Занятие</Document>
+			<Document>Реализация</Document>
 			<DataProcessor>ПоискИУдалениеДублей</DataProcessor>
 			<InformationRegister>АктуализированныеКлиенты</InformationRegister>
 		</ChildObjects>
