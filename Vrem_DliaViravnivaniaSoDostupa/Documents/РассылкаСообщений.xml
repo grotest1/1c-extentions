@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="e340e8e8-9d85-4fd2-b040-087fb0e0eda6">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.РассылкаСообщений" category="Object">
+				<xr:TypeId>fbd89bb1-0863-4c28-ad03-bea7156e61da</xr:TypeId>
+				<xr:ValueId>4de41110-64ed-42b1-9c97-addb6680819d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.РассылкаСообщений" category="Ref">
+				<xr:TypeId>63153b94-e198-496a-8cd2-9a0ae4e5f61e</xr:TypeId>
+				<xr:ValueId>0febb561-c6f9-4fff-b352-dab43cbd197b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.РассылкаСообщений" category="Selection">
+				<xr:TypeId>068b469a-9630-4342-8682-b7cd1788185f</xr:TypeId>
+				<xr:ValueId>a8711564-9219-4b19-947a-14901ca56974</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.РассылкаСообщений" category="List">
+				<xr:TypeId>24d347ae-006a-4c83-a5b1-0dc4f9728b12</xr:TypeId>
+				<xr:ValueId>e07878a1-ac4b-4467-be91-235f9037f471</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.РассылкаСообщений" category="Manager">
+				<xr:TypeId>171a8090-7560-4f4d-bd40-383f8ddd45e1</xr:TypeId>
+				<xr:ValueId>8fbbd9c3-0789-4fa5-8ec2-9bd85925e9c0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РассылкаСообщений</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f6fc3782-4e5a-4edd-a824-1fec69f81d93</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>
