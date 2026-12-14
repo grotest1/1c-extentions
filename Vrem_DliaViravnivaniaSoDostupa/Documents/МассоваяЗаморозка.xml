@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="4a8abb5a-cc3f-4da3-81e2-1d75d2693ed5">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.МассоваяЗаморозка" category="Object">
+				<xr:TypeId>9d68e72b-e709-412d-9193-b498cd9b503e</xr:TypeId>
+				<xr:ValueId>5a8574b5-eeab-49e9-ba04-85cc113ce5f9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.МассоваяЗаморозка" category="Ref">
+				<xr:TypeId>0ae0531e-c959-4745-95f3-e9e8ca887aae</xr:TypeId>
+				<xr:ValueId>702aa062-53ca-4c38-aa9d-6561e545e672</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.МассоваяЗаморозка" category="Selection">
+				<xr:TypeId>1b376e8e-45d4-459f-a6b1-fa100a149bfb</xr:TypeId>
+				<xr:ValueId>1e7efa2d-470f-45c5-8f32-8f3ecbdd2d59</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.МассоваяЗаморозка" category="List">
+				<xr:TypeId>99c98c7c-8e5d-447c-a1aa-aaac60235216</xr:TypeId>
+				<xr:ValueId>82d02951-8854-40ea-83d1-8866901bc297</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.МассоваяЗаморозка" category="Manager">
+				<xr:TypeId>b9e6c647-8f91-41aa-86e0-859ff617631b</xr:TypeId>
+				<xr:ValueId>8dc4b4cf-d719-4330-894f-66714b225d84</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>МассоваяЗаморозка</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b70a99c8-ea82-404d-8efe-a5aa07eddccb</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>
