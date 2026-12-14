@@ -2211,19 +2211,64 @@
 							</ToolTip>
 							<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="325"/>
 							<ChildItems>
-								<InputField name="Код" id="1">
-									<TitleLocation>Left</TitleLocation>
-									<MaxWidth>12</MaxWidth>
-									<Wrap>false</Wrap>
-									<ContextMenu name="КодКонтекстноеМеню" id="2"/>
-									<ExtendedTooltip name="КодРасширеннаяПодсказка" id="65"/>
-								</InputField>
-								<InputField name="Страна" id="196">
-									<TitleLocation>Left</TitleLocation>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<ContextMenu name="СтранаКонтекстноеМеню" id="197"/>
-									<ExtendedTooltip name="СтранаРасширеннаяПодсказка" id="198"/>
-								</InputField>
+								<UsualGroup name="ГруппаЭЦП" id="709">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа ЭЦП</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа ЭЦП</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЭЦПРасширеннаяПодсказка" id="710"/>
+									<ChildItems>
+										<InputField name="ЭЦП" id="705">
+											<TitleLocation>Left</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ЭЦПКонтекстноеМеню" id="706"/>
+											<ExtendedTooltip name="ЭЦПРасширеннаяПодсказка" id="707"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаКод" id="711">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа код</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа код</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКодРасширеннаяПодсказка" id="712"/>
+									<ChildItems>
+										<InputField name="Страна" id="196">
+											<TitleLocation>Left</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<ContextMenu name="СтранаКонтекстноеМеню" id="197"/>
+											<ExtendedTooltip name="СтранаРасширеннаяПодсказка" id="198"/>
+										</InputField>
+										<InputField name="Код" id="1">
+											<TitleLocation>Left</TitleLocation>
+											<MaxWidth>12</MaxWidth>
+											<Wrap>false</Wrap>
+											<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+											<ExtendedTooltip name="КодРасширеннаяПодсказка" id="65"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
 							</ChildItems>
 						</Page>
 					</ChildItems>
@@ -4439,23 +4484,67 @@
 										<v8:content>Дополнительно</v8:content>
 									</v8:item>
 								</ToolTip>
-								<Group>AlwaysHorizontal</Group>
 								<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="325"/>
 								<ChildItems>
-									<InputField name="Код" id="1">
-										<TitleLocation>Left</TitleLocation>
-										<AutoMaxWidth>false</AutoMaxWidth>
-										<MaxWidth>15</MaxWidth>
-										<Wrap>false</Wrap>
-										<ContextMenu name="КодКонтекстноеМеню" id="2"/>
-										<ExtendedTooltip name="КодРасширеннаяПодсказка" id="65"/>
-									</InputField>
-									<InputField name="Страна" id="196">
-										<TitleLocation>Left</TitleLocation>
-										<AutoMaxWidth>false</AutoMaxWidth>
-										<ContextMenu name="СтранаКонтекстноеМеню" id="197"/>
-										<ExtendedTooltip name="СтранаРасширеннаяПодсказка" id="198"/>
-									</InputField>
+									<UsualGroup name="ГруппаЭЦП" id="709">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа ЭЦП</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа ЭЦП</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаЭЦПРасширеннаяПодсказка" id="710"/>
+										<ChildItems>
+											<InputField name="ЭЦП" id="705">
+												<TitleLocation>Left</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+												<ContextMenu name="ЭЦПКонтекстноеМеню" id="706"/>
+												<ExtendedTooltip name="ЭЦПРасширеннаяПодсказка" id="707"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="ГруппаКод" id="711">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа код</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа код</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаКодРасширеннаяПодсказка" id="712"/>
+										<ChildItems>
+											<InputField name="Страна" id="196">
+												<TitleLocation>Left</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<ContextMenu name="СтранаКонтекстноеМеню" id="197"/>
+												<ExtendedTooltip name="СтранаРасширеннаяПодсказка" id="198"/>
+											</InputField>
+											<InputField name="Код" id="1">
+												<TitleLocation>Left</TitleLocation>
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<MaxWidth>15</MaxWidth>
+												<Wrap>false</Wrap>
+												<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+												<ExtendedTooltip name="КодРасширеннаяПодсказка" id="65"/>
+											</InputField>
+										</ChildItems>
+									</UsualGroup>
 								</ChildItems>
 							</Page>
 						</ChildItems>

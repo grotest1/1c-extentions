@@ -59,7 +59,7 @@
 			</UsePurposes>
 			<ScriptVariant>Russian</ScriptVariant>
 			<Vendor/>
-			<Version>2.39.9 (4.0.65.1)</Version>
+			<Version>2.39.11- (4.0.66.1)</Version>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation/>
 			<DetailedInformation/>
@@ -343,6 +343,7 @@
 			<CommonModule>УправлениеПечатьюКлиент</CommonModule>
 			<CommonModule>УдалениеПомеченныхОбъектовСлужебный</CommonModule>
 			<CommonModule>ОтчетыСервер</CommonModule>
+			<CommonModule>ОбщегоНазначения</CommonModule>
 			<WebService>AccessControl</WebService>
 			<HTTPService>salebot</HTTPService>
 			<HTTPService>extensions</HTTPService>

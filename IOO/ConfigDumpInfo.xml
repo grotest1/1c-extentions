@@ -112,7 +112,7 @@
 		<Metadata name="Catalog.КлючевыеПоказателиЭффективности.Form.ФормаЭлементаТакси" id="12926577-d0e4-4193-9922-b0c88b6cb776" configVersion="1a95cf2d023086e78033a958e93c37bfc00e363f"/>
 		<Metadata name="Catalog.КлючевыеПоказателиЭффективности.Form.ФормаЭлементаТакси.Form" id="12926577-d0e4-4193-9922-b0c88b6cb776.0" configVersion="252c06ccf4b37c4903b2650ea343b5db88459897"/>
 		<Metadata name="Catalog.КлючевыеПоказателиЭффективности.ManagerModule" id="d9afa3eb-1de9-4e7c-ac4c-526200f6ce1a.3" configVersion="cf321c387e4164cd3dff87403808a890a07fe59a"/>
-		<Metadata name="Catalog.Контрагенты" id="431ecd33-0298-4617-b320-8d825c8b458e" configVersion="4575e0834f6e6032a84594b9b53addf7f63b963e">
+		<Metadata name="Catalog.Контрагенты" id="431ecd33-0298-4617-b320-8d825c8b458e" configVersion="98fff705089772dc704c0baa3719f3f1d40ea5c4">
 			<Metadata name="Catalog.Контрагенты.Attribute.СоДоступ_СтруктурнаяЕдиницаДонор1" id="28b85124-f231-427b-b6cd-54a313e2fe74"/>
 			<Metadata name="Catalog.Контрагенты.Attribute.ЭтоКлиентСотрудник" id="41250169-a089-4488-994b-41029d57557c"/>
 			<Metadata name="Catalog.Контрагенты.Attribute.СоДоступУИД_Прошлый" id="573f2256-ba57-4b5b-8e8a-f2fa217ef2be"/>
@@ -138,8 +138,8 @@
 		<Metadata name="Catalog.Контрагенты.Form.ФормаЭлементаКлиентыНовая" id="0ba3fc3b-2b84-4082-93ff-cc88fd824ebd" configVersion="ccae80415ed4c58c15ad4f3358e053b883533a77"/>
 		<Metadata name="Catalog.Контрагенты.Form.ФормаЭлементаКлиентыНовая.Form" id="0ba3fc3b-2b84-4082-93ff-cc88fd824ebd.0" configVersion="b75f05e24227e40c145720c3bf4ad3c13b65a251"/>
 		<Metadata name="Catalog.Контрагенты.Form.ФормаЭлементаКлиентыНоваяТакси" id="26029f62-cbf8-44b3-8812-e885579ab3d3" configVersion="efbc825a77fdd08351e2e2dba10ebabcd4238574"/>
-		<Metadata name="Catalog.Контрагенты.Form.ФормаЭлементаКлиентыНоваяТакси.Form" id="26029f62-cbf8-44b3-8812-e885579ab3d3.0" configVersion="8996f22e8dbdebbabe626bf7dfc88c34a294f706"/>
-		<Metadata name="Catalog.Контрагенты.ManagerModule" id="431ecd33-0298-4617-b320-8d825c8b458e.3" configVersion="9535640638c0f804bc6819f4c4badc59cf3176e6"/>
+		<Metadata name="Catalog.Контрагенты.Form.ФормаЭлементаКлиентыНоваяТакси.Form" id="26029f62-cbf8-44b3-8812-e885579ab3d3.0" configVersion="44828ba3709f68044c3e08124294d052bedc3aad"/>
+		<Metadata name="Catalog.Контрагенты.ManagerModule" id="431ecd33-0298-4617-b320-8d825c8b458e.3" configVersion="76def09b19ba575f8e0d346dfab6ed7a9e643e00"/>
 		<Metadata name="Catalog.Контрагенты.ObjectModule" id="431ecd33-0298-4617-b320-8d825c8b458e.0" configVersion="7d8c86fe6ae613531252129139bd912657d625dd"/>
 		<Metadata name="Catalog.КонтрактыСберЗдоровье" id="2d11df09-cbaf-420c-808c-71cd082eba82" configVersion="75782a6e77a155fbe08f6e9417d0f9dd2c9184ea">
 			<Metadata name="Catalog.КонтрактыСберЗдоровье.Attribute.Отправлен" id="11f5b554-8fe7-4df1-9ba2-955c6dfb9800"/>
@@ -170,16 +170,16 @@
 			<Metadata name="Catalog.Номенклатура.Attribute.ЧленствоПакетУслугСрокДействия" id="e7d9a03a-3e5c-49c2-bb32-94b6aff391fa"/>
 		</Metadata>
 		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлемента" id="9426f059-aaec-4191-b891-eb0ab25d0bb0" configVersion="6dee6bf58bf7bca3db48c9558bd6b671fb4aedc1"/>
-		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлемента.Form" id="9426f059-aaec-4191-b891-eb0ab25d0bb0.0" configVersion="aae79d8588194349044998577ec54dd48549a0c5"/>
+		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлемента.Form" id="9426f059-aaec-4191-b891-eb0ab25d0bb0.0" configVersion="dde304997b76a831eba7f04b6e6f530ebf7a6ee4"/>
 		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлементаТакси" id="9753841a-b0fd-4a1f-aeab-b7a42c651654" configVersion="bf3b0c4a3fe2ea56ea00a19c66ea323282e00644"/>
-		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлементаТакси.Form" id="9753841a-b0fd-4a1f-aeab-b7a42c651654.0" configVersion="af3106ebf6f18c032986f9d034334d879e0a1103"/>
+		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлементаТакси.Form" id="9753841a-b0fd-4a1f-aeab-b7a42c651654.0" configVersion="9f6fddb704371377770f647fe4119e71e376c2bf"/>
 		<Metadata name="Catalog.Номенклатура.ObjectModule" id="e1b13172-61d0-4f57-9537-c7993ca7b2be.0" configVersion="5ca036a3fcc73d6b446cff0b8c76358defbd1318"/>
 		<Metadata name="Catalog.Организации" id="6576a615-78b4-4e00-9af3-314c58d81687" configVersion="7ff11b3c07243e17e1eaa16d587705f5dfef4014">
 			<Metadata name="Catalog.Организации.Attribute.ФИООтветственногоЗаСправки" id="2826c0ed-fa4c-4380-8841-5077cbe02ab7"/>
 			<Metadata name="Catalog.Организации.Attribute.ДолжностьОтветственногоЗаСправки" id="928d7676-3311-41ee-96c6-f3974891de94"/>
 		</Metadata>
 		<Metadata name="Catalog.Организации.Form.ФормаЭлемента" id="3cda0fa8-85a3-405f-ba5e-e312a78c4ab3" configVersion="4ec277bd357687b16b8f4eafbbe1cbbd3a27e33b"/>
-		<Metadata name="Catalog.Организации.Form.ФормаЭлемента.Form" id="3cda0fa8-85a3-405f-ba5e-e312a78c4ab3.0" configVersion="cacb268c44859cb1e99a72f4f2f1da06658af9c9"/>
+		<Metadata name="Catalog.Организации.Form.ФормаЭлемента.Form" id="3cda0fa8-85a3-405f-ba5e-e312a78c4ab3.0" configVersion="26265a60faa9a52fed49d5d39c5aa9eec41a96ad"/>
 		<Metadata name="Catalog.Организации.Form.ФормаЭлементаТакси" id="a9795035-781f-4a3f-bf08-91a5e932c0f9" configVersion="8abe2cc0b3b40e4717b9c13a9e37158b918dcbc5"/>
 		<Metadata name="Catalog.Организации.Form.ФормаЭлементаТакси.Form" id="a9795035-781f-4a3f-bf08-91a5e932c0f9.0" configVersion="25d6ed98277b92289423c0933f5f8bf9925ba1e4"/>
 		<Metadata name="Catalog.ПодключаемоеОборудование" id="649f4e73-1400-4e2c-be5a-fa738278cc32" configVersion="d7633ab3df704af64a25860d8b7ff7741cec74a8"/>
@@ -226,9 +226,9 @@
 			<Metadata name="Catalog.Сотрудники.Attribute.ФХ_Id_CoMagic1" id="714ed2b9-5279-4c1d-ae63-68a536a9fc00"/>
 		</Metadata>
 		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента" id="c2d6d24a-7123-4b02-a39c-e9b35220d561" configVersion="1dc098b02fbb84538b9b09d8471a487b5ba4d0be"/>
-		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента.Form" id="c2d6d24a-7123-4b02-a39c-e9b35220d561.0" configVersion="ce7b4856124a55a505533ac2a29af774bf08803a"/>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента.Form" id="c2d6d24a-7123-4b02-a39c-e9b35220d561.0" configVersion="64f7dbecf2b2ef397b236fc55659cedb1f2d4c40"/>
 		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлементаТакси" id="30921bc0-30b0-41d2-89e5-26c01a7ef09c" configVersion="ce86dbe1425e677a5d462e44c4468dd3808ab5ec"/>
-		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлементаТакси.Form" id="30921bc0-30b0-41d2-89e5-26c01a7ef09c.0" configVersion="fb8e458bd59ef162380b38e1f73b74915ee0d4ef"/>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлементаТакси.Form" id="30921bc0-30b0-41d2-89e5-26c01a7ef09c.0" configVersion="a5f7f39e5fd5eb84cf4263a9b0c13ab49fb901f3"/>
 		<Metadata name="Catalog.Сотрудники.ObjectModule" id="a1340f39-fe6e-42e3-aa2f-98eaba34dc04.0" configVersion="1d0a4a7f9cf1ee5bfc40c478ee9376777a344cd4"/>
 		<Metadata name="Catalog.СтатьиДвиженияДенежныхСредств" id="6a48d962-ac92-4435-9377-30927dee3311" configVersion="e3086fbbff096ef39ef47b36bcc79267496a52f2"/>
 		<Metadata name="Catalog.СтатьиДвиженияДенежныхСредств.ManagerModule" id="6a48d962-ac92-4435-9377-30927dee3311.3" configVersion="43d2b4c0522c5e4465ee79551524f5f013cdfefa"/>
@@ -308,6 +308,8 @@
 		<Metadata name="CommonModule.МенеджерОборудованияСКУД_КОРП.Module" id="c2eb67b3-bd0f-4e51-ad77-56c809a7ba77.0" configVersion="668f2b340f9f88492697ca2826684b8d5c776493"/>
 		<Metadata name="CommonModule.МессенджерФитнес" id="4b647dd8-5def-4d9f-a6ab-436a48f43b30" configVersion="c3b731dd13391c39b93331102e7957601b16f79c"/>
 		<Metadata name="CommonModule.МессенджерФитнес.Module" id="4b647dd8-5def-4d9f-a6ab-436a48f43b30.0" configVersion="7740d9137ffe538e8fd6f31573a0b273427bfa72"/>
+		<Metadata name="CommonModule.ОбщегоНазначения" id="5621cc5a-25b9-4a05-a34a-388eabcc6112" configVersion="543d03f69ef15ac046d01d956a1a7229c6ca9054"/>
+		<Metadata name="CommonModule.ОбщегоНазначения.Module" id="5621cc5a-25b9-4a05-a34a-388eabcc6112.0" configVersion="c6268d03bb4d5d7d29f9ad20b849cb98de889c10"/>
 		<Metadata name="CommonModule.ОбщегоНазначенияГлобальный" id="e435f873-e272-4870-a885-ede9505d3324" configVersion="e78be2746142d6b5451e3f4395303685800770ae"/>
 		<Metadata name="CommonModule.ОбщегоНазначенияГлобальный.Module" id="e435f873-e272-4870-a885-ede9505d3324.0" configVersion="2e81afaf711d1c9afb8b31796de12906c6dfec45"/>
 		<Metadata name="CommonModule.ОпреацииСЧПУ" id="b215e0be-d5a4-4743-a6da-2e4aa4017419" configVersion="269e004d9fcf6429dfb34781973641f32814a163"/>
@@ -318,8 +320,8 @@
 		<Metadata name="CommonModule.РегламентныеЗаданияСерверФитнес.Module" id="e4cbaaf9-32d7-497d-bda7-646746609b62.0" configVersion="e133eff8af729f0f2283d5c8227c0a21d5dd5d06"/>
 		<Metadata name="CommonModule.Сегменты" id="a7be3131-e5a8-4d36-bc25-3614ff6241dc" configVersion="87e47e222412e38ecb218641b75cf3a33a707481"/>
 		<Metadata name="CommonModule.Сегменты.Module" id="a7be3131-e5a8-4d36-bc25-3614ff6241dc.0" configVersion="3b060ecf2c0198de35249e6c326f07076b0f6cd7"/>
-		<Metadata name="CommonModule.СоДоступКлубов" id="c46462c1-af0f-4cef-9fe5-54f8e2c128e6" configVersion="aed5ad898c2acaa9e6a16227cdc069c836f0b3ee"/>
-		<Metadata name="CommonModule.СоДоступКлубов.Module" id="c46462c1-af0f-4cef-9fe5-54f8e2c128e6.0" configVersion="403301b0bf9ddb76a3108515b4806d153366e0c8"/>
+		<Metadata name="CommonModule.СоДоступКлубов" id="c46462c1-af0f-4cef-9fe5-54f8e2c128e6" configVersion="047e57a917c20cec1f28e9699e0d76cd07c4522d"/>
+		<Metadata name="CommonModule.СоДоступКлубов.Module" id="c46462c1-af0f-4cef-9fe5-54f8e2c128e6.0" configVersion="c5214375c49501bb5290809b0f196f6b439a639a"/>
 		<Metadata name="CommonModule.СпискиВыбораКлиентСервер" id="1dd380fe-6958-4267-aba8-213656593e26" configVersion="e256d4828d294f7978233c928cad071c76fe6ea4"/>
 		<Metadata name="CommonModule.СпискиВыбораКлиентСервер.Module" id="1dd380fe-6958-4267-aba8-213656593e26.0" configVersion="7754f9dd4f4d3b3e2cb8022451c7439544cb82cd"/>
 		<Metadata name="CommonModule.ТриггерныеСобытия_КОРП" id="3da90755-c8fb-41d5-b83b-90c66bed2489" configVersion="653de9ac8aec379a7101cad2d55e5fd568294f6d"/>
@@ -539,7 +541,7 @@
 		<Metadata name="CommonPicture.ШаблонКарточка" id="20cba160-6e74-4637-b181-65825dc66134" configVersion="51f79a7934a7bb9f9205ea2ba49f933749b60abf"/>
 		<Metadata name="CommonPicture.ШаблонТекстоваяКарточка" id="fc0f9654-3ef6-4187-8a08-a08a2c18e7c1" configVersion="5e28133e76a8d0686f9aefce574b72b77d3b2845"/>
 		<Metadata name="CommonPicture.ЯндексPayБелая" id="08b9b851-8d90-4fb4-a356-0ff6fa2fa005" configVersion="74361eaf94be78cb7c262b1d75458091458ad38a"/>
-		<Metadata name="Configuration._ИОО_" id="85497774-0cda-447d-b857-68bc9f31f1fc" configVersion="c181448ffe26bc9c2b4c764fa27897251aa1fc07"/>
+		<Metadata name="Configuration._ИОО_" id="85497774-0cda-447d-b857-68bc9f31f1fc" configVersion="b6438f41509e9f15a58c893a5b0da08eb06b6300"/>
 		<Metadata name="Configuration._ИОО_.MainSectionCommandInterface" id="f0879979-59b4-4b33-a0d4-557313841823.9" configVersion="2deea849f8f46a1cec934662f7cc41b8698c9593"/>
 		<Metadata name="Constant.ИОО_АктуальныеКлиентыКол" id="6c021b1f-b5c8-41bb-aa8c-7498eb3be72c" configVersion="6b757145a1cdd8ed8a881466fbc2dc80407ef0a6"/>
 		<Metadata name="Constant.ИОО_ИспользуетсяСберЗдоровье" id="3839f3c9-b147-4fa7-8a71-04e16ca8f6a4" configVersion="7d962c0cc1d7fd7b7c998e1841a592de1a3d51c2"/>
@@ -569,7 +571,7 @@
 		<Metadata name="DataProcessor.ПанельАдминистрирования_НастройкаУчета.Form.РазделКлиенты.Form" id="8cf2c354-a247-4d2e-a6f8-623ecd65ac44.0" configVersion="92e327e22e716929b83119aecae5901e48775915"/>
 		<Metadata name="DataProcessor.ПомощникПроведенияОплаты" id="51146b77-5a95-4a5e-83ee-7d18647b2dcc" configVersion="77eff89b531a3df5680412e3f808f0407e3d8955"/>
 		<Metadata name="DataProcessor.ПомощникПроведенияОплаты.Form.ФормаОплаты" id="6a7be62d-f14c-42a7-9548-fe94095e1d25" configVersion="2c1ebd545f694f97836585dd86643910d8943f0b"/>
-		<Metadata name="DataProcessor.ПомощникПроведенияОплаты.Form.ФормаОплаты.Form" id="6a7be62d-f14c-42a7-9548-fe94095e1d25.0" configVersion="0075e8c51631224f25a28792e70e1bdadb203250"/>
+		<Metadata name="DataProcessor.ПомощникПроведенияОплаты.Form.ФормаОплаты.Form" id="6a7be62d-f14c-42a7-9548-fe94095e1d25.0" configVersion="8cd02c867674bef67a09ecb307f02542c8acf229"/>
 		<Metadata name="DataProcessor.ПомощникПроведенияОплаты.Form.ФормаОтправкиПлатежейСБП" id="081826fe-1a3d-48d4-a45b-d5ababd24a73" configVersion="bbe6fa5da16cd5d867609a32ef332457c4ad1438"/>
 		<Metadata name="DataProcessor.ПомощникПроведенияОплаты.Form.ФормаОтправкиПлатежейСБП.Form" id="081826fe-1a3d-48d4-a45b-d5ababd24a73.0" configVersion="2163162fd0e6b0e2d36fddc36ed6a78c8f465c36"/>
 		<Metadata name="DataProcessor.ПомощникПроведенияОплаты.ManagerModule" id="51146b77-5a95-4a5e-83ee-7d18647b2dcc.2" configVersion="87354d8e171462fb4e8fe0e2d9f89e943838a422"/>
@@ -623,7 +625,7 @@
 			<Metadata name="Document.ВозвратОтПокупателя.TabularSection.Запасы" id="f9288edb-2286-4958-9e39-6d8eb7c67446"/>
 		</Metadata>
 		<Metadata name="Document.ВозвратОтПокупателя.ManagerModule" id="eed92c3d-0112-4e47-9123-dedf178d0230.2" configVersion="14afdab89ae33ec5754e8a2eb2b1aaf8d9b22ad1"/>
-		<Metadata name="Document.ВозвратОтПокупателя.ObjectModule" id="eed92c3d-0112-4e47-9123-dedf178d0230.0" configVersion="9d4d616b0ba07631254a17eabb91954283143df6"/>
+		<Metadata name="Document.ВозвратОтПокупателя.ObjectModule" id="eed92c3d-0112-4e47-9123-dedf178d0230.0" configVersion="014f9ab50eee7a75ceb1a18a1efe9e937d900164"/>
 		<Metadata name="Document.ВозвратПоставщику" id="ac4338bc-5d30-46e1-93a7-f089c9b8e650" configVersion="6e5362487401b2e705a5771c7b8b026f668300bd">
 			<Metadata name="Document.ВозвратПоставщику.TabularSection.Запасы" id="8799145d-bfd8-41d6-802c-af6f3444e746"/>
 			<Metadata name="Document.ВозвратПоставщику.Attribute.ОснованиеВозврата" id="a2767082-7118-4ca9-a462-439d5d183da5"/>
@@ -645,17 +647,17 @@
 		<Metadata name="Document.Занятие.Form.ФормаГрупповогоЗанятия" id="782b4bf6-8cfe-4247-80ea-07843bd20b06" configVersion="fd989f46957b39d7a5b8cae0ad813f05342da3ef"/>
 		<Metadata name="Document.Занятие.Form.ФормаГрупповогоЗанятия.Form" id="782b4bf6-8cfe-4247-80ea-07843bd20b06.0" configVersion="3c0b9ce9090e0b892207eb27ce4da119c27b2a94"/>
 		<Metadata name="Document.Занятие.Form.ФормаГрупповогоЗанятияНовая" id="2ca99952-5174-41b5-8a34-024d76ce7bea" configVersion="806229a0ac20e75a79c77b8b7a2c1e79c53915cc"/>
-		<Metadata name="Document.Занятие.Form.ФормаГрупповогоЗанятияНовая.Form" id="2ca99952-5174-41b5-8a34-024d76ce7bea.0" configVersion="a2e2a01f6a397bf4fff0a6cee9403f2017a007df"/>
+		<Metadata name="Document.Занятие.Form.ФормаГрупповогоЗанятияНовая.Form" id="2ca99952-5174-41b5-8a34-024d76ce7bea.0" configVersion="d7f27b47db18cd8ec28e0a50204416ca34fbe02e"/>
 		<Metadata name="Document.Занятие.Form.ФормаГрупповогоЗанятияНоваяТакси" id="0a9cd40a-b02f-48f0-85fd-52b4b7e1787b" configVersion="40434e5010743930bb56c0d1f3366a61f9a241d9"/>
-		<Metadata name="Document.Занятие.Form.ФормаГрупповогоЗанятияНоваяТакси.Form" id="0a9cd40a-b02f-48f0-85fd-52b4b7e1787b.0" configVersion="cc3848eadf53fe6f3b04230749c107d22e501733"/>
+		<Metadata name="Document.Занятие.Form.ФормаГрупповогоЗанятияНоваяТакси.Form" id="0a9cd40a-b02f-48f0-85fd-52b4b7e1787b.0" configVersion="a45a865ddd083e649d7a7aa54241f13930928ec7"/>
 		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятия" id="da20c23d-70e7-4a63-ac9f-0ac32baf06e8" configVersion="9d5e9838b04251cfe6df93ce2b407f248b871571"/>
-		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятия.Form" id="da20c23d-70e7-4a63-ac9f-0ac32baf06e8.0" configVersion="ad41a09f54e73d06e011df2dff3d1a7fd0bbe650"/>
+		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятия.Form" id="da20c23d-70e7-4a63-ac9f-0ac32baf06e8.0" configVersion="04c6cc1749c53bb892272ec0124d169ebdcf1f03"/>
 		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятияНовая" id="447d531b-d285-4ee0-997c-10ebc4a44366" configVersion="1a1267025af5ea49312289f5b151530657c81a3c"/>
-		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятияНовая.Form" id="447d531b-d285-4ee0-997c-10ebc4a44366.0" configVersion="f397ea6b59657b5229f88692d4a61ad9d14a46d8"/>
+		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятияНовая.Form" id="447d531b-d285-4ee0-997c-10ebc4a44366.0" configVersion="301d2fc4719f20bccba85ee5bdaa7f7e034c2826"/>
 		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятияНоваяТакси" id="65eab3d5-835f-4291-bae1-a6e3898ef4c8" configVersion="6569233df34997b4f73347393fce086f8328dbcd"/>
-		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятияНоваяТакси.Form" id="65eab3d5-835f-4291-bae1-a6e3898ef4c8.0" configVersion="4ce42af296b623237bc51a295fc86813a70cdc11"/>
+		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятияНоваяТакси.Form" id="65eab3d5-835f-4291-bae1-a6e3898ef4c8.0" configVersion="5dff7237de679d74f346f8848709681e618a2091"/>
 		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятияТакси" id="7b8ac84f-0cb5-438e-82d3-5d62b73f5f1f" configVersion="3a3d21a6306acb531a9e5dc40078e9dd418bda97"/>
-		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятияТакси.Form" id="7b8ac84f-0cb5-438e-82d3-5d62b73f5f1f.0" configVersion="07411182f15b1e40c673e156aad0601bce64c3a1"/>
+		<Metadata name="Document.Занятие.Form.ФормаПерсональногоЗанятияТакси.Form" id="7b8ac84f-0cb5-438e-82d3-5d62b73f5f1f.0" configVersion="a4a3839e502ac1977d7872b93b731694f932ddc8"/>
 		<Metadata name="Document.Занятие.Form.ФормаПосещенияСалонаКрасоты" id="0bb69bed-f2c8-463d-9901-ceed8c72b042" configVersion="50654429972de54a70d5fde376373f65bca7d9d8"/>
 		<Metadata name="Document.Занятие.Form.ФормаПосещенияСалонаКрасоты.Form" id="0bb69bed-f2c8-463d-9901-ceed8c72b042.0" configVersion="56d4c9050c846915c25d2aa38f60b837b18fc6d3"/>
 		<Metadata name="Document.Занятие.Form.ФормаПосещенияСалонаКрасотыТакси" id="de4bfcbd-c5b2-49d5-9294-669a7ed9d885" configVersion="5aad2f3c56a285a5458d2d25f6c30c958cf37b27"/>
@@ -750,9 +752,9 @@
 		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаВыбораТакси" id="af959ca0-1c2d-42b0-bd4e-2d30bd6faeab" configVersion="bd7240637e6abf745d084dd021a94c1ad05e4971"/>
 		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаВыбораТакси.Form" id="af959ca0-1c2d-42b0-bd4e-2d30bd6faeab.0" configVersion="b71645b8d39d7e61c2c84281869ecd57c1518956"/>
 		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаДокумента" id="0d72d018-5762-44a7-b929-99bf02baef59" configVersion="5f5b9889c42c7c931a429da408e4c66b38407b70"/>
-		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаДокумента.Form" id="0d72d018-5762-44a7-b929-99bf02baef59.0" configVersion="8300ce45f1d2cc0bf6f9b16c871ce1fda4a6a1ad"/>
+		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаДокумента.Form" id="0d72d018-5762-44a7-b929-99bf02baef59.0" configVersion="cd99db6dd9528267dd9f542dabc491926223264e"/>
 		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаДокументаТакси" id="34cf8fb9-34c5-4a32-aea2-6029b8c20bfc" configVersion="afb48fe2d8a731f578793dd4b6ed3a0d909bd01a"/>
-		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаДокументаТакси.Form" id="34cf8fb9-34c5-4a32-aea2-6029b8c20bfc.0" configVersion="18e6e11f2224b93c5a379a1d33c0192e7b4039c5"/>
+		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаДокументаТакси.Form" id="34cf8fb9-34c5-4a32-aea2-6029b8c20bfc.0" configVersion="fbaedff3dfe4b0796cbdfa0e7647442c8e42c5ed"/>
 		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаСписка" id="03cf936a-265d-4f4b-b0f2-d1b311cf9ca0" configVersion="7933df22fd14a1ebd993c942d7776a74de80fe43"/>
 		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаСписка.Form" id="03cf936a-265d-4f4b-b0f2-d1b311cf9ca0.0" configVersion="750fecad638d4b9a61db3fe275d7c931a828c73c"/>
 		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаСпискаТакси" id="b7a6ec16-4269-41c7-850a-71f62823d267" configVersion="0f018bc35173887ef88c60378427db956ea76d11"/>
@@ -1247,13 +1249,13 @@
 			<Metadata name="InformationRegister.Обсуждения.Command.История" id="12c00845-4124-4537-b160-d564f24894f3"/>
 		</Metadata>
 		<Metadata name="InformationRegister.Обсуждения.ManagerModule" id="70b8f457-89f4-4e4e-b12d-0bf2a6708e79.2" configVersion="502615a4c5aae6754ac7291f799e11267471493d"/>
-		<Metadata name="InformationRegister.ОплатыИтоги" id="8f6c9e39-6b37-481e-9631-610c78583dbf" configVersion="639dee3c1036781db1a72d57b6ccac62861043e3">
+		<Metadata name="InformationRegister.ОплатыИтоги" id="8f6c9e39-6b37-481e-9631-610c78583dbf" configVersion="d972a8aede12980e54cedd86f8721c8e68ef2092">
 			<Metadata name="InformationRegister.ОплатыИтоги.Resource.СуммаВозвращено" id="2fe8de94-668c-4f09-9441-4374b1d98b8d"/>
 			<Metadata name="InformationRegister.ОплатыИтоги.Resource.СуммаОплачено" id="92960f72-7a0a-44f8-a751-6ff929d10006"/>
 			<Metadata name="InformationRegister.ОплатыИтоги.Dimension.ОснованиеОплаты" id="b55ffb23-0abd-4d32-ad64-e1db6aa5418a"/>
 			<Metadata name="InformationRegister.ОплатыИтоги.Resource.СуммаВозврата" id="b90d1dad-0e0c-42bf-9bcf-209aa7d946af"/>
 		</Metadata>
-		<Metadata name="InformationRegister.ОплатыИтоги.RecordSetModule" id="8f6c9e39-6b37-481e-9631-610c78583dbf.1" configVersion="5823ef69a278094b4c68a87638ac8199356d6b00"/>
+		<Metadata name="InformationRegister.ОплатыИтоги.RecordSetModule" id="8f6c9e39-6b37-481e-9631-610c78583dbf.1" configVersion="20e42e95cc12f9acb03044c76d0f8fa630d7c967"/>
 		<Metadata name="InformationRegister.ОшибкиФото" id="172f08b4-9c5a-40e8-9e85-f4301242bc0d" configVersion="27570577a8e6b552ffaa5c433d6c20041db7d784">
 			<Metadata name="InformationRegister.ОшибкиФото.Dimension.Дата" id="29d85374-6e3d-44f9-8776-8702cdf4e288"/>
 			<Metadata name="InformationRegister.ОшибкиФото.Dimension.ВариантПропуска" id="4205a099-7812-40c0-9a6d-5a44a57e1b37"/>

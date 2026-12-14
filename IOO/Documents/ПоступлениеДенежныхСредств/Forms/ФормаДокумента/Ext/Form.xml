@@ -126,6 +126,16 @@
 				</ToolTip>
 				<ExtendedTooltip name="ФормаГруппаПечатьРасширеннаяПодсказка" id="998"/>
 				<ChildItems>
+					<Button name="ФормаПречек" id="2300">
+						<Type>CommandBarButton</Type>
+						<Representation>PictureAndText</Representation>
+						<CommandName>0</CommandName>
+						<Picture>
+							<xr:Ref>CommonPicture.Чек</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<ExtendedTooltip name="ФормаПречекРасширеннаяПодсказка" id="2301"/>
+					</Button>
 					<Popup name="ГруппаПечать" id="466">
 						<Title>
 							<v8:item>
@@ -2968,6 +2978,16 @@
 					</ToolTip>
 					<ExtendedTooltip name="ФормаГруппаПечатьРасширеннаяПодсказка" id="998"/>
 					<ChildItems>
+						<Button name="ФормаПречек" id="2300">
+							<Type>CommandBarButton</Type>
+							<Representation>PictureAndText</Representation>
+							<CommandName>0</CommandName>
+							<Picture>
+								<xr:Ref>CommonPicture.Чек</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<ExtendedTooltip name="ФормаПречекРасширеннаяПодсказка" id="2301"/>
+						</Button>
 						<Popup name="ГруппаПечать" id="466">
 							<Title>
 								<v8:item>

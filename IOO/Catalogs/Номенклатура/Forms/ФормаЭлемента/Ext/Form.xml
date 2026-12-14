@@ -1462,6 +1462,53 @@
 																		</LabelDecoration>
 																	</ChildItems>
 																</UsualGroup>
+																<UsualGroup name="ГруппаАрендаСВидеозаписью" id="16297">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа аренда с видеозаписью</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа аренда с видеозаписью</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<Representation>None</Representation>
+																	<ShowTitle>false</ShowTitle>
+																	<ExtendedTooltip name="ГруппаАрендаСВидеозаписьюРасширеннаяПодсказка" id="16298"/>
+																	<ChildItems>
+																		<LabelDecoration name="ДекорацияАрендаСВидеозаписью" id="16299">
+																			<Width>18</Width>
+																			<Title formatted="false">
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Аренда с видеозаписью:</v8:content>
+																				</v8:item>
+																			</Title>
+																			<ContextMenu name="ДекорацияАрендаСВидеозаписьюКонтекстноеМеню" id="16300"/>
+																			<ExtendedTooltip name="ДекорацияАрендаСВидеозаписьюРасширеннаяПодсказка" id="16301"/>
+																		</LabelDecoration>
+																		<CheckBoxField name="АрендаЗалаСВидеозаписью" id="16302">
+																			<TitleLocation>None</TitleLocation>
+																			<ToolTip>
+																				<v8:item>
+																					<v8:lang>en</v8:lang>
+																					<v8:content>Enable this option if the session will be recorded. Requires the Videometrica integration to be enabled.</v8:content>
+																				</v8:item>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Включите, если занятие будет проходить с видеозаписью. Используется при подключенной интеграции Videometrica.</v8:content>
+																				</v8:item>
+																			</ToolTip>
+																			<ToolTipRepresentation>Button</ToolTipRepresentation>
+																			<CheckBoxType>Switcher</CheckBoxType>
+																			<ContextMenu name="АрендаЗалаСВидеозаписьюКонтекстноеМеню" id="16303"/>
+																			<ExtendedTooltip name="АрендаЗалаСВидеозаписьюРасширеннаяПодсказка" id="16304"/>
+																		</CheckBoxField>
+																	</ChildItems>
+																</UsualGroup>
 															</ChildItems>
 														</UsualGroup>
 														<UsualGroup name="ГруппаВводнаяТренеровка" id="4348">
@@ -10765,34 +10812,23 @@ If a fixed price is selected, then the price is debited according to the cost of
 										</InputField>
 									</ChildItems>
 								</UsualGroup>
-								<UsualGroup name="СтраницаДополнительныеРеквизиты" id="31">
+								<UsualGroup name="ГруппаДополнительныеРеквизиты" id="15703">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Дополнительные реквизиты</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>en</v8:lang>
-											<v8:content>Additional attributes</v8:content>
+											<v8:content>Группа дополнительные реквизиты</v8:content>
 										</v8:item>
 									</Title>
-									<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem"/>
 									<ToolTip>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Дополнительные реквизиты</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>en</v8:lang>
-											<v8:content>Additional attributes</v8:content>
+											<v8:content>Группа дополнительные реквизиты</v8:content>
 										</v8:item>
 									</ToolTip>
 									<Group>Vertical</Group>
-									<VerticalSpacing>Single</VerticalSpacing>
-									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="СтраницаДополнительныеРеквизитыExtendedTooltip" id="449"/>
+									<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="15704"/>
 									<ChildItems>
 										<LabelDecoration name="ДекорацияДополнительныеРеквизиты" id="13905">
 											<Width>25</Width>
@@ -10806,6 +10842,35 @@ If a fixed price is selected, then the price is debited according to the cost of
 											<ContextMenu name="ДекорацияДополнительныеРеквизитыКонтекстноеМеню" id="13906"/>
 											<ExtendedTooltip name="ДекорацияДополнительныеРеквизитыРасширеннаяПодсказка" id="13907"/>
 										</LabelDecoration>
+										<UsualGroup name="СтраницаДополнительныеРеквизиты" id="31">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Дополнительные реквизиты</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Additional attributes</v8:content>
+												</v8:item>
+											</Title>
+											<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Дополнительные реквизиты</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Additional attributes</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<VerticalSpacing>Single</VerticalSpacing>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="СтраницаДополнительныеРеквизитыExtendedTooltip" id="449"/>
+										</UsualGroup>
 									</ChildItems>
 								</UsualGroup>
 								<UsualGroup name="ГруппаДополнительно" id="2702">
@@ -16388,6 +16453,9 @@ After confirming the application, the customer will be able to purchase packages
 															<Width>12</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<DropListButton>true</DropListButton>
+															<ListChoiceMode>true</ListChoiceMode>
+															<ChooseType>false</ChooseType>
+															<TextEdit>false</TextEdit>
 															<ChoiceList>
 																<xr:Item>
 																	<xr:Presentation/>
@@ -18361,6 +18429,53 @@ After confirming the application, the customer will be able to purchase packages
 																				<ContextMenu name="ДекорацияПояснениеОтменаРезерваКонтекстноеМеню" id="7431"/>
 																				<ExtendedTooltip name="ДекорацияПояснениеОтменаРезерваРасширеннаяПодсказка" id="7432"/>
 																			</LabelDecoration>
+																		</ChildItems>
+																	</UsualGroup>
+																	<UsualGroup name="ГруппаАрендаСВидеозаписью" id="16297">
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Группа аренда с видеозаписью</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ToolTip>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Группа аренда с видеозаписью</v8:content>
+																			</v8:item>
+																		</ToolTip>
+																		<Representation>None</Representation>
+																		<ShowTitle>false</ShowTitle>
+																		<ExtendedTooltip name="ГруппаАрендаСВидеозаписьюРасширеннаяПодсказка" id="16298"/>
+																		<ChildItems>
+																			<LabelDecoration name="ДекорацияАрендаСВидеозаписью" id="16299">
+																				<Width>18</Width>
+																				<Title formatted="false">
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Аренда с видеозаписью:</v8:content>
+																					</v8:item>
+																				</Title>
+																				<ContextMenu name="ДекорацияАрендаСВидеозаписьюКонтекстноеМеню" id="16300"/>
+																				<ExtendedTooltip name="ДекорацияАрендаСВидеозаписьюРасширеннаяПодсказка" id="16301"/>
+																			</LabelDecoration>
+																			<CheckBoxField name="АрендаЗалаСВидеозаписью" id="16302">
+																				<TitleLocation>None</TitleLocation>
+																				<ToolTip>
+																					<v8:item>
+																						<v8:lang>en</v8:lang>
+																						<v8:content>Enable this option if the session will be recorded. Requires the Videometrica integration to be enabled.</v8:content>
+																					</v8:item>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Включите, если занятие будет проходить с видеозаписью. Используется при подключенной интеграции Videometrica.</v8:content>
+																					</v8:item>
+																				</ToolTip>
+																				<ToolTipRepresentation>Button</ToolTipRepresentation>
+																				<CheckBoxType>Switcher</CheckBoxType>
+																				<ContextMenu name="АрендаЗалаСВидеозаписьюКонтекстноеМеню" id="16303"/>
+																				<ExtendedTooltip name="АрендаЗалаСВидеозаписьюРасширеннаяПодсказка" id="16304"/>
+																			</CheckBoxField>
 																		</ChildItems>
 																	</UsualGroup>
 																</ChildItems>
@@ -27649,34 +27764,23 @@ If a fixed price is selected, then the price is debited according to the cost of
 											</InputField>
 										</ChildItems>
 									</UsualGroup>
-									<UsualGroup name="СтраницаДополнительныеРеквизиты" id="31">
+									<UsualGroup name="ГруппаДополнительныеРеквизиты" id="15703">
 										<Title>
 											<v8:item>
 												<v8:lang>ru</v8:lang>
-												<v8:content>Дополнительные реквизиты</v8:content>
-											</v8:item>
-											<v8:item>
-												<v8:lang>en</v8:lang>
-												<v8:content>Additional attributes</v8:content>
+												<v8:content>Группа дополнительные реквизиты</v8:content>
 											</v8:item>
 										</Title>
-										<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem"/>
 										<ToolTip>
 											<v8:item>
 												<v8:lang>ru</v8:lang>
-												<v8:content>Дополнительные реквизиты</v8:content>
-											</v8:item>
-											<v8:item>
-												<v8:lang>en</v8:lang>
-												<v8:content>Additional attributes</v8:content>
+												<v8:content>Группа дополнительные реквизиты</v8:content>
 											</v8:item>
 										</ToolTip>
 										<Group>Vertical</Group>
-										<VerticalSpacing>Single</VerticalSpacing>
-										<Behavior>Usual</Behavior>
 										<Representation>None</Representation>
 										<ShowTitle>false</ShowTitle>
-										<ExtendedTooltip name="СтраницаДополнительныеРеквизитыExtendedTooltip" id="449"/>
+										<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="15704"/>
 										<ChildItems>
 											<LabelDecoration name="ДекорацияДополнительныеРеквизиты" id="13905">
 												<Width>25</Width>
@@ -27690,6 +27794,35 @@ If a fixed price is selected, then the price is debited according to the cost of
 												<ContextMenu name="ДекорацияДополнительныеРеквизитыКонтекстноеМеню" id="13906"/>
 												<ExtendedTooltip name="ДекорацияДополнительныеРеквизитыРасширеннаяПодсказка" id="13907"/>
 											</LabelDecoration>
+											<UsualGroup name="СтраницаДополнительныеРеквизиты" id="31">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Дополнительные реквизиты</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Additional attributes</v8:content>
+													</v8:item>
+												</Title>
+												<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Дополнительные реквизиты</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>en</v8:lang>
+														<v8:content>Additional attributes</v8:content>
+													</v8:item>
+												</ToolTip>
+												<Group>Vertical</Group>
+												<VerticalSpacing>Single</VerticalSpacing>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="СтраницаДополнительныеРеквизитыExtendedTooltip" id="449"/>
+											</UsualGroup>
 										</ChildItems>
 									</UsualGroup>
 									<UsualGroup name="ГруппаДополнительно" id="2702">
@@ -27801,7 +27934,7 @@ If a fixed price is selected, then the price is debited according to the cost of
 																<TitleTextColor>style:AccentColor</TitleTextColor>
 																<TitleLocation>None</TitleLocation>
 																<AutoMaxWidth>false</AutoMaxWidth>
-																<MaxWidth>40</MaxWidth>
+																<MaxWidth>37</MaxWidth>
 																<ClearButton>true</ClearButton>
 																<ChoiceParameterLinks>
 																	<xr:Link>
@@ -33226,6 +33359,9 @@ After confirming the application, the customer will be able to purchase packages
 																<MaxWidth>13</MaxWidth>
 																<HorizontalStretch>false</HorizontalStretch>
 																<DropListButton>true</DropListButton>
+																<ListChoiceMode>true</ListChoiceMode>
+																<ChooseType>false</ChooseType>
+																<TextEdit>false</TextEdit>
 																<ChoiceList>
 																	<xr:Item>
 																		<xr:Presentation/>

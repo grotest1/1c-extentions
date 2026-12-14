@@ -1210,7 +1210,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<Width>40</Width>
+																			<Width>39</Width>
 																			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 																			<ChoiceParameters>
 																				<app:item name="Отбор.ЭтоУслуга">
@@ -1567,6 +1567,53 @@
 																	<CheckBoxType>Switcher</CheckBoxType>
 																	<ContextMenu name="ВводнаяТренировкаКонтекстноеМеню" id="4204"/>
 																	<ExtendedTooltip name="ВводнаяТренировкаРасширеннаяПодсказка" id="4205"/>
+																</CheckBoxField>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="ГруппаЗанятиеСВидеозаписью" id="15976">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа занятие с видеозаписью</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа занятие с видеозаписью</v8:content>
+																</v8:item>
+															</ToolTip>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаЗанятиеСВидеозаписьюРасширеннаяПодсказка" id="15977"/>
+															<ChildItems>
+																<LabelDecoration name="ДекорацияЗанятиеСВидеозаписью" id="15978">
+																	<Width>18</Width>
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Занятие с видеозаписью:</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="ДекорацияЗанятиеСВидеозаписьюКонтекстноеМеню" id="15979"/>
+																	<ExtendedTooltip name="ДекорацияЗанятиеСВидеозаписьюРасширеннаяПодсказка" id="15980"/>
+																</LabelDecoration>
+																<CheckBoxField name="ЗанятиеСВидеозаписью" id="15981">
+																	<TitleLocation>None</TitleLocation>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>Enable this option if the session will be recorded. Requires the Videometrica integration to be enabled.</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Включите, если занятие будет проходить с видеозаписью. Используется при подключенной интеграции Videometrica.</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<CheckBoxType>Switcher</CheckBoxType>
+																	<ContextMenu name="ЗанятиеСВидеозаписьюКонтекстноеМеню" id="15982"/>
+																	<ExtendedTooltip name="ЗанятиеСВидеозаписьюРасширеннаяПодсказка" id="15983"/>
 																</CheckBoxField>
 															</ChildItems>
 														</UsualGroup>
@@ -16270,6 +16317,9 @@ After confirming the application, the customer will be able to purchase packages
 															<Width>12</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<DropListButton>true</DropListButton>
+															<ListChoiceMode>true</ListChoiceMode>
+															<ChooseType>false</ChooseType>
+															<TextEdit>false</TextEdit>
 															<ChoiceList>
 																<xr:Item>
 																	<xr:Presentation/>
@@ -17993,7 +18043,7 @@ After confirming the application, the customer will be able to purchase packages
 																					</v8:item>
 																				</ToolTip>
 																				<ToolTipRepresentation>Button</ToolTipRepresentation>
-																				<Width>40</Width>
+																				<Width>39</Width>
 																				<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 																				<ChoiceParameters>
 																					<app:item name="Отбор.ЭтоУслуга">
@@ -18350,6 +18400,53 @@ After confirming the application, the customer will be able to purchase packages
 																		<CheckBoxType>Switcher</CheckBoxType>
 																		<ContextMenu name="ВводнаяТренировкаКонтекстноеМеню" id="4204"/>
 																		<ExtendedTooltip name="ВводнаяТренировкаРасширеннаяПодсказка" id="4205"/>
+																	</CheckBoxField>
+																</ChildItems>
+															</UsualGroup>
+															<UsualGroup name="ГруппаЗанятиеСВидеозаписью" id="15976">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Группа занятие с видеозаписью</v8:content>
+																	</v8:item>
+																</Title>
+																<ToolTip>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Группа занятие с видеозаписью</v8:content>
+																	</v8:item>
+																</ToolTip>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="ГруппаЗанятиеСВидеозаписьюРасширеннаяПодсказка" id="15977"/>
+																<ChildItems>
+																	<LabelDecoration name="ДекорацияЗанятиеСВидеозаписью" id="15978">
+																		<Width>18</Width>
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Занятие с видеозаписью:</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="ДекорацияЗанятиеСВидеозаписьюКонтекстноеМеню" id="15979"/>
+																		<ExtendedTooltip name="ДекорацияЗанятиеСВидеозаписьюРасширеннаяПодсказка" id="15980"/>
+																	</LabelDecoration>
+																	<CheckBoxField name="ЗанятиеСВидеозаписью" id="15981">
+																		<TitleLocation>None</TitleLocation>
+																		<ToolTip>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>Enable this option if the session will be recorded. Requires the Videometrica integration to be enabled.</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Включите, если занятие будет проходить с видеозаписью. Используется при подключенной интеграции Videometrica.</v8:content>
+																			</v8:item>
+																		</ToolTip>
+																		<ToolTipRepresentation>Button</ToolTipRepresentation>
+																		<CheckBoxType>Switcher</CheckBoxType>
+																		<ContextMenu name="ЗанятиеСВидеозаписьюКонтекстноеМеню" id="15982"/>
+																		<ExtendedTooltip name="ЗанятиеСВидеозаписьюРасширеннаяПодсказка" id="15983"/>
 																	</CheckBoxField>
 																</ChildItems>
 															</UsualGroup>
@@ -32948,6 +33045,9 @@ After confirming the application, the customer will be able to purchase packages
 																<Width>12</Width>
 																<HorizontalStretch>false</HorizontalStretch>
 																<DropListButton>true</DropListButton>
+																<ListChoiceMode>true</ListChoiceMode>
+																<ChooseType>false</ChooseType>
+																<TextEdit>false</TextEdit>
 																<ChoiceList>
 																	<xr:Item>
 																		<xr:Presentation/>

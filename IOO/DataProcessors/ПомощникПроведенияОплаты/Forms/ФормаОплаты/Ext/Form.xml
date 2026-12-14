@@ -17,6 +17,7 @@
 	<Group>AlwaysHorizontal</Group>
 	<HorizontalAlign>Center</HorizontalAlign>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<ConversationsRepresentation>DontShow</ConversationsRepresentation>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -31,7 +32,6 @@
 			<Width>30</Width>
 			<RowSelectionMode>Row</RowSelectionMode>
 			<Header>false</Header>
-			<HorizontalLines>false</HorizontalLines>
 			<VerticalLines>false</VerticalLines>
 			<EnableStartDrag>true</EnableStartDrag>
 			<EnableDrag>true</EnableDrag>
@@ -45,7 +45,7 @@
 			<ExtendedTooltip name="ТаблицаКонтрагентовРасширеннаяПодсказка" id="2096"/>
 			<SearchStringAddition name="ТаблицаКонтрагентовСтрокаПоиска" id="2097">
 				<AdditionSource>
-					<Item>ТаблицаКонтрагентов</Item>
+					<Item>2035:02023637-7868-4a5f-8576-835a76e0c9ba</Item>
 					<Type>SearchStringRepresentation</Type>
 				</AdditionSource>
 				<ContextMenu name="ТаблицаКонтрагентовСтрокаПоискаКонтекстноеМеню" id="2098"/>
@@ -53,7 +53,7 @@
 			</SearchStringAddition>
 			<ViewStatusAddition name="ТаблицаКонтрагентовСостояниеПросмотра" id="2100">
 				<AdditionSource>
-					<Item>ТаблицаКонтрагентов</Item>
+					<Item>2035:02023637-7868-4a5f-8576-835a76e0c9ba</Item>
 					<Type>ViewStatusRepresentation</Type>
 				</AdditionSource>
 				<ContextMenu name="ТаблицаКонтрагентовСостояниеПросмотраКонтекстноеМеню" id="2101"/>
@@ -61,7 +61,7 @@
 			</ViewStatusAddition>
 			<SearchControlAddition name="ТаблицаКонтрагентовУправлениеПоиском" id="2103">
 				<AdditionSource>
-					<Item>ТаблицаКонтрагентов</Item>
+					<Item>2035:02023637-7868-4a5f-8576-835a76e0c9ba</Item>
 					<Type>SearchControl</Type>
 				</AdditionSource>
 				<ContextMenu name="ТаблицаКонтрагентовУправлениеПоискомКонтекстноеМеню" id="2104"/>
@@ -226,6 +226,7 @@
 								<Button name="КонтактыКлиентаИспользвоатьТелефон" id="358">
 									<Type>UsualButton</Type>
 									<CommandName>0</CommandName>
+									<BackColor>#FFFFFF</BackColor>
 									<Font ref="style:NormalTextFont" bold="false" italic="false" underline="true" strikeout="false" kind="StyleItem"/>
 									<Title>
 										<v8:item>
@@ -296,6 +297,7 @@
 								<Button name="КонтактыКлиентаИспользвоатьПочту" id="367">
 									<Type>UsualButton</Type>
 									<CommandName>0</CommandName>
+									<BackColor>#FFFFFF</BackColor>
 									<Font ref="style:NormalTextFont" bold="false" italic="false" underline="true" strikeout="false" kind="StyleItem"/>
 									<Title>
 										<v8:item>
@@ -409,6 +411,7 @@
 									<Height>1</Height>
 									<GroupHorizontalAlign>Right</GroupHorizontalAlign>
 									<CommandName>0</CommandName>
+									<BackColor>#FFFFFF</BackColor>
 									<Font ref="sys:DefaultGUIFont" height="10" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
 									<Title>
 										<v8:item>
@@ -688,7 +691,8 @@
 													<Type>UsualButton</Type>
 													<Representation>PictureAndText</Representation>
 													<CommandName>0</CommandName>
-													<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+													<BackColor>#FFFFFF</BackColor>
+													<Font ref="style:РазделВариантовОтчетовШрифт" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -813,20 +817,40 @@
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ГруппаТаблицаЗадолженностейЗаголовкиРасширеннаяПодсказка" id="386"/>
 							<ChildItems>
-								<LabelDecoration name="Декорация9" id="387">
-									<ContextMenu name="Декорация9КонтекстноеМеню" id="388"/>
-									<ExtendedTooltip name="Декорация9РасширеннаяПодсказка" id="389"/>
-								</LabelDecoration>
-								<CheckBoxField name="ЗадолженностьУстановитьСнятьГалочки" id="390">
-									<TitleLocation>None</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
-									<ContextMenu name="ЗадолженностьУстановитьСнятьГалочкиКонтекстноеМеню" id="391"/>
-									<ExtendedTooltip name="ЗадолженностьУстановитьСнятьГалочкиРасширеннаяПодсказка" id="392"/>
-								</CheckBoxField>
+								<UsualGroup name="ГруппаЗадолженностьГалочки" id="3630">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа задолженность галочки</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа задолженность галочки</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<HorizontalSpacing>Single</HorizontalSpacing>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЗадолженностьГалочкиРасширеннаяПодсказка" id="3631"/>
+									<ChildItems>
+										<LabelDecoration name="Декорация9" id="387">
+											<ContextMenu name="Декорация9КонтекстноеМеню" id="388"/>
+											<ExtendedTooltip name="Декорация9РасширеннаяПодсказка" id="389"/>
+										</LabelDecoration>
+										<CheckBoxField name="ЗадолженностьУстановитьСнятьГалочки" id="390">
+											<TitleLocation>None</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ЗадолженностьУстановитьСнятьГалочкиКонтекстноеМеню" id="391"/>
+											<ExtendedTooltip name="ЗадолженностьУстановитьСнятьГалочкиРасширеннаяПодсказка" id="392"/>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
 								<LabelDecoration name="ДекорацияЗадолженностьЗагДата" id="393">
 									<Width>14</Width>
-									<TextColor>web:Gray</TextColor>
-									<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+									<TextColor>#808080</TextColor>
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -842,10 +866,9 @@
 									<ExtendedTooltip name="ДекорацияЗадолженностьЗагДатаРасширеннаяПодсказка" id="395"/>
 								</LabelDecoration>
 								<LabelDecoration name="ДекорацияЗадолженностьЗагУслуга" id="396">
-									<Width>33</Width>
+									<Width>32</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
-									<TextColor>web:Gray</TextColor>
-									<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+									<TextColor>#808080</TextColor>
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -860,8 +883,7 @@
 									<ExtendedTooltip name="ДекорацияЗадолженностьЗагУслугаРасширеннаяПодсказка" id="398"/>
 								</LabelDecoration>
 								<LabelDecoration name="ДекорацияЗадолженностьЗагОплачено" id="557">
-									<TextColor>web:Gray</TextColor>
-									<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+									<TextColor>#808080</TextColor>
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -872,8 +894,7 @@
 									<ExtendedTooltip name="ДекорацияЗадолженностьЗагОплаченоРасширеннаяПодсказка" id="559"/>
 								</LabelDecoration>
 								<LabelDecoration name="ДекорацияЗадолженностьЗагДолг" id="399">
-									<TextColor>web:Gray</TextColor>
-									<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+									<TextColor>#808080</TextColor>
 									<Title formatted="false">
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -988,7 +1009,6 @@
 											<TitleLocation>None</TitleLocation>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>55</MaxWidth>
-											<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
 											<ContextMenu name="ЗадолженностьВидНалогаСтрока_0КонтекстноеМеню" id="482"/>
 											<ExtendedTooltip name="ЗадолженностьВидНалогаСтрока_0РасширеннаяПодсказка" id="483"/>
 										</LabelField>
@@ -1109,7 +1129,6 @@
 													<HorizontalAlign>Center</HorizontalAlign>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>14</MaxWidth>
-													<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
 													<ContextMenu name="ЗадолженностьДатаСтрока_0КонтекстноеМеню" id="413"/>
 													<ExtendedTooltip name="ЗадолженностьДатаСтрока_0РасширеннаяПодсказка" id="414"/>
 												</LabelField>
@@ -1147,7 +1166,7 @@
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<MaxWidth>27</MaxWidth>
 															<CommandName>0</CommandName>
-															<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+															<BackColor>#FFFFFF</BackColor>
 															<Title>
 																<v8:item>
 																	<v8:lang>ru</v8:lang>
@@ -1169,7 +1188,6 @@
 													<GroupVerticalAlign>Center</GroupVerticalAlign>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>10</MaxWidth>
-													<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
 													<ContextMenu name="ЗадолженностьОплаченоСтрока_0КонтекстноеМеню" id="561"/>
 													<ExtendedTooltip name="ЗадолженностьОплаченоСтрока_0РасширеннаяПодсказка" id="562"/>
 												</LabelField>
@@ -1179,7 +1197,6 @@
 													<GroupVerticalAlign>Center</GroupVerticalAlign>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>10</MaxWidth>
-													<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
 													<ContextMenu name="ЗадолженностьЗадолженностьСтрока_0КонтекстноеМеню" id="420"/>
 													<ExtendedTooltip name="ЗадолженностьЗадолженностьСтрока_0РасширеннаяПодсказка" id="421"/>
 												</LabelField>
@@ -1375,6 +1392,7 @@
 																	<Representation>PictureAndText</Representation>
 																	<Height>2</Height>
 																	<CommandName>0</CommandName>
+																	<BackColor>#EDEDED</BackColor>
 																	<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
 																	<Title>
 																		<v8:item>
@@ -1469,6 +1487,7 @@
 																		<Button name="КнопкаВидыОплатПредставлениеСуммыСтрока_0" id="442">
 																			<Type>UsualButton</Type>
 																			<CommandName>0</CommandName>
+																			<BackColor>#EDEDED</BackColor>
 																			<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
 																			<Title>
 																				<v8:item>
@@ -1487,6 +1506,7 @@
 																			<Type>UsualButton</Type>
 																			<Representation>Picture</Representation>
 																			<CommandName>0</CommandName>
+																			<BackColor>#EDEDED</BackColor>
 																			<Picture>
 																				<xr:Ref>CommonPicture.Галочка16</xr:Ref>
 																				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1508,6 +1528,7 @@
 																			<Type>UsualButton</Type>
 																			<Representation>Picture</Representation>
 																			<CommandName>0</CommandName>
+																			<BackColor>#EDEDED</BackColor>
 																			<Picture>
 																				<xr:Ref>CommonPicture.УдалениеДанных16</xr:Ref>
 																				<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1857,7 +1878,6 @@
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="ГруппаДизайныВидовОплат" id="550">
-					<Visible>false</Visible>
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1877,6 +1897,7 @@
 					<ExtendedTooltip name="ГруппаДизайныВидовОплатРасширеннаяПодсказка" id="551"/>
 					<ChildItems>
 						<UsualGroup name="ЯндексPay" id="552">
+							<Visible>false</Visible>
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -1967,6 +1988,7 @@
 													<Height>1</Height>
 													<GroupVerticalAlign>Center</GroupVerticalAlign>
 													<CommandName>0</CommandName>
+													<BackColor>#EDEDED</BackColor>
 													<Font ref="style:NormalTextFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 													<Picture>
 														<xr:Ref>CommonPicture.ЯндексPayБелая</xr:Ref>
@@ -2322,6 +2344,7 @@
 							<HorizontalStretch>true</HorizontalStretch>
 							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
 							<CommandName>0</CommandName>
+							<BackColor>#C7C7C7</BackColor>
 							<Font ref="sys:DefaultGUIFont" height="16" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
 							<Title>
 								<v8:item>
@@ -2672,11 +2695,12 @@
 		<Group>AlwaysHorizontal</Group>
 		<HorizontalAlign>Center</HorizontalAlign>
 		<VerticalScroll>useIfNecessary</VerticalScroll>
+		<ConversationsRepresentation>DontShow</ConversationsRepresentation>
 		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 			<Autofill>false</Autofill>
 		</AutoCommandBar>
 		<ChildItems>
-			<Table name="ТаблицаКонтрагентов" id="2093">
+			<Table name="ТаблицаКонтрагентов" id="2035">
 				<Representation>List</Representation>
 				<Visible>false</Visible>
 				<CommandBarLocation>None</CommandBarLocation>
@@ -2686,7 +2710,6 @@
 				<Width>30</Width>
 				<RowSelectionMode>Row</RowSelectionMode>
 				<Header>false</Header>
-				<HorizontalLines>false</HorizontalLines>
 				<VerticalLines>false</VerticalLines>
 				<EnableStartDrag>true</EnableStartDrag>
 				<EnableDrag>true</EnableDrag>
@@ -2695,49 +2718,49 @@
 				<ViewStatusLocation>None</ViewStatusLocation>
 				<SearchControlLocation>None</SearchControlLocation>
 				<RowFilter xsi:nil="true"/>
-				<ContextMenu name="ТаблицаКонтрагентовКонтекстноеМеню" id="2094"/>
-				<AutoCommandBar name="ТаблицаКонтрагентовКоманднаяПанель" id="2095"/>
-				<ExtendedTooltip name="ТаблицаКонтрагентовРасширеннаяПодсказка" id="2096"/>
-				<SearchStringAddition name="ТаблицаКонтрагентовСтрокаПоиска" id="2097">
+				<ContextMenu name="ТаблицаКонтрагентовКонтекстноеМеню" id="2036"/>
+				<AutoCommandBar name="ТаблицаКонтрагентовКоманднаяПанель" id="2037"/>
+				<ExtendedTooltip name="ТаблицаКонтрагентовРасширеннаяПодсказка" id="2038"/>
+				<SearchStringAddition name="ТаблицаКонтрагентовСтрокаПоиска" id="2039">
 					<AdditionSource>
 						<Item>ТаблицаКонтрагентов</Item>
 						<Type>SearchStringRepresentation</Type>
 					</AdditionSource>
-					<ContextMenu name="ТаблицаКонтрагентовСтрокаПоискаКонтекстноеМеню" id="2098"/>
-					<ExtendedTooltip name="ТаблицаКонтрагентовСтрокаПоискаРасширеннаяПодсказка" id="2099"/>
+					<ContextMenu name="ТаблицаКонтрагентовСтрокаПоискаКонтекстноеМеню" id="2040"/>
+					<ExtendedTooltip name="ТаблицаКонтрагентовСтрокаПоискаРасширеннаяПодсказка" id="2041"/>
 				</SearchStringAddition>
-				<ViewStatusAddition name="ТаблицаКонтрагентовСостояниеПросмотра" id="2100">
+				<ViewStatusAddition name="ТаблицаКонтрагентовСостояниеПросмотра" id="2042">
 					<AdditionSource>
 						<Item>ТаблицаКонтрагентов</Item>
 						<Type>ViewStatusRepresentation</Type>
 					</AdditionSource>
-					<ContextMenu name="ТаблицаКонтрагентовСостояниеПросмотраКонтекстноеМеню" id="2101"/>
-					<ExtendedTooltip name="ТаблицаКонтрагентовСостояниеПросмотраРасширеннаяПодсказка" id="2102"/>
+					<ContextMenu name="ТаблицаКонтрагентовСостояниеПросмотраКонтекстноеМеню" id="2043"/>
+					<ExtendedTooltip name="ТаблицаКонтрагентовСостояниеПросмотраРасширеннаяПодсказка" id="2044"/>
 				</ViewStatusAddition>
-				<SearchControlAddition name="ТаблицаКонтрагентовУправлениеПоиском" id="2103">
+				<SearchControlAddition name="ТаблицаКонтрагентовУправлениеПоиском" id="2045">
 					<AdditionSource>
 						<Item>ТаблицаКонтрагентов</Item>
 						<Type>SearchControl</Type>
 					</AdditionSource>
-					<ContextMenu name="ТаблицаКонтрагентовУправлениеПоискомКонтекстноеМеню" id="2104"/>
-					<ExtendedTooltip name="ТаблицаКонтрагентовУправлениеПоискомРасширеннаяПодсказка" id="2105"/>
+					<ContextMenu name="ТаблицаКонтрагентовУправлениеПоискомКонтекстноеМеню" id="2046"/>
+					<ExtendedTooltip name="ТаблицаКонтрагентовУправлениеПоискомРасширеннаяПодсказка" id="2047"/>
 				</SearchControlAddition>
 				<ChildItems>
-					<InputField name="ТаблицаКонтрагентовКонтрагент" id="2114">
+					<InputField name="ТаблицаКонтрагентовКонтрагент" id="2056">
 						<WarningOnEditRepresentation>DontShow</WarningOnEditRepresentation>
 						<EditMode>EnterOnInput</EditMode>
 						<AutoMaxWidth>false</AutoMaxWidth>
 						<MaxWidth>40</MaxWidth>
 						<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-						<ContextMenu name="ТаблицаКонтрагентовКонтрагентКонтекстноеМеню" id="2115"/>
-						<ExtendedTooltip name="ТаблицаКонтрагентовКонтрагентРасширеннаяПодсказка" id="2116"/>
+						<ContextMenu name="ТаблицаКонтрагентовКонтрагентКонтекстноеМеню" id="2057"/>
+						<ExtendedTooltip name="ТаблицаКонтрагентовКонтрагентРасширеннаяПодсказка" id="2058"/>
 					</InputField>
-					<InputField name="ТаблицаКонтрагентовЗадолженность" id="2118">
+					<InputField name="ТаблицаКонтрагентовЗадолженность" id="2090">
 						<WarningOnEditRepresentation>DontShow</WarningOnEditRepresentation>
 						<EditMode>EnterOnInput</EditMode>
 						<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-						<ContextMenu name="ТаблицаКонтрагентовЗадолженностьКонтекстноеМеню" id="2119"/>
-						<ExtendedTooltip name="ТаблицаКонтрагентовЗадолженностьРасширеннаяПодсказка" id="2120"/>
+						<ContextMenu name="ТаблицаКонтрагентовЗадолженностьКонтекстноеМеню" id="2091"/>
+						<ExtendedTooltip name="ТаблицаКонтрагентовЗадолженностьРасширеннаяПодсказка" id="2092"/>
 					</InputField>
 				</ChildItems>
 			</Table>
@@ -2881,6 +2904,7 @@
 									<Button name="КонтактыКлиентаИспользвоатьТелефон" id="358">
 										<Type>UsualButton</Type>
 										<CommandName>0</CommandName>
+										<BackColor>#FFFFFF</BackColor>
 										<Font ref="style:NormalTextFont" bold="false" italic="false" underline="true" strikeout="false" kind="StyleItem"/>
 										<Title>
 											<v8:item>
@@ -2951,6 +2975,7 @@
 									<Button name="КонтактыКлиентаИспользвоатьПочту" id="367">
 										<Type>UsualButton</Type>
 										<CommandName>0</CommandName>
+										<BackColor>#FFFFFF</BackColor>
 										<Font ref="style:NormalTextFont" bold="false" italic="false" underline="true" strikeout="false" kind="StyleItem"/>
 										<Title>
 											<v8:item>
@@ -3064,6 +3089,7 @@
 										<Height>1</Height>
 										<GroupHorizontalAlign>Right</GroupHorizontalAlign>
 										<CommandName>0</CommandName>
+										<BackColor>#FFFFFF</BackColor>
 										<Font ref="sys:DefaultGUIFont" height="10" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
 										<Title>
 											<v8:item>
@@ -3343,7 +3369,8 @@
 														<Type>UsualButton</Type>
 														<Representation>PictureAndText</Representation>
 														<CommandName>0</CommandName>
-														<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+														<BackColor>#FFFFFF</BackColor>
+														<Font ref="style:РазделВариантовОтчетовШрифт" height="11" bold="false" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 														<Title>
 															<v8:item>
 																<v8:lang>ru</v8:lang>
@@ -3435,7 +3462,9 @@
 								<v8:content>Group table of debts</v8:content>
 							</v8:item>
 						</ToolTip>
+						<GroupHorizontalAlign>Left</GroupHorizontalAlign>
 						<Group>Vertical</Group>
+						<HorizontalAlign>Left</HorizontalAlign>
 						<Behavior>Usual</Behavior>
 						<Representation>None</Representation>
 						<ShowTitle>false</ShowTitle>
@@ -3462,26 +3491,50 @@
 										<v8:content>Group table of debts headlines</v8:content>
 									</v8:item>
 								</ToolTip>
+								<GroupHorizontalAlign>Left</GroupHorizontalAlign>
 								<Group>Horizontal</Group>
+								<HorizontalAlign>Left</HorizontalAlign>
 								<Behavior>Usual</Behavior>
 								<Representation>None</Representation>
 								<ShowTitle>false</ShowTitle>
 								<ExtendedTooltip name="ГруппаТаблицаЗадолженностейЗаголовкиРасширеннаяПодсказка" id="386"/>
 								<ChildItems>
-									<LabelDecoration name="Декорация9" id="387">
-										<ContextMenu name="Декорация9КонтекстноеМеню" id="388"/>
-										<ExtendedTooltip name="Декорация9РасширеннаяПодсказка" id="389"/>
-									</LabelDecoration>
-									<CheckBoxField name="ЗадолженностьУстановитьСнятьГалочки" id="390">
-										<TitleLocation>None</TitleLocation>
-										<CheckBoxType>Auto</CheckBoxType>
-										<ContextMenu name="ЗадолженностьУстановитьСнятьГалочкиКонтекстноеМеню" id="391"/>
-										<ExtendedTooltip name="ЗадолженностьУстановитьСнятьГалочкиРасширеннаяПодсказка" id="392"/>
-									</CheckBoxField>
+									<UsualGroup name="ГруппаЗадолженностьГалочки" id="3630">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа задолженность галочки</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа задолженность галочки</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>AlwaysHorizontal</Group>
+										<HorizontalSpacing>Single</HorizontalSpacing>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ГруппаЗадолженностьГалочкиРасширеннаяПодсказка" id="3631"/>
+										<ChildItems>
+											<LabelDecoration name="Декорация9" id="387">
+												<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+												<ContextMenu name="Декорация9КонтекстноеМеню" id="388"/>
+												<ExtendedTooltip name="Декорация9РасширеннаяПодсказка" id="389"/>
+											</LabelDecoration>
+											<CheckBoxField name="ЗадолженностьУстановитьСнятьГалочки" id="390">
+												<TitleLocation>None</TitleLocation>
+												<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+												<CheckBoxType>Auto</CheckBoxType>
+												<ContextMenu name="ЗадолженностьУстановитьСнятьГалочкиКонтекстноеМеню" id="391"/>
+												<ExtendedTooltip name="ЗадолженностьУстановитьСнятьГалочкиРасширеннаяПодсказка" id="392"/>
+											</CheckBoxField>
+										</ChildItems>
+									</UsualGroup>
 									<LabelDecoration name="ДекорацияЗадолженностьЗагДата" id="393">
 										<Width>14</Width>
-										<TextColor>web:Gray</TextColor>
-										<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+										<TextColor>#808080</TextColor>
 										<Title formatted="false">
 											<v8:item>
 												<v8:lang>ru</v8:lang>
@@ -3497,10 +3550,9 @@
 										<ExtendedTooltip name="ДекорацияЗадолженностьЗагДатаРасширеннаяПодсказка" id="395"/>
 									</LabelDecoration>
 									<LabelDecoration name="ДекорацияЗадолженностьЗагУслуга" id="396">
-										<Width>33</Width>
+										<Width>32</Width>
 										<AutoMaxWidth>false</AutoMaxWidth>
-										<TextColor>web:Gray</TextColor>
-										<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+										<TextColor>#808080</TextColor>
 										<Title formatted="false">
 											<v8:item>
 												<v8:lang>ru</v8:lang>
@@ -3515,8 +3567,7 @@
 										<ExtendedTooltip name="ДекорацияЗадолженностьЗагУслугаРасширеннаяПодсказка" id="398"/>
 									</LabelDecoration>
 									<LabelDecoration name="ДекорацияЗадолженностьЗагОплачено" id="557">
-										<TextColor>web:Gray</TextColor>
-										<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+										<TextColor>#808080</TextColor>
 										<Title formatted="false">
 											<v8:item>
 												<v8:lang>ru</v8:lang>
@@ -3527,8 +3578,7 @@
 										<ExtendedTooltip name="ДекорацияЗадолженностьЗагОплаченоРасширеннаяПодсказка" id="559"/>
 									</LabelDecoration>
 									<LabelDecoration name="ДекорацияЗадолженностьЗагДолг" id="399">
-										<TextColor>web:Gray</TextColor>
-										<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+										<TextColor>#808080</TextColor>
 										<Title formatted="false">
 											<v8:item>
 												<v8:lang>ru</v8:lang>
@@ -3642,8 +3692,7 @@
 											<LabelField name="ЗадолженностьВидНалогаСтрока_0" id="481">
 												<TitleLocation>None</TitleLocation>
 												<AutoMaxWidth>false</AutoMaxWidth>
-												<MaxWidth>65</MaxWidth>
-												<Font ref="style:NormalTextFont" height="11" kind="StyleItem"/>
+												<MaxWidth>63</MaxWidth>
 												<ContextMenu name="ЗадолженностьВидНалогаСтрока_0КонтекстноеМеню" id="482"/>
 												<ExtendedTooltip name="ЗадолженностьВидНалогаСтрока_0РасширеннаяПодсказка" id="483"/>
 											</LabelField>
@@ -3688,7 +3737,7 @@
 											<LabelField name="ЗадолженностьКлиентСтрока_0" id="467">
 												<TitleLocation>None</TitleLocation>
 												<AutoMaxWidth>false</AutoMaxWidth>
-												<MaxWidth>65</MaxWidth>
+												<MaxWidth>63</MaxWidth>
 												<BackColor>#E6E6E6</BackColor>
 												<ContextMenu name="ЗадолженностьКлиентСтрока_0КонтекстноеМеню" id="468"/>
 												<ExtendedTooltip name="ЗадолженностьКлиентСтрока_0РасширеннаяПодсказка" id="469"/>
@@ -3764,7 +3813,6 @@
 														<HorizontalAlign>Center</HorizontalAlign>
 														<AutoMaxWidth>false</AutoMaxWidth>
 														<MaxWidth>14</MaxWidth>
-														<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
 														<ContextMenu name="ЗадолженностьДатаСтрока_0КонтекстноеМеню" id="413"/>
 														<ExtendedTooltip name="ЗадолженностьДатаСтрока_0РасширеннаяПодсказка" id="414"/>
 													</LabelField>
@@ -3799,10 +3847,8 @@
 														<ChildItems>
 															<Button name="ЗадолженностьРасшифровкаСтрока_0" id="417">
 																<Type>UsualButton</Type>
-																<AutoMaxWidth>false</AutoMaxWidth>
-																<MaxWidth>23</MaxWidth>
 																<CommandName>0</CommandName>
-																<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
+																<BackColor>#FFFFFF</BackColor>
 																<Title>
 																	<v8:item>
 																		<v8:lang>ru</v8:lang>
@@ -3824,7 +3870,6 @@
 														<GroupVerticalAlign>Center</GroupVerticalAlign>
 														<AutoMaxWidth>false</AutoMaxWidth>
 														<MaxWidth>10</MaxWidth>
-														<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
 														<ContextMenu name="ЗадолженностьОплаченоСтрока_0КонтекстноеМеню" id="561"/>
 														<ExtendedTooltip name="ЗадолженностьОплаченоСтрока_0РасширеннаяПодсказка" id="562"/>
 													</LabelField>
@@ -3834,7 +3879,6 @@
 														<GroupVerticalAlign>Center</GroupVerticalAlign>
 														<AutoMaxWidth>false</AutoMaxWidth>
 														<MaxWidth>10</MaxWidth>
-														<Font ref="style:NormalTextFont" height="10" kind="StyleItem"/>
 														<ContextMenu name="ЗадолженностьЗадолженностьСтрока_0КонтекстноеМеню" id="420"/>
 														<ExtendedTooltip name="ЗадолженностьЗадолженностьСтрока_0РасширеннаяПодсказка" id="421"/>
 													</LabelField>
@@ -4030,6 +4074,7 @@
 																		<Representation>PictureAndText</Representation>
 																		<Height>2</Height>
 																		<CommandName>0</CommandName>
+																		<BackColor>#EDEDED</BackColor>
 																		<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
 																		<Title>
 																			<v8:item>
@@ -4125,6 +4170,7 @@
 																			<Button name="КнопкаВидыОплатПредставлениеСуммыСтрока_0" id="442">
 																				<Type>UsualButton</Type>
 																				<CommandName>0</CommandName>
+																				<BackColor>#EDEDED</BackColor>
 																				<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
 																				<Title>
 																					<v8:item>
@@ -4143,6 +4189,7 @@
 																				<Type>UsualButton</Type>
 																				<Representation>Picture</Representation>
 																				<CommandName>0</CommandName>
+																				<BackColor>#EDEDED</BackColor>
 																				<Picture>
 																					<xr:Ref>CommonPicture.Галочка16</xr:Ref>
 																					<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -4164,6 +4211,7 @@
 																				<Type>UsualButton</Type>
 																				<Representation>Picture</Representation>
 																				<CommandName>0</CommandName>
+																				<BackColor>#EDEDED</BackColor>
 																				<Picture>
 																					<xr:Ref>CommonPicture.УдалениеДанных16</xr:Ref>
 																					<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -4345,7 +4393,7 @@
 																			</LabelDecoration>
 																		</ChildItems>
 																	</UsualGroup>
-																	<UsualGroup name="ГруппаВидыОплатТекущаяСсылкаСтрока_0" id="2085">
+																	<UsualGroup name="ГруппаВидыОплатТекущаяСсылкаСтрока_0" id="2094">
 																		<Visible>false</Visible>
 																		<Title>
 																			<v8:item>
@@ -4371,9 +4419,9 @@
 																		<Behavior>Usual</Behavior>
 																		<Representation>None</Representation>
 																		<ShowTitle>false</ShowTitle>
-																		<ExtendedTooltip name="ГруппаВидыОплатТекущаяСсылкаСтрока_0РасширеннаяПодсказка" id="2086"/>
+																		<ExtendedTooltip name="ГруппаВидыОплатТекущаяСсылкаСтрока_0РасширеннаяПодсказка" id="2095"/>
 																		<ChildItems>
-																			<LabelDecoration name="ДекорацияЗаголовокТекущаяСсылка_0" id="2087">
+																			<LabelDecoration name="ДекорацияЗаголовокТекущаяСсылка_0" id="2103">
 																				<Title formatted="false">
 																					<v8:item>
 																						<v8:lang>ru</v8:lang>
@@ -4381,10 +4429,10 @@
 																					</v8:item>
 																				</Title>
 																				<ToolTipRepresentation>None</ToolTipRepresentation>
-																				<ContextMenu name="ДекорацияЗаголовокТекущаяСсылка_0КонтекстноеМеню" id="2088"/>
-																				<ExtendedTooltip name="ДекорацияЗаголовокТекущаяСсылка_0РасширеннаяПодсказка" id="2089"/>
+																				<ContextMenu name="ДекорацияЗаголовокТекущаяСсылка_0КонтекстноеМеню" id="2104"/>
+																				<ExtendedTooltip name="ДекорацияЗаголовокТекущаяСсылка_0РасширеннаяПодсказка" id="2105"/>
 																			</LabelDecoration>
-																			<LabelDecoration name="ДекорацияЗаголовокТекущаяСсылкаПереход_0" id="2090">
+																			<LabelDecoration name="ДекорацияЗаголовокТекущаяСсылкаПереход_0" id="2106">
 																				<Title formatted="false">
 																					<v8:item>
 																						<v8:lang>ru</v8:lang>
@@ -4393,8 +4441,8 @@
 																				</Title>
 																				<ToolTipRepresentation>None</ToolTipRepresentation>
 																				<Hyperlink>true</Hyperlink>
-																				<ContextMenu name="ДекорацияЗаголовокТекущаяСсылкаПереход_0КонтекстноеМеню" id="2091"/>
-																				<ExtendedTooltip name="ДекорацияЗаголовокТекущаяСсылкаПереход_0РасширеннаяПодсказка" id="2092"/>
+																				<ContextMenu name="ДекорацияЗаголовокТекущаяСсылкаПереход_0КонтекстноеМеню" id="2107"/>
+																				<ExtendedTooltip name="ДекорацияЗаголовокТекущаяСсылкаПереход_0РасширеннаяПодсказка" id="2108"/>
 																			</LabelDecoration>
 																		</ChildItems>
 																	</UsualGroup>
@@ -4513,7 +4561,6 @@
 						</ChildItems>
 					</UsualGroup>
 					<UsualGroup name="ГруппаДизайныВидовОплат" id="550">
-						<Visible>false</Visible>
 						<Title>
 							<v8:item>
 								<v8:lang>ru</v8:lang>
@@ -4533,6 +4580,7 @@
 						<ExtendedTooltip name="ГруппаДизайныВидовОплатРасширеннаяПодсказка" id="551"/>
 						<ChildItems>
 							<UsualGroup name="ЯндексPay" id="552">
+								<Visible>false</Visible>
 								<Title>
 									<v8:item>
 										<v8:lang>ru</v8:lang>
@@ -4623,6 +4671,7 @@
 														<Height>1</Height>
 														<GroupVerticalAlign>Center</GroupVerticalAlign>
 														<CommandName>0</CommandName>
+														<BackColor>#EDEDED</BackColor>
 														<Font ref="style:NormalTextFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 														<Picture>
 															<xr:Ref>CommonPicture.ЯндексPayБелая</xr:Ref>
@@ -4978,6 +5027,7 @@
 								<HorizontalStretch>true</HorizontalStretch>
 								<GroupHorizontalAlign>Center</GroupHorizontalAlign>
 								<CommandName>0</CommandName>
+								<BackColor>#C7C7C7</BackColor>
 								<Font ref="sys:DefaultGUIFont" height="16" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
 								<Title>
 									<v8:item>

@@ -4000,6 +4000,59 @@
 												</UsualGroup>
 											</ChildItems>
 										</UsualGroup>
+										<UsualGroup name="ГруппаСсылкаНаВиджетЛК" id="3842">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа данные онлайн тренировки</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа данные онлайн тренировки</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаСсылкаНаВиджетЛКРасширеннаяПодсказка" id="3843"/>
+											<ChildItems>
+												<InputField name="СсылкаНаЗанятиеВиджетЛК" id="3848">
+													<ReadOnly>true</ReadOnly>
+													<TitleLocation>None</TitleLocation>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>en</v8:lang>
+															<v8:content>Link to the booking entry in the personal account widget</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Cсылка на запись в виджете личного кабинета</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<MaxWidth>30</MaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ContextMenu name="СсылкаНаЗанятиеВиджетЛККонтекстноеМеню" id="3849"/>
+													<ExtendedTooltip name="СсылкаНаЗанятиеВиджетЛКРасширеннаяПодсказка" id="3850"/>
+												</InputField>
+												<Button name="СкопироватьСсылкуНаЗанятиеВиджетЛК" id="3852">
+													<Type>UsualButton</Type>
+													<Representation>Picture</Representation>
+													<CommandName>0</CommandName>
+													<Picture>
+														<xr:Ref>CommonPicture.ДобавитьКопированием</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</Picture>
+													<ShapeRepresentation>None</ShapeRepresentation>
+													<ExtendedTooltip name="СкопироватьСсылкуНаЗанятиеВиджетЛКРасширеннаяПодсказка" id="3853"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
 										<UsualGroup name="ГруппаРасписаниеНаТекущийМесяц" id="2644">
 											<Title>
 												<v8:item>
@@ -9156,6 +9209,59 @@
 															</UsualGroup>
 														</ChildItems>
 													</UsualGroup>
+												</ChildItems>
+											</UsualGroup>
+											<UsualGroup name="ГруппаСсылкаНаВиджетЛК" id="3842">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа данные онлайн тренировки</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа данные онлайн тренировки</v8:content>
+													</v8:item>
+												</ToolTip>
+												<HorizontalStretch>true</HorizontalStretch>
+												<Group>AlwaysHorizontal</Group>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="ГруппаСсылкаНаВиджетЛКРасширеннаяПодсказка" id="3843"/>
+												<ChildItems>
+													<InputField name="СсылкаНаЗанятиеВиджетЛК" id="3848">
+														<ReadOnly>true</ReadOnly>
+														<TitleLocation>None</TitleLocation>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>en</v8:lang>
+																<v8:content>Link to the booking entry in the personal account widget</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Cсылка на запись в виджете личного кабинета</v8:content>
+															</v8:item>
+														</ToolTip>
+														<ToolTipRepresentation>Button</ToolTipRepresentation>
+														<AutoMaxWidth>false</AutoMaxWidth>
+														<MaxWidth>30</MaxWidth>
+														<HorizontalStretch>true</HorizontalStretch>
+														<ContextMenu name="СсылкаНаЗанятиеВиджетЛККонтекстноеМеню" id="3849"/>
+														<ExtendedTooltip name="СсылкаНаЗанятиеВиджетЛКРасширеннаяПодсказка" id="3850"/>
+													</InputField>
+													<Button name="СкопироватьСсылкуНаЗанятиеВиджетЛК" id="3852">
+														<Type>UsualButton</Type>
+														<Representation>Picture</Representation>
+														<CommandName>0</CommandName>
+														<Picture>
+															<xr:Ref>CommonPicture.ДобавитьКопированием</xr:Ref>
+															<xr:LoadTransparent>true</xr:LoadTransparent>
+														</Picture>
+														<ShapeRepresentation>None</ShapeRepresentation>
+														<ExtendedTooltip name="СкопироватьСсылкуНаЗанятиеВиджетЛКРасширеннаяПодсказка" id="3853"/>
+													</Button>
 												</ChildItems>
 											</UsualGroup>
 											<UsualGroup name="ГруппаРасписаниеНаТекущийМесяц" id="2644">

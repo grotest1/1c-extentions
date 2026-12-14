@@ -4369,921 +4369,940 @@ To clear communication leave checkbox off.</v8:content>
 												</InputField>
 											</ChildItems>
 										</UsualGroup>
-										<UsualGroup name="ГруппаОбменССайтом" id="376">
+										<UsualGroup name="ГруппаОбменССайтом0" id="4543">
 											<Title>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
-													<v8:content>Онлайн</v8:content>
-												</v8:item>
-												<v8:item>
-													<v8:lang>en</v8:lang>
-													<v8:content>Online</v8:content>
+													<v8:content>Группа обмен с сайтом</v8:content>
 												</v8:item>
 											</Title>
-											<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem"/>
 											<ToolTip>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
-													<v8:content>Имя и описание тренера для отображения на сайте и в мобильном приложении клиента</v8:content>
-												</v8:item>
-												<v8:item>
-													<v8:lang>en</v8:lang>
-													<v8:content>Name and description trainer for mappings on the website and in the customer’s mobile application</v8:content>
+													<v8:content>Группа обмен с сайтом0</v8:content>
 												</v8:item>
 											</ToolTip>
 											<Group>Vertical</Group>
-											<VerticalSpacing>Single</VerticalSpacing>
-											<HorizontalAlign>Left</HorizontalAlign>
-											<Behavior>Usual</Behavior>
-											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
-											<Representation>None</Representation>
-											<ExtendedTooltip name="ГруппаОбменССайтомРасширеннаяПодсказка" id="377"/>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаОбменССайтом0РасширеннаяПодсказка" id="4544"/>
 											<ChildItems>
-												<UsualGroup name="ГруппаОнлайнБронирования" id="761">
+												<UsualGroup name="ГруппаОбменССайтом" id="376">
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Группа онлайн бронирования</v8:content>
+															<v8:content>Онлайн</v8:content>
 														</v8:item>
 														<v8:item>
 															<v8:lang>en</v8:lang>
-															<v8:content>Group online booking</v8:content>
+															<v8:content>Online</v8:content>
 														</v8:item>
 													</Title>
+													<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem"/>
 													<ToolTip>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Группа онлайн бронирования</v8:content>
+															<v8:content>Имя и описание тренера для отображения на сайте и в мобильном приложении клиента</v8:content>
 														</v8:item>
 														<v8:item>
 															<v8:lang>en</v8:lang>
-															<v8:content>Group online booking</v8:content>
+															<v8:content>Name and description trainer for mappings on the website and in the customer’s mobile application</v8:content>
 														</v8:item>
 													</ToolTip>
-													<Group>AlwaysHorizontal</Group>
+													<Group>Vertical</Group>
+													<VerticalSpacing>Single</VerticalSpacing>
+													<HorizontalAlign>Left</HorizontalAlign>
 													<Behavior>Usual</Behavior>
+													<Collapsed>true</Collapsed>
+													<ControlRepresentation>Picture</ControlRepresentation>
 													<Representation>None</Representation>
-													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="ГруппаОнлайнБронированияРасширеннаяПодсказка" id="762"/>
+													<ExtendedTooltip name="ГруппаОбменССайтомРасширеннаяПодсказка" id="377"/>
 													<ChildItems>
-														<LabelDecoration name="ДекорацияОнлайнБронирование" id="763">
-															<Width>40</Width>
-															<MaxWidth>47</MaxWidth>
-															<HorizontalStretch>false</HorizontalStretch>
-															<Title formatted="false">
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Бронирование персональных занятий:</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>Booking personal classes:</v8:content>
-																</v8:item>
-															</Title>
-															<ContextMenu name="ДекорацияОнлайнБронированиеКонтекстноеМеню" id="764"/>
-															<ExtendedTooltip name="ДекорацияОнлайнБронированиеРасширеннаяПодсказка" id="765"/>
-														</LabelDecoration>
-														<LabelDecoration name="Заглушка" id="1083">
-															<Visible>false</Visible>
-															<TextColor>#FFFFFF</TextColor>
-															<Font ref="style:NormalTextFont" height="8" kind="StyleItem"/>
-															<Title formatted="false">
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>::::</v8:content>
-																</v8:item>
-															</Title>
-															<ContextMenu name="ЗаглушкаКонтекстноеМеню" id="1084"/>
-															<ExtendedTooltip name="ЗаглушкаРасширеннаяПодсказка" id="1085"/>
-														</LabelDecoration>
-														<UsualGroup name="ГруппаОнлайнБронированиеПереключатель" id="772">
+														<UsualGroup name="ГруппаОнлайнБронирования" id="761">
 															<Title>
 																<v8:item>
 																	<v8:lang>ru</v8:lang>
-																	<v8:content>Группа онлайн бронирование переключатель</v8:content>
+																	<v8:content>Группа онлайн бронирования</v8:content>
 																</v8:item>
 																<v8:item>
 																	<v8:lang>en</v8:lang>
-																	<v8:content>Group online booking switch</v8:content>
+																	<v8:content>Group online booking</v8:content>
 																</v8:item>
 															</Title>
 															<ToolTip>
 																<v8:item>
 																	<v8:lang>ru</v8:lang>
-																	<v8:content>Включение возможности онлайн-бронирования персональных занятий 
-через личный кабинет на сайте или приложение клиента.
-ВАЖНО! Не забудьте составить график работы сотрудника.</v8:content>
+																	<v8:content>Группа онлайн бронирования</v8:content>
 																</v8:item>
 																<v8:item>
 																	<v8:lang>en</v8:lang>
-																	<v8:content>Enabling opportunities for online booking of personal classes through private cabinet on the website or application client.
-IMPORTANT! Do not forget to schedule a work employee.</v8:content>
+																	<v8:content>Group online booking</v8:content>
 																</v8:item>
 															</ToolTip>
-															<ToolTipRepresentation>Button</ToolTipRepresentation>
-															<VerticalStretch>false</VerticalStretch>
-															<HorizontalSpacing>None</HorizontalSpacing>
+															<Group>AlwaysHorizontal</Group>
 															<Behavior>Usual</Behavior>
 															<Representation>None</Representation>
 															<ShowTitle>false</ShowTitle>
-															<ExtendedTooltip name="ГруппаОнлайнБронированиеПереключательРасширеннаяПодсказка" id="773"/>
+															<ExtendedTooltip name="ГруппаОнлайнБронированияРасширеннаяПодсказка" id="762"/>
 															<ChildItems>
-																<UsualGroup name="ГруппаЗапретитьОнлайнБронирование" id="774">
-																	<Visible>false</Visible>
-																	<Title>
+																<LabelDecoration name="ДекорацияОнлайнБронирование" id="763">
+																	<Width>40</Width>
+																	<MaxWidth>47</MaxWidth>
+																	<HorizontalStretch>false</HorizontalStretch>
+																	<Title formatted="false">
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Группа запретить доступ к системе</v8:content>
+																			<v8:content>Бронирование персональных занятий:</v8:content>
 																		</v8:item>
 																		<v8:item>
 																			<v8:lang>en</v8:lang>
-																			<v8:content>Group toban access к system</v8:content>
+																			<v8:content>Booking personal classes:</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="ДекорацияОнлайнБронированиеКонтекстноеМеню" id="764"/>
+																	<ExtendedTooltip name="ДекорацияОнлайнБронированиеРасширеннаяПодсказка" id="765"/>
+																</LabelDecoration>
+																<LabelDecoration name="Заглушка" id="1083">
+																	<Visible>false</Visible>
+																	<TextColor>#FFFFFF</TextColor>
+																	<Font ref="style:NormalTextFont" height="8" kind="StyleItem"/>
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>::::</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="ЗаглушкаКонтекстноеМеню" id="1084"/>
+																	<ExtendedTooltip name="ЗаглушкаРасширеннаяПодсказка" id="1085"/>
+																</LabelDecoration>
+																<UsualGroup name="ГруппаОнлайнБронированиеПереключатель" id="772">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа онлайн бронирование переключатель</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>Group online booking switch</v8:content>
 																		</v8:item>
 																	</Title>
 																	<ToolTip>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Группа запретить доступ к системе</v8:content>
+																			<v8:content>Включение возможности онлайн-бронирования персональных занятий 
+через личный кабинет на сайте или приложение клиента.
+ВАЖНО! Не забудьте составить график работы сотрудника.</v8:content>
 																		</v8:item>
 																		<v8:item>
 																			<v8:lang>en</v8:lang>
-																			<v8:content>Group toban access к system</v8:content>
+																			<v8:content>Enabling opportunities for online booking of personal classes through private cabinet on the website or application client.
+IMPORTANT! Do not forget to schedule a work employee.</v8:content>
 																		</v8:item>
 																	</ToolTip>
+																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<VerticalStretch>false</VerticalStretch>
+																	<HorizontalSpacing>None</HorizontalSpacing>
 																	<Behavior>Usual</Behavior>
 																	<Representation>None</Representation>
 																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="ГруппаЗапретитьОнлайнБронированиеРасширеннаяПодсказка" id="775"/>
+																	<ExtendedTooltip name="ГруппаОнлайнБронированиеПереключательРасширеннаяПодсказка" id="773"/>
 																	<ChildItems>
-																		<Button name="ЗапретитьОнлайнБронирование" id="776">
-																			<Type>UsualButton</Type>
-																			<Width>3</Width>
-																			<MaxWidth>16</MaxWidth>
-																			<VerticalStretch>true</VerticalStretch>
-																			<CommandName>0</CommandName>
-																			<TextColor>#4D4D4D</TextColor>
-																			<BackColor>#F2F2F2</BackColor>
-																			<Font ref="style:NormalTextFont" faceName="Courier New" height="14" kind="StyleItem" scale="100"/>
+																		<UsualGroup name="ГруппаЗапретитьОнлайнБронирование" id="774">
+																			<Visible>false</Visible>
 																			<Title>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
-																					<v8:content>O</v8:content>
+																					<v8:content>Группа запретить доступ к системе</v8:content>
 																				</v8:item>
 																				<v8:item>
 																					<v8:lang>en</v8:lang>
-																					<v8:content>O</v8:content>
+																					<v8:content>Group toban access к system</v8:content>
 																				</v8:item>
 																			</Title>
-																			<ShapeRepresentation>None</ShapeRepresentation>
-																			<ExtendedTooltip name="ЗапретитьОнлайнБронированиеРасширеннаяПодсказка" id="777"/>
-																		</Button>
+																			<ToolTip>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Группа запретить доступ к системе</v8:content>
+																				</v8:item>
+																				<v8:item>
+																					<v8:lang>en</v8:lang>
+																					<v8:content>Group toban access к system</v8:content>
+																				</v8:item>
+																			</ToolTip>
+																			<Behavior>Usual</Behavior>
+																			<Representation>None</Representation>
+																			<ShowTitle>false</ShowTitle>
+																			<ExtendedTooltip name="ГруппаЗапретитьОнлайнБронированиеРасширеннаяПодсказка" id="775"/>
+																			<ChildItems>
+																				<Button name="ЗапретитьОнлайнБронирование" id="776">
+																					<Type>UsualButton</Type>
+																					<Width>3</Width>
+																					<MaxWidth>16</MaxWidth>
+																					<VerticalStretch>true</VerticalStretch>
+																					<CommandName>0</CommandName>
+																					<TextColor>#4D4D4D</TextColor>
+																					<BackColor>#F2F2F2</BackColor>
+																					<Font ref="style:NormalTextFont" faceName="Courier New" height="14" kind="StyleItem" scale="100"/>
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>O</v8:content>
+																						</v8:item>
+																						<v8:item>
+																							<v8:lang>en</v8:lang>
+																							<v8:content>O</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ShapeRepresentation>None</ShapeRepresentation>
+																					<ExtendedTooltip name="ЗапретитьОнлайнБронированиеРасширеннаяПодсказка" id="777"/>
+																				</Button>
+																			</ChildItems>
+																		</UsualGroup>
+																		<UsualGroup name="ГруппаРазрешитьОнлайнБронирование" id="778">
+																			<Visible>false</Visible>
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Группа разрешить доступ к системе</v8:content>
+																				</v8:item>
+																				<v8:item>
+																					<v8:lang>en</v8:lang>
+																					<v8:content>Group allow access к system</v8:content>
+																				</v8:item>
+																			</Title>
+																			<ToolTip>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Группа разрешить доступ к системе</v8:content>
+																				</v8:item>
+																				<v8:item>
+																					<v8:lang>en</v8:lang>
+																					<v8:content>Group allow access к system</v8:content>
+																				</v8:item>
+																			</ToolTip>
+																			<Behavior>Usual</Behavior>
+																			<Representation>None</Representation>
+																			<ShowTitle>false</ShowTitle>
+																			<ExtendedTooltip name="ГруппаРазрешитьОнлайнБронированиеРасширеннаяПодсказка" id="779"/>
+																			<ChildItems>
+																				<Button name="РазрешитьОнлайнБронирование" id="780">
+																					<Type>UsualButton</Type>
+																					<Width>3</Width>
+																					<MaxWidth>15</MaxWidth>
+																					<CommandName>0</CommandName>
+																					<TextColor>style:FormBackColor</TextColor>
+																					<BackColor>#4BCA81</BackColor>
+																					<Font ref="style:NormalTextFont" faceName="Courier New" height="14" bold="true" kind="StyleItem" scale="100"/>
+																					<Title>
+																						<v8:item>
+																							<v8:lang>ru</v8:lang>
+																							<v8:content>|</v8:content>
+																						</v8:item>
+																						<v8:item>
+																							<v8:lang>en</v8:lang>
+																							<v8:content>|</v8:content>
+																						</v8:item>
+																					</Title>
+																					<ShapeRepresentation>None</ShapeRepresentation>
+																					<ExtendedTooltip name="РазрешитьОнлайнБронированиеРасширеннаяПодсказка" id="781"/>
+																				</Button>
+																			</ChildItems>
+																		</UsualGroup>
+																		<CheckBoxField name="ОнлайнБронирование" id="1071">
+																			<TitleLocation>None</TitleLocation>
+																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+																			<CheckBoxType>Switcher</CheckBoxType>
+																			<ContextMenu name="ОнлайнБронированиеКонтекстноеМеню" id="1072"/>
+																			<ExtendedTooltip name="ОнлайнБронированиеРасширеннаяПодсказка" id="1073"/>
+																		</CheckBoxField>
 																	</ChildItems>
 																</UsualGroup>
-																<UsualGroup name="ГруппаРазрешитьОнлайнБронирование" id="778">
-																	<Visible>false</Visible>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="ГруппаВыборСегментНоменклатуры" id="782">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа выбор сегмент номенклатуры</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>en</v8:lang>
+																	<v8:content>Group selection segment nomenclature</v8:content>
+																</v8:item>
+															</Title>
+															<Group>Horizontal</Group>
+															<HorizontalSpacing>Half</HorizontalSpacing>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаВыборСегментНоменклатурыРасширеннаяПодсказка" id="783"/>
+															<ChildItems>
+																<LabelDecoration name="Декорация4" id="945">
+																	<Width>13</Width>
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Услуги:</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="Декорация4КонтекстноеМеню" id="946"/>
+																	<ExtendedTooltip name="Декорация4РасширеннаяПодсказка" id="947"/>
+																</LabelDecoration>
+																<InputField name="СегментНоменклатуры" id="784">
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Группа разрешить доступ к системе</v8:content>
+																			<v8:content>Услуги</v8:content>
 																		</v8:item>
 																		<v8:item>
 																			<v8:lang>en</v8:lang>
-																			<v8:content>Group allow access к system</v8:content>
+																			<v8:content>Services</v8:content>
 																		</v8:item>
 																	</Title>
-																	<ToolTip>
-																		<v8:item>
-																			<v8:lang>ru</v8:lang>
-																			<v8:content>Группа разрешить доступ к системе</v8:content>
-																		</v8:item>
-																		<v8:item>
-																			<v8:lang>en</v8:lang>
-																			<v8:content>Group allow access к system</v8:content>
-																		</v8:item>
-																	</ToolTip>
-																	<Behavior>Usual</Behavior>
-																	<Representation>None</Representation>
-																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="ГруппаРазрешитьОнлайнБронированиеРасширеннаяПодсказка" id="779"/>
-																	<ChildItems>
-																		<Button name="РазрешитьОнлайнБронирование" id="780">
-																			<Type>UsualButton</Type>
-																			<Width>3</Width>
-																			<MaxWidth>15</MaxWidth>
-																			<CommandName>0</CommandName>
-																			<TextColor>style:FormBackColor</TextColor>
-																			<BackColor>#4BCA81</BackColor>
-																			<Font ref="style:NormalTextFont" faceName="Courier New" height="14" bold="true" kind="StyleItem" scale="100"/>
-																			<Title>
-																				<v8:item>
-																					<v8:lang>ru</v8:lang>
-																					<v8:content>|</v8:content>
-																				</v8:item>
-																				<v8:item>
-																					<v8:lang>en</v8:lang>
-																					<v8:content>|</v8:content>
-																				</v8:item>
-																			</Title>
-																			<ShapeRepresentation>None</ShapeRepresentation>
-																			<ExtendedTooltip name="РазрешитьОнлайнБронированиеРасширеннаяПодсказка" id="781"/>
-																		</Button>
-																	</ChildItems>
-																</UsualGroup>
-																<CheckBoxField name="ОнлайнБронирование" id="1071">
 																	<TitleLocation>None</TitleLocation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>26</MaxWidth>
+																	<HorizontalStretch>true</HorizontalStretch>
+																	<InputHint>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Сегмент услуг</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>Services segment</v8:content>
+																		</v8:item>
+																	</InputHint>
+																	<ContextMenu name="СегментНоменклатурыКонтекстноеМеню" id="785"/>
+																	<ExtendedTooltip name="СегментНоменклатурыРасширеннаяПодсказка" id="786"/>
+																</InputField>
+																<LabelDecoration name="ДекорацияСегментНоменклатурыЕщеНажатие" id="787">
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Ещё</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>More</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>A segment of services that a trainer can provide to clients when recording via the API and 1C.</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Сегмент услуг, которые тренер может предоставлять клиентам при записи через API и в системе 1C.</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<Hyperlink>true</Hyperlink>
+																	<ContextMenu name="ДекорацияСегментНоменклатурыЕщеНажатиеКонтекстноеМеню" id="788"/>
+																	<ExtendedTooltip name="ДекорацияСегментНоменклатурыЕщеНажатиеРасширеннаяПодсказка" id="789"/>
+																</LabelDecoration>
+																<UsualGroup name="ТаблицаСегментНоменклатурыЕще" id="790">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content> </v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content> </v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+																	<HorizontalStretch>false</HorizontalStretch>
+																	<VerticalStretch>false</VerticalStretch>
+																	<Behavior>PopUp</Behavior>
+																	<Representation>None</Representation>
+																	<ExtendedTooltip name="ТаблицаСегментНоменклатурыЕщеРасширеннаяПодсказка" id="791"/>
+																	<ChildItems>
+																		<Table name="ТаблицаСегментНоменклатуры" id="792">
+																			<Representation>List</Representation>
+																			<ChangeRowSet>false</ChangeRowSet>
+																			<Width>60</Width>
+																			<Header>false</Header>
+																			<HorizontalLines>false</HorizontalLines>
+																			<VerticalLines>false</VerticalLines>
+																			<UseAlternationRowColor>true</UseAlternationRowColor>
+																			<AutoInsertNewRow>true</AutoInsertNewRow>
+																			<HorizontalStretch>false</HorizontalStretch>
+																			<VerticalStretch>false</VerticalStretch>
+																			<EnableStartDrag>true</EnableStartDrag>
+																			<EnableDrag>true</EnableDrag>
+																			<BorderColor>style:FormBackColor</BorderColor>
+																			<RowFilter xsi:nil="true"/>
+																			<ContextMenu name="ТаблицаСегментНоменклатурыКонтекстноеМеню" id="793"/>
+																			<AutoCommandBar name="ТаблицаСегментНоменклатурыКоманднаяПанель" id="794">
+																				<Autofill>false</Autofill>
+																			</AutoCommandBar>
+																			<ExtendedTooltip name="ТаблицаСегментНоменклатурыРасширеннаяПодсказка" id="795"/>
+																			<SearchStringAddition name="ТаблицаСегментНоменклатурыСтрокаПоиска" id="796">
+																				<AdditionSource>
+																					<Item>ТаблицаСегментНоменклатуры</Item>
+																					<Type>SearchStringRepresentation</Type>
+																				</AdditionSource>
+																				<ContextMenu name="ТаблицаСегментНоменклатурыСтрокаПоискаКонтекстноеМеню" id="797"/>
+																				<ExtendedTooltip name="ТаблицаСегментНоменклатурыСтрокаПоискаРасширеннаяПодсказка" id="798"/>
+																			</SearchStringAddition>
+																			<ViewStatusAddition name="ТаблицаСегментНоменклатурыСостояниеПросмотра" id="799">
+																				<AdditionSource>
+																					<Item>ТаблицаСегментНоменклатуры</Item>
+																					<Type>ViewStatusRepresentation</Type>
+																				</AdditionSource>
+																				<ContextMenu name="ТаблицаСегментНоменклатурыСостояниеПросмотраКонтекстноеМеню" id="800"/>
+																				<ExtendedTooltip name="ТаблицаСегментНоменклатурыСостояниеПросмотраРасширеннаяПодсказка" id="801"/>
+																			</ViewStatusAddition>
+																			<SearchControlAddition name="ТаблицаСегментНоменклатурыУправлениеПоиском" id="802">
+																				<AdditionSource>
+																					<Item>ТаблицаСегментНоменклатуры</Item>
+																					<Type>SearchControl</Type>
+																				</AdditionSource>
+																				<ContextMenu name="ТаблицаСегментНоменклатурыУправлениеПоискомКонтекстноеМеню" id="803"/>
+																				<ExtendedTooltip name="ТаблицаСегментНоменклатурыУправлениеПоискомРасширеннаяПодсказка" id="804"/>
+																			</SearchControlAddition>
+																			<ChildItems>
+																				<InputField name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиница" id="811">
+																					<ReadOnly>true</ReadOnly>
+																					<TitleBackColor>style:FormBackColor</TitleBackColor>
+																					<EditMode>EnterOnInput</EditMode>
+																					<ContextMenu name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиницаКонтекстноеМеню" id="812"/>
+																					<ExtendedTooltip name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиницаРасширеннаяПодсказка" id="813"/>
+																				</InputField>
+																				<InputField name="ТаблицаСегментНоменклатурыСегментНоменклатуры" id="814">
+																					<TitleBackColor>style:FormBackColor</TitleBackColor>
+																					<HorizontalAlign>Center</HorizontalAlign>
+																					<EditMode>EnterOnInput</EditMode>
+																					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																					<ClearButton>true</ClearButton>
+																					<ContextMenu name="ТаблицаСегментНоменклатурыСегментНоменклатурыКонтекстноеМеню" id="815"/>
+																					<ExtendedTooltip name="ТаблицаСегментНоменклатурыСегментНоменклатурыРасширеннаяПодсказка" id="816"/>
+																				</InputField>
+																			</ChildItems>
+																		</Table>
+																	</ChildItems>
+																</UsualGroup>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="Группа1" id="948">
+															<HorizontalSpacing>Half</HorizontalSpacing>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="949"/>
+															<ChildItems>
+																<LabelDecoration name="Декорация5" id="950">
+																	<Width>13</Width>
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Имя:</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="Декорация5КонтекстноеМеню" id="951"/>
+																	<ExtendedTooltip name="Декорация5РасширеннаяПодсказка" id="952"/>
+																</LabelDecoration>
+																<InputField name="ОнлайнБронированиеПредставление" id="755">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Имя</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>Name</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>None</TitleLocation>
+																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<AutoMaxWidth>false</AutoMaxWidth>
+																	<MaxWidth>26</MaxWidth>
+																	<ContextMenu name="ОнлайнБронированиеПредставлениеКонтекстноеМеню" id="756"/>
+																	<ExtendedTooltip name="ОнлайнБронированиеПредставлениеРасширеннаяПодсказка" id="757"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="ГруппаПорядокСортировки" id="1705">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа порядок сортировки</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа порядок сортировки</v8:content>
+																</v8:item>
+															</ToolTip>
+															<Group>AlwaysHorizontal</Group>
+															<HorizontalSpacing>Half</HorizontalSpacing>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаПорядокСортировкиРасширеннаяПодсказка" id="1706"/>
+															<ChildItems>
+																<LabelDecoration name="Декорация8" id="1707">
+																	<Width>13</Width>
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Порядок сортировки:</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="Декорация8КонтекстноеМеню" id="1708"/>
+																	<ExtendedTooltip name="Декорация8РасширеннаяПодсказка" id="1709"/>
+																</LabelDecoration>
+																<InputField name="ПорядокСортировки" id="1710">
+																	<TitleLocation>None</TitleLocation>
+																	<MaxWidth>20</MaxWidth>
+																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																	<ContextMenu name="ПорядокСортировкиКонтекстноеМеню" id="1711"/>
+																	<ExtendedTooltip name="ПорядокСортировкиРасширеннаяПодсказка" id="1712"/>
+																</InputField>
+																<LabelDecoration name="ДекорацияПорядокСортировкиЕще" id="1714">
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Ещё</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>More</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>Employee sort order. The higher the employee, the higher the employee in the list.</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Порядок сортировки сотрудника. Чем больше значение, тем выше сотрудник в списке</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<Hyperlink>true</Hyperlink>
+																	<ContextMenu name="ДекорацияПорядокСортировкиЕщеКонтекстноеМеню" id="1715"/>
+																	<ExtendedTooltip name="ДекорацияПорядокСортировкиЕщеРасширеннаяПодсказка" id="1716"/>
+																</LabelDecoration>
+																<UsualGroup name="ТаблицаПорядокСортировкиЕще" id="1717">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content> </v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content> </v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Таблица порядок сортировки еще</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<HorizontalStretch>false</HorizontalStretch>
+																	<VerticalStretch>false</VerticalStretch>
+																	<Behavior>PopUp</Behavior>
+																	<Representation>None</Representation>
+																	<ExtendedTooltip name="ТаблицаПорядокСортировкиЕщеРасширеннаяПодсказка" id="1718"/>
+																	<ChildItems>
+																		<Table name="ТаблицаПорядокСортировки" id="1719">
+																			<Representation>List</Representation>
+																			<ChangeRowSet>false</ChangeRowSet>
+																			<Width>60</Width>
+																			<Header>false</Header>
+																			<HorizontalLines>false</HorizontalLines>
+																			<VerticalLines>false</VerticalLines>
+																			<UseAlternationRowColor>true</UseAlternationRowColor>
+																			<AutoInsertNewRow>true</AutoInsertNewRow>
+																			<HorizontalStretch>false</HorizontalStretch>
+																			<VerticalStretch>false</VerticalStretch>
+																			<EnableStartDrag>true</EnableStartDrag>
+																			<EnableDrag>true</EnableDrag>
+																			<BorderColor>style:FormBackColor</BorderColor>
+																			<RowFilter xsi:nil="true"/>
+																			<ContextMenu name="ТаблицаПорядокСортировкиКонтекстноеМеню" id="1720"/>
+																			<AutoCommandBar name="ТаблицаПорядокСортировкиКоманднаяПанель" id="1721">
+																				<Autofill>false</Autofill>
+																			</AutoCommandBar>
+																			<ExtendedTooltip name="ТаблицаПорядокСортировкиРасширеннаяПодсказка" id="1722"/>
+																			<SearchStringAddition name="ТаблицаПорядокСортировкиСтрокаПоиска" id="1723">
+																				<AdditionSource>
+																					<Item>ТаблицаПорядокСортировки</Item>
+																					<Type>SearchStringRepresentation</Type>
+																				</AdditionSource>
+																				<ContextMenu name="ТаблицаПорядокСортировкиСтрокаПоискаКонтекстноеМеню" id="1724"/>
+																				<ExtendedTooltip name="ТаблицаПорядокСортировкиСтрокаПоискаРасширеннаяПодсказка" id="1725"/>
+																			</SearchStringAddition>
+																			<ViewStatusAddition name="ТаблицаПорядокСортировкиСостояниеПросмотра" id="1726">
+																				<AdditionSource>
+																					<Item>ТаблицаПорядокСортировки</Item>
+																					<Type>ViewStatusRepresentation</Type>
+																				</AdditionSource>
+																				<ContextMenu name="ТаблицаПорядокСортировкиСостояниеПросмотраКонтекстноеМеню" id="1727"/>
+																				<ExtendedTooltip name="ТаблицаПорядокСортировкиСостояниеПросмотраРасширеннаяПодсказка" id="1728"/>
+																			</ViewStatusAddition>
+																			<SearchControlAddition name="ТаблицаПорядокСортировкиУправлениеПоиском" id="1729">
+																				<AdditionSource>
+																					<Item>ТаблицаПорядокСортировки</Item>
+																					<Type>SearchControl</Type>
+																				</AdditionSource>
+																				<ContextMenu name="ТаблицаПорядокСортировкиУправлениеПоискомКонтекстноеМеню" id="1730"/>
+																				<ExtendedTooltip name="ТаблицаПорядокСортировкиУправлениеПоискомРасширеннаяПодсказка" id="1731"/>
+																			</SearchControlAddition>
+																			<ChildItems>
+																				<InputField name="ТаблицаПорядокСортировкиСтруктурнаяЕдиница" id="1740">
+																					<EditMode>EnterOnInput</EditMode>
+																					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																					<ContextMenu name="ТаблицаПорядокСортировкиСтруктурнаяЕдиницаКонтекстноеМеню" id="1741"/>
+																					<ExtendedTooltip name="ТаблицаПорядокСортировкиСтруктурнаяЕдиницаРасширеннаяПодсказка" id="1742"/>
+																				</InputField>
+																				<InputField name="ТаблицаПорядокСортировкиЗначение" id="1744">
+																					<EditMode>EnterOnInput</EditMode>
+																					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																					<ContextMenu name="ТаблицаПорядокСортировкиЗначениеКонтекстноеМеню" id="1745"/>
+																					<ExtendedTooltip name="ТаблицаПорядокСортировкиЗначениеРасширеннаяПодсказка" id="1746"/>
+																				</InputField>
+																			</ChildItems>
+																		</Table>
+																	</ChildItems>
+																</UsualGroup>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="ГруппаИнформациОТренере" id="846">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа информаци о тренере</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>en</v8:lang>
+																	<v8:content>Group Trainer Information</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа информаци о тренере</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>en</v8:lang>
+																	<v8:content>Group Trainer Information</v8:content>
+																</v8:item>
+															</ToolTip>
+															<Group>AlwaysHorizontal</Group>
+															<HorizontalSpacing>Half</HorizontalSpacing>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаИнформациОТренереРасширеннаяПодсказка" id="847"/>
+															<ChildItems>
+																<LabelDecoration name="ДекорацияОТренере" id="855">
+																	<Width>13</Width>
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>О тренере:</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>ABOUT a trainer:</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="ДекорацияОТренереКонтекстноеМеню" id="856"/>
+																	<ExtendedTooltip name="ДекорацияОТренереРасширеннаяПодсказка" id="857"/>
+																</LabelDecoration>
+																<Button name="ИнформацияОТренере" id="853">
+																	<Type>UsualButton</Type>
+																	<Representation>Text</Representation>
+																	<Width>31</Width>
+																	<Height>1</Height>
 																	<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																	<CheckBoxType>Switcher</CheckBoxType>
-																	<ContextMenu name="ОнлайнБронированиеКонтекстноеМеню" id="1072"/>
-																	<ExtendedTooltip name="ОнлайнБронированиеРасширеннаяПодсказка" id="1073"/>
-																</CheckBoxField>
-															</ChildItems>
-														</UsualGroup>
-													</ChildItems>
-												</UsualGroup>
-												<UsualGroup name="ГруппаВыборСегментНоменклатуры" id="782">
-													<Title>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Группа выбор сегмент номенклатуры</v8:content>
-														</v8:item>
-														<v8:item>
-															<v8:lang>en</v8:lang>
-															<v8:content>Group selection segment nomenclature</v8:content>
-														</v8:item>
-													</Title>
-													<Group>Horizontal</Group>
-													<HorizontalSpacing>Half</HorizontalSpacing>
-													<Behavior>Usual</Behavior>
-													<Representation>None</Representation>
-													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="ГруппаВыборСегментНоменклатурыРасширеннаяПодсказка" id="783"/>
-													<ChildItems>
-														<LabelDecoration name="Декорация4" id="945">
-															<Width>13</Width>
-															<Title formatted="false">
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Услуги:</v8:content>
-																</v8:item>
-															</Title>
-															<ContextMenu name="Декорация4КонтекстноеМеню" id="946"/>
-															<ExtendedTooltip name="Декорация4РасширеннаяПодсказка" id="947"/>
-														</LabelDecoration>
-														<InputField name="СегментНоменклатуры" id="784">
-															<Title>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Услуги</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>Services</v8:content>
-																</v8:item>
-															</Title>
-															<TitleLocation>None</TitleLocation>
-															<AutoMaxWidth>false</AutoMaxWidth>
-															<MaxWidth>26</MaxWidth>
-															<HorizontalStretch>true</HorizontalStretch>
-															<InputHint>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Сегмент услуг</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>Services segment</v8:content>
-																</v8:item>
-															</InputHint>
-															<ContextMenu name="СегментНоменклатурыКонтекстноеМеню" id="785"/>
-															<ExtendedTooltip name="СегментНоменклатурыРасширеннаяПодсказка" id="786"/>
-														</InputField>
-														<LabelDecoration name="ДекорацияСегментНоменклатурыЕщеНажатие" id="787">
-															<Title formatted="false">
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Ещё</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>More</v8:content>
-																</v8:item>
-															</Title>
-															<ToolTip>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>A segment of services that a trainer can provide to clients when recording via the API and 1C.</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Сегмент услуг, которые тренер может предоставлять клиентам при записи через API и в системе 1C.</v8:content>
-																</v8:item>
-															</ToolTip>
-															<ToolTipRepresentation>Button</ToolTipRepresentation>
-															<Hyperlink>true</Hyperlink>
-															<ContextMenu name="ДекорацияСегментНоменклатурыЕщеНажатиеКонтекстноеМеню" id="788"/>
-															<ExtendedTooltip name="ДекорацияСегментНоменклатурыЕщеНажатиеРасширеннаяПодсказка" id="789"/>
-														</LabelDecoration>
-														<UsualGroup name="ТаблицаСегментНоменклатурыЕще" id="790">
-															<Title>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content> </v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content> </v8:content>
-																</v8:item>
-															</Title>
-															<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
-															<HorizontalStretch>false</HorizontalStretch>
-															<VerticalStretch>false</VerticalStretch>
-															<Behavior>PopUp</Behavior>
-															<Representation>None</Representation>
-															<ExtendedTooltip name="ТаблицаСегментНоменклатурыЕщеРасширеннаяПодсказка" id="791"/>
-															<ChildItems>
-																<Table name="ТаблицаСегментНоменклатуры" id="792">
-																	<Representation>List</Representation>
-																	<ChangeRowSet>false</ChangeRowSet>
-																	<Width>60</Width>
-																	<Header>false</Header>
-																	<HorizontalLines>false</HorizontalLines>
-																	<VerticalLines>false</VerticalLines>
-																	<UseAlternationRowColor>true</UseAlternationRowColor>
-																	<AutoInsertNewRow>true</AutoInsertNewRow>
-																	<HorizontalStretch>false</HorizontalStretch>
-																	<VerticalStretch>false</VerticalStretch>
-																	<EnableStartDrag>true</EnableStartDrag>
-																	<EnableDrag>true</EnableDrag>
+																	<CommandName>0</CommandName>
+																	<TextColor>#333333</TextColor>
 																	<BorderColor>style:FormBackColor</BorderColor>
-																	<RowFilter xsi:nil="true"/>
-																	<ContextMenu name="ТаблицаСегментНоменклатурыКонтекстноеМеню" id="793"/>
-																	<AutoCommandBar name="ТаблицаСегментНоменклатурыКоманднаяПанель" id="794">
-																		<Autofill>false</Autofill>
-																	</AutoCommandBar>
-																	<ExtendedTooltip name="ТаблицаСегментНоменклатурыРасширеннаяПодсказка" id="795"/>
-																	<SearchStringAddition name="ТаблицаСегментНоменклатурыСтрокаПоиска" id="796">
-																		<AdditionSource>
-																			<Item>ТаблицаСегментНоменклатуры</Item>
-																			<Type>SearchStringRepresentation</Type>
-																		</AdditionSource>
-																		<ContextMenu name="ТаблицаСегментНоменклатурыСтрокаПоискаКонтекстноеМеню" id="797"/>
-																		<ExtendedTooltip name="ТаблицаСегментНоменклатурыСтрокаПоискаРасширеннаяПодсказка" id="798"/>
-																	</SearchStringAddition>
-																	<ViewStatusAddition name="ТаблицаСегментНоменклатурыСостояниеПросмотра" id="799">
-																		<AdditionSource>
-																			<Item>ТаблицаСегментНоменклатуры</Item>
-																			<Type>ViewStatusRepresentation</Type>
-																		</AdditionSource>
-																		<ContextMenu name="ТаблицаСегментНоменклатурыСостояниеПросмотраКонтекстноеМеню" id="800"/>
-																		<ExtendedTooltip name="ТаблицаСегментНоменклатурыСостояниеПросмотраРасширеннаяПодсказка" id="801"/>
-																	</ViewStatusAddition>
-																	<SearchControlAddition name="ТаблицаСегментНоменклатурыУправлениеПоиском" id="802">
-																		<AdditionSource>
-																			<Item>ТаблицаСегментНоменклатуры</Item>
-																			<Type>SearchControl</Type>
-																		</AdditionSource>
-																		<ContextMenu name="ТаблицаСегментНоменклатурыУправлениеПоискомКонтекстноеМеню" id="803"/>
-																		<ExtendedTooltip name="ТаблицаСегментНоменклатурыУправлениеПоискомРасширеннаяПодсказка" id="804"/>
-																	</SearchControlAddition>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Очень хороший отзывчивый тренер рада что я с ним работаю тут и там</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>Very nice responsive trainer I'm glad I work with him here and there</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ShapeRepresentation>None</ShapeRepresentation>
+																	<ExtendedTooltip name="ИнформацияОТренереРасширеннаяПодсказка" id="854"/>
+																</Button>
+																<UsualGroup name="ГруппаИнформацияОТренереВсплывающая" id="851">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content> </v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content> </v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа информация о тренере всплывающая</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>Group information about the trainer popup</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<Behavior>PopUp</Behavior>
+																	<Representation>None</Representation>
+																	<ExtendedTooltip name="ГруппаИнформацияОТренереВсплывающаяРасширеннаяПодсказка" id="852"/>
 																	<ChildItems>
-																		<InputField name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиница" id="811">
-																			<ReadOnly>true</ReadOnly>
-																			<TitleBackColor>style:FormBackColor</TitleBackColor>
-																			<EditMode>EnterOnInput</EditMode>
-																			<ContextMenu name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиницаКонтекстноеМеню" id="812"/>
-																			<ExtendedTooltip name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиницаРасширеннаяПодсказка" id="813"/>
-																		</InputField>
-																		<InputField name="ТаблицаСегментНоменклатурыСегментНоменклатуры" id="814">
-																			<TitleBackColor>style:FormBackColor</TitleBackColor>
-																			<HorizontalAlign>Center</HorizontalAlign>
-																			<EditMode>EnterOnInput</EditMode>
-																			<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
-																			<ClearButton>true</ClearButton>
-																			<ContextMenu name="ТаблицаСегментНоменклатурыСегментНоменклатурыКонтекстноеМеню" id="815"/>
-																			<ExtendedTooltip name="ТаблицаСегментНоменклатурыСегментНоменклатурыРасширеннаяПодсказка" id="816"/>
+																		<InputField name="ОнлайнБронированиеОписание" id="848">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Заполните информацию о тренере</v8:content>
+																				</v8:item>
+																				<v8:item>
+																					<v8:lang>en</v8:lang>
+																					<v8:content>Fill in trainer's information</v8:content>
+																				</v8:item>
+																			</Title>
+																			<TitleLocation>Top</TitleLocation>
+																			<Width>40</Width>
+																			<Height>11</Height>
+																			<HorizontalStretch>false</HorizontalStretch>
+																			<MultiLine>true</MultiLine>
+																			<ContextMenu name="ОнлайнБронированиеОписаниеКонтекстноеМеню" id="849"/>
+																			<ExtendedTooltip name="ОнлайнБронированиеОписаниеРасширеннаяПодсказка" id="850"/>
 																		</InputField>
 																	</ChildItems>
-																</Table>
+																</UsualGroup>
 															</ChildItems>
 														</UsualGroup>
-													</ChildItems>
-												</UsualGroup>
-												<UsualGroup name="Группа1" id="948">
-													<HorizontalSpacing>Half</HorizontalSpacing>
-													<Behavior>Usual</Behavior>
-													<Representation>None</Representation>
-													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="949"/>
-													<ChildItems>
-														<LabelDecoration name="Декорация5" id="950">
-															<Width>13</Width>
-															<Title formatted="false">
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Имя:</v8:content>
-																</v8:item>
-															</Title>
-															<ContextMenu name="Декорация5КонтекстноеМеню" id="951"/>
-															<ExtendedTooltip name="Декорация5РасширеннаяПодсказка" id="952"/>
-														</LabelDecoration>
-														<InputField name="ОнлайнБронированиеПредставление" id="755">
+														<UsualGroup name="ГруппаБиографияТренера" id="858">
 															<Title>
 																<v8:item>
 																	<v8:lang>ru</v8:lang>
-																	<v8:content>Имя</v8:content>
+																	<v8:content>Группа информаци о тренере</v8:content>
 																</v8:item>
 																<v8:item>
 																	<v8:lang>en</v8:lang>
-																	<v8:content>Name</v8:content>
-																</v8:item>
-															</Title>
-															<TitleLocation>None</TitleLocation>
-															<ToolTipRepresentation>Button</ToolTipRepresentation>
-															<AutoMaxWidth>false</AutoMaxWidth>
-															<MaxWidth>26</MaxWidth>
-															<ContextMenu name="ОнлайнБронированиеПредставлениеКонтекстноеМеню" id="756"/>
-															<ExtendedTooltip name="ОнлайнБронированиеПредставлениеРасширеннаяПодсказка" id="757"/>
-														</InputField>
-													</ChildItems>
-												</UsualGroup>
-												<UsualGroup name="ГруппаПорядокСортировки" id="1705">
-													<Title>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Группа порядок сортировки</v8:content>
-														</v8:item>
-													</Title>
-													<ToolTip>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Группа порядок сортировки</v8:content>
-														</v8:item>
-													</ToolTip>
-													<Group>AlwaysHorizontal</Group>
-													<HorizontalSpacing>Half</HorizontalSpacing>
-													<Representation>None</Representation>
-													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="ГруппаПорядокСортировкиРасширеннаяПодсказка" id="1706"/>
-													<ChildItems>
-														<LabelDecoration name="Декорация8" id="1707">
-															<Width>13</Width>
-															<Title formatted="false">
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Порядок сортировки:</v8:content>
-																</v8:item>
-															</Title>
-															<ContextMenu name="Декорация8КонтекстноеМеню" id="1708"/>
-															<ExtendedTooltip name="Декорация8РасширеннаяПодсказка" id="1709"/>
-														</LabelDecoration>
-														<InputField name="ПорядокСортировки" id="1710">
-															<TitleLocation>None</TitleLocation>
-															<MaxWidth>20</MaxWidth>
-															<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-															<ContextMenu name="ПорядокСортировкиКонтекстноеМеню" id="1711"/>
-															<ExtendedTooltip name="ПорядокСортировкиРасширеннаяПодсказка" id="1712"/>
-														</InputField>
-														<LabelDecoration name="ДекорацияПорядокСортировкиЕще" id="1714">
-															<Title formatted="false">
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Ещё</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>More</v8:content>
+																	<v8:content>Group Trainer Information</v8:content>
 																</v8:item>
 															</Title>
 															<ToolTip>
 																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>Employee sort order. The higher the employee, the higher the employee in the list.</v8:content>
-																</v8:item>
-																<v8:item>
 																	<v8:lang>ru</v8:lang>
-																	<v8:content>Порядок сортировки сотрудника. Чем больше значение, тем выше сотрудник в списке</v8:content>
-																</v8:item>
-															</ToolTip>
-															<ToolTipRepresentation>Button</ToolTipRepresentation>
-															<Hyperlink>true</Hyperlink>
-															<ContextMenu name="ДекорацияПорядокСортировкиЕщеКонтекстноеМеню" id="1715"/>
-															<ExtendedTooltip name="ДекорацияПорядокСортировкиЕщеРасширеннаяПодсказка" id="1716"/>
-														</LabelDecoration>
-														<UsualGroup name="ТаблицаПорядокСортировкиЕще" id="1717">
-															<Title>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content> </v8:content>
+																	<v8:content>Группа информаци о тренере</v8:content>
 																</v8:item>
 																<v8:item>
 																	<v8:lang>en</v8:lang>
-																	<v8:content> </v8:content>
-																</v8:item>
-															</Title>
-															<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
-															<ToolTip>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Таблица порядок сортировки еще</v8:content>
+																	<v8:content>Group Trainer Information</v8:content>
 																</v8:item>
 															</ToolTip>
-															<HorizontalStretch>false</HorizontalStretch>
-															<VerticalStretch>false</VerticalStretch>
-															<Behavior>PopUp</Behavior>
+															<Group>AlwaysHorizontal</Group>
+															<HorizontalSpacing>Half</HorizontalSpacing>
+															<Behavior>Usual</Behavior>
 															<Representation>None</Representation>
-															<ExtendedTooltip name="ТаблицаПорядокСортировкиЕщеРасширеннаяПодсказка" id="1718"/>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаБиографияТренераРасширеннаяПодсказка" id="859"/>
 															<ChildItems>
-																<Table name="ТаблицаПорядокСортировки" id="1719">
-																	<Representation>List</Representation>
-																	<ChangeRowSet>false</ChangeRowSet>
-																	<Width>60</Width>
-																	<Header>false</Header>
-																	<HorizontalLines>false</HorizontalLines>
-																	<VerticalLines>false</VerticalLines>
-																	<UseAlternationRowColor>true</UseAlternationRowColor>
-																	<AutoInsertNewRow>true</AutoInsertNewRow>
-																	<HorizontalStretch>false</HorizontalStretch>
-																	<VerticalStretch>false</VerticalStretch>
-																	<EnableStartDrag>true</EnableStartDrag>
-																	<EnableDrag>true</EnableDrag>
-																	<BorderColor>style:FormBackColor</BorderColor>
-																	<RowFilter xsi:nil="true"/>
-																	<ContextMenu name="ТаблицаПорядокСортировкиКонтекстноеМеню" id="1720"/>
-																	<AutoCommandBar name="ТаблицаПорядокСортировкиКоманднаяПанель" id="1721">
-																		<Autofill>false</Autofill>
-																	</AutoCommandBar>
-																	<ExtendedTooltip name="ТаблицаПорядокСортировкиРасширеннаяПодсказка" id="1722"/>
-																	<SearchStringAddition name="ТаблицаПорядокСортировкиСтрокаПоиска" id="1723">
-																		<AdditionSource>
-																			<Item>ТаблицаПорядокСортировки</Item>
-																			<Type>SearchStringRepresentation</Type>
-																		</AdditionSource>
-																		<ContextMenu name="ТаблицаПорядокСортировкиСтрокаПоискаКонтекстноеМеню" id="1724"/>
-																		<ExtendedTooltip name="ТаблицаПорядокСортировкиСтрокаПоискаРасширеннаяПодсказка" id="1725"/>
-																	</SearchStringAddition>
-																	<ViewStatusAddition name="ТаблицаПорядокСортировкиСостояниеПросмотра" id="1726">
-																		<AdditionSource>
-																			<Item>ТаблицаПорядокСортировки</Item>
-																			<Type>ViewStatusRepresentation</Type>
-																		</AdditionSource>
-																		<ContextMenu name="ТаблицаПорядокСортировкиСостояниеПросмотраКонтекстноеМеню" id="1727"/>
-																		<ExtendedTooltip name="ТаблицаПорядокСортировкиСостояниеПросмотраРасширеннаяПодсказка" id="1728"/>
-																	</ViewStatusAddition>
-																	<SearchControlAddition name="ТаблицаПорядокСортировкиУправлениеПоиском" id="1729">
-																		<AdditionSource>
-																			<Item>ТаблицаПорядокСортировки</Item>
-																			<Type>SearchControl</Type>
-																		</AdditionSource>
-																		<ContextMenu name="ТаблицаПорядокСортировкиУправлениеПоискомКонтекстноеМеню" id="1730"/>
-																		<ExtendedTooltip name="ТаблицаПорядокСортировкиУправлениеПоискомРасширеннаяПодсказка" id="1731"/>
-																	</SearchControlAddition>
+																<LabelDecoration name="ДекорацияБиография" id="860">
+																	<Width>13</Width>
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Биография:</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>Biography:</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="ДекорацияБиографияКонтекстноеМеню" id="861"/>
+																	<ExtendedTooltip name="ДекорацияБиографияРасширеннаяПодсказка" id="862"/>
+																</LabelDecoration>
+																<Button name="БиографияТренера" id="867">
+																	<Type>UsualButton</Type>
+																	<Width>31</Width>
+																	<MaxWidth>12</MaxWidth>
+																	<Height>1</Height>
+																	<MaxHeight>2</MaxHeight>
+																	<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+																	<CommandName>0</CommandName>
+																	<TextColor>#333333</TextColor>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Родился, пожил, а потм умер еще немного текста для наглядности</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>Born lived and then died a little text for clarity</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ShapeRepresentation>None</ShapeRepresentation>
+																	<ExtendedTooltip name="БиографияТренераРасширеннаяПодсказка" id="868"/>
+																</Button>
+																<UsualGroup name="ГруппаБиографияТренераВсплывающая" id="865">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content> </v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content> </v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа информация о тренере всплывающая</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>Group information about the trainer popup</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<Behavior>PopUp</Behavior>
+																	<Representation>None</Representation>
+																	<ExtendedTooltip name="ГруппаБиографияТренераВсплывающаяРасширеннаяПодсказка" id="866"/>
 																	<ChildItems>
-																		<InputField name="ТаблицаПорядокСортировкиСтруктурнаяЕдиница" id="1740">
-																			<EditMode>EnterOnInput</EditMode>
-																			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-																			<ContextMenu name="ТаблицаПорядокСортировкиСтруктурнаяЕдиницаКонтекстноеМеню" id="1741"/>
-																			<ExtendedTooltip name="ТаблицаПорядокСортировкиСтруктурнаяЕдиницаРасширеннаяПодсказка" id="1742"/>
-																		</InputField>
-																		<InputField name="ТаблицаПорядокСортировкиЗначение" id="1744">
-																			<EditMode>EnterOnInput</EditMode>
-																			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-																			<ContextMenu name="ТаблицаПорядокСортировкиЗначениеКонтекстноеМеню" id="1745"/>
-																			<ExtendedTooltip name="ТаблицаПорядокСортировкиЗначениеРасширеннаяПодсказка" id="1746"/>
+																		<InputField name="Биография" id="840">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Заполните биографию тренера</v8:content>
+																				</v8:item>
+																				<v8:item>
+																					<v8:lang>en</v8:lang>
+																					<v8:content>Write trainer's biography</v8:content>
+																				</v8:item>
+																			</Title>
+																			<TitleLocation>Top</TitleLocation>
+																			<Width>40</Width>
+																			<Height>11</Height>
+																			<HorizontalStretch>false</HorizontalStretch>
+																			<MultiLine>true</MultiLine>
+																			<ContextMenu name="БиографияКонтекстноеМеню" id="841"/>
+																			<ExtendedTooltip name="БиографияРасширеннаяПодсказка" id="842"/>
 																		</InputField>
 																	</ChildItems>
-																</Table>
+																</UsualGroup>
 															</ChildItems>
 														</UsualGroup>
-													</ChildItems>
-												</UsualGroup>
-												<UsualGroup name="ГруппаИнформациОТренере" id="846">
-													<Title>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Группа информаци о тренере</v8:content>
-														</v8:item>
-														<v8:item>
-															<v8:lang>en</v8:lang>
-															<v8:content>Group Trainer Information</v8:content>
-														</v8:item>
-													</Title>
-													<ToolTip>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Группа информаци о тренере</v8:content>
-														</v8:item>
-														<v8:item>
-															<v8:lang>en</v8:lang>
-															<v8:content>Group Trainer Information</v8:content>
-														</v8:item>
-													</ToolTip>
-													<Group>AlwaysHorizontal</Group>
-													<HorizontalSpacing>Half</HorizontalSpacing>
-													<Behavior>Usual</Behavior>
-													<Representation>None</Representation>
-													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="ГруппаИнформациОТренереРасширеннаяПодсказка" id="847"/>
-													<ChildItems>
-														<LabelDecoration name="ДекорацияОТренере" id="855">
-															<Width>13</Width>
-															<Title formatted="false">
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>О тренере:</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>ABOUT a trainer:</v8:content>
-																</v8:item>
-															</Title>
-															<ContextMenu name="ДекорацияОТренереКонтекстноеМеню" id="856"/>
-															<ExtendedTooltip name="ДекорацияОТренереРасширеннаяПодсказка" id="857"/>
-														</LabelDecoration>
-														<Button name="ИнформацияОТренере" id="853">
-															<Type>UsualButton</Type>
-															<Representation>Text</Representation>
-															<Width>31</Width>
-															<Height>1</Height>
-															<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-															<CommandName>0</CommandName>
-															<TextColor>#333333</TextColor>
-															<BorderColor>style:FormBackColor</BorderColor>
-															<Title>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Очень хороший отзывчивый тренер рада что я с ним работаю тут и там</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>Very nice responsive trainer I'm glad I work with him here and there</v8:content>
-																</v8:item>
-															</Title>
-															<ShapeRepresentation>None</ShapeRepresentation>
-															<ExtendedTooltip name="ИнформацияОТренереРасширеннаяПодсказка" id="854"/>
-														</Button>
-														<UsualGroup name="ГруппаИнформацияОТренереВсплывающая" id="851">
-															<Title>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content> </v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content> </v8:content>
-																</v8:item>
-															</Title>
-															<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+														<UsualGroup name="ГруппаРегалииТренера" id="869">
 															<ToolTip>
 																<v8:item>
 																	<v8:lang>ru</v8:lang>
-																	<v8:content>Группа информация о тренере всплывающая</v8:content>
+																	<v8:content>Группа информаци о тренере</v8:content>
 																</v8:item>
 																<v8:item>
 																	<v8:lang>en</v8:lang>
-																	<v8:content>Group information about the trainer popup</v8:content>
+																	<v8:content>Group Trainer Information</v8:content>
 																</v8:item>
 															</ToolTip>
-															<Behavior>PopUp</Behavior>
+															<Group>AlwaysHorizontal</Group>
+															<HorizontalSpacing>Half</HorizontalSpacing>
+															<Behavior>Usual</Behavior>
 															<Representation>None</Representation>
-															<ExtendedTooltip name="ГруппаИнформацияОТренереВсплывающаяРасширеннаяПодсказка" id="852"/>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаРегалииТренераРасширеннаяПодсказка" id="870"/>
 															<ChildItems>
-																<InputField name="ОнлайнБронированиеОписание" id="848">
-																	<Title>
+																<LabelDecoration name="ДекорацияРегалии" id="871">
+																	<Width>13</Width>
+																	<Title formatted="false">
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Заполните информацию о тренере</v8:content>
+																			<v8:content>Регалии:</v8:content>
 																		</v8:item>
 																		<v8:item>
 																			<v8:lang>en</v8:lang>
-																			<v8:content>Fill in trainer's information</v8:content>
+																			<v8:content>Regalia:</v8:content>
 																		</v8:item>
 																	</Title>
-																	<TitleLocation>Top</TitleLocation>
-																	<Width>40</Width>
-																	<Height>11</Height>
-																	<HorizontalStretch>false</HorizontalStretch>
-																	<MultiLine>true</MultiLine>
-																	<ContextMenu name="ОнлайнБронированиеОписаниеКонтекстноеМеню" id="849"/>
-																	<ExtendedTooltip name="ОнлайнБронированиеОписаниеРасширеннаяПодсказка" id="850"/>
-																</InputField>
-															</ChildItems>
-														</UsualGroup>
-													</ChildItems>
-												</UsualGroup>
-												<UsualGroup name="ГруппаБиографияТренера" id="858">
-													<Title>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Группа информаци о тренере</v8:content>
-														</v8:item>
-														<v8:item>
-															<v8:lang>en</v8:lang>
-															<v8:content>Group Trainer Information</v8:content>
-														</v8:item>
-													</Title>
-													<ToolTip>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Группа информаци о тренере</v8:content>
-														</v8:item>
-														<v8:item>
-															<v8:lang>en</v8:lang>
-															<v8:content>Group Trainer Information</v8:content>
-														</v8:item>
-													</ToolTip>
-													<Group>AlwaysHorizontal</Group>
-													<HorizontalSpacing>Half</HorizontalSpacing>
-													<Behavior>Usual</Behavior>
-													<Representation>None</Representation>
-													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="ГруппаБиографияТренераРасширеннаяПодсказка" id="859"/>
-													<ChildItems>
-														<LabelDecoration name="ДекорацияБиография" id="860">
-															<Width>13</Width>
-															<Title formatted="false">
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Биография:</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>Biography:</v8:content>
-																</v8:item>
-															</Title>
-															<ContextMenu name="ДекорацияБиографияКонтекстноеМеню" id="861"/>
-															<ExtendedTooltip name="ДекорацияБиографияРасширеннаяПодсказка" id="862"/>
-														</LabelDecoration>
-														<Button name="БиографияТренера" id="867">
-															<Type>UsualButton</Type>
-															<Width>31</Width>
-															<MaxWidth>12</MaxWidth>
-															<Height>1</Height>
-															<MaxHeight>2</MaxHeight>
-															<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-															<CommandName>0</CommandName>
-															<TextColor>#333333</TextColor>
-															<Title>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Родился, пожил, а потм умер еще немного текста для наглядности</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>Born lived and then died a little text for clarity</v8:content>
-																</v8:item>
-															</Title>
-															<ShapeRepresentation>None</ShapeRepresentation>
-															<ExtendedTooltip name="БиографияТренераРасширеннаяПодсказка" id="868"/>
-														</Button>
-														<UsualGroup name="ГруппаБиографияТренераВсплывающая" id="865">
-															<Title>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content> </v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content> </v8:content>
-																</v8:item>
-															</Title>
-															<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
-															<ToolTip>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Группа информация о тренере всплывающая</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>Group information about the trainer popup</v8:content>
-																</v8:item>
-															</ToolTip>
-															<Behavior>PopUp</Behavior>
-															<Representation>None</Representation>
-															<ExtendedTooltip name="ГруппаБиографияТренераВсплывающаяРасширеннаяПодсказка" id="866"/>
-															<ChildItems>
-																<InputField name="Биография" id="840">
+																	<ContextMenu name="ДекорацияРегалииКонтекстноеМеню" id="872"/>
+																	<ExtendedTooltip name="ДекорацияРегалииРасширеннаяПодсказка" id="873"/>
+																</LabelDecoration>
+																<Button name="РегалииТренера" id="874">
+																	<Type>UsualButton</Type>
+																	<Width>31</Width>
+																	<MaxWidth>12</MaxWidth>
+																	<Height>1</Height>
+																	<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+																	<CommandName>0</CommandName>
+																	<TextColor>#333333</TextColor>
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Заполните биографию тренера</v8:content>
+																			<v8:content>Заслужил дясять тысяч четыресто двацать пять наград и возможно больше</v8:content>
 																		</v8:item>
 																		<v8:item>
 																			<v8:lang>en</v8:lang>
-																			<v8:content>Write trainer's biography</v8:content>
+																			<v8:content>Has earned ten thousand four hundred twenty five awards and probably more        </v8:content>
 																		</v8:item>
 																	</Title>
-																	<TitleLocation>Top</TitleLocation>
-																	<Width>40</Width>
-																	<Height>11</Height>
-																	<HorizontalStretch>false</HorizontalStretch>
-																	<MultiLine>true</MultiLine>
-																	<ContextMenu name="БиографияКонтекстноеМеню" id="841"/>
-																	<ExtendedTooltip name="БиографияРасширеннаяПодсказка" id="842"/>
-																</InputField>
-															</ChildItems>
-														</UsualGroup>
-													</ChildItems>
-												</UsualGroup>
-												<UsualGroup name="ГруппаРегалииТренера" id="869">
-													<ToolTip>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Группа информаци о тренере</v8:content>
-														</v8:item>
-														<v8:item>
-															<v8:lang>en</v8:lang>
-															<v8:content>Group Trainer Information</v8:content>
-														</v8:item>
-													</ToolTip>
-													<Group>AlwaysHorizontal</Group>
-													<HorizontalSpacing>Half</HorizontalSpacing>
-													<Behavior>Usual</Behavior>
-													<Representation>None</Representation>
-													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="ГруппаРегалииТренераРасширеннаяПодсказка" id="870"/>
-													<ChildItems>
-														<LabelDecoration name="ДекорацияРегалии" id="871">
-															<Width>13</Width>
-															<Title formatted="false">
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Регалии:</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>Regalia:</v8:content>
-																</v8:item>
-															</Title>
-															<ContextMenu name="ДекорацияРегалииКонтекстноеМеню" id="872"/>
-															<ExtendedTooltip name="ДекорацияРегалииРасширеннаяПодсказка" id="873"/>
-														</LabelDecoration>
-														<Button name="РегалииТренера" id="874">
-															<Type>UsualButton</Type>
-															<Width>31</Width>
-															<MaxWidth>12</MaxWidth>
-															<Height>1</Height>
-															<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-															<CommandName>0</CommandName>
-															<TextColor>#333333</TextColor>
-															<Title>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Заслужил дясять тысяч четыресто двацать пять наград и возможно больше</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>Has earned ten thousand four hundred twenty five awards and probably more        </v8:content>
-																</v8:item>
-															</Title>
-															<ShapeRepresentation>None</ShapeRepresentation>
-															<ExtendedTooltip name="РегалииТренераРасширеннаяПодсказка" id="875"/>
-														</Button>
-														<UsualGroup name="ГруппаРегалииТренераВсплывающая" id="876">
-															<Title>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content> </v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content> </v8:content>
-																</v8:item>
-															</Title>
-															<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
-															<ToolTip>
-																<v8:item>
-																	<v8:lang>ru</v8:lang>
-																	<v8:content>Группа информация о тренере всплывающая</v8:content>
-																</v8:item>
-																<v8:item>
-																	<v8:lang>en</v8:lang>
-																	<v8:content>Group information about the trainer popup</v8:content>
-																</v8:item>
-															</ToolTip>
-															<Behavior>PopUp</Behavior>
-															<Representation>None</Representation>
-															<ExtendedTooltip name="ГруппаРегалииТренераВсплывающаяРасширеннаяПодсказка" id="877"/>
-															<ChildItems>
-																<InputField name="Регалии" id="878">
+																	<ShapeRepresentation>None</ShapeRepresentation>
+																	<ExtendedTooltip name="РегалииТренераРасширеннаяПодсказка" id="875"/>
+																</Button>
+																<UsualGroup name="ГруппаРегалииТренераВсплывающая" id="876">
 																	<Title>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
-																			<v8:content>Заполните заслуги тренера</v8:content>
+																			<v8:content> </v8:content>
 																		</v8:item>
 																		<v8:item>
 																			<v8:lang>en</v8:lang>
-																			<v8:content>Fill in trainer's merits</v8:content>
+																			<v8:content> </v8:content>
 																		</v8:item>
 																	</Title>
-																	<TitleLocation>Top</TitleLocation>
-																	<Width>40</Width>
-																	<Height>11</Height>
-																	<HorizontalStretch>false</HorizontalStretch>
-																	<MultiLine>true</MultiLine>
-																	<ContextMenu name="РегалииКонтекстноеМеню" id="879"/>
-																	<ExtendedTooltip name="РегалииРасширеннаяПодсказка" id="880"/>
-																</InputField>
+																	<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа информация о тренере всплывающая</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>en</v8:lang>
+																			<v8:content>Group information about the trainer popup</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<Behavior>PopUp</Behavior>
+																	<Representation>None</Representation>
+																	<ExtendedTooltip name="ГруппаРегалииТренераВсплывающаяРасширеннаяПодсказка" id="877"/>
+																	<ChildItems>
+																		<InputField name="Регалии" id="878">
+																			<Title>
+																				<v8:item>
+																					<v8:lang>ru</v8:lang>
+																					<v8:content>Заполните заслуги тренера</v8:content>
+																				</v8:item>
+																				<v8:item>
+																					<v8:lang>en</v8:lang>
+																					<v8:content>Fill in trainer's merits</v8:content>
+																				</v8:item>
+																			</Title>
+																			<TitleLocation>Top</TitleLocation>
+																			<Width>40</Width>
+																			<Height>11</Height>
+																			<HorizontalStretch>false</HorizontalStretch>
+																			<MultiLine>true</MultiLine>
+																			<ContextMenu name="РегалииКонтекстноеМеню" id="879"/>
+																			<ExtendedTooltip name="РегалииРасширеннаяПодсказка" id="880"/>
+																		</InputField>
+																	</ChildItems>
+																</UsualGroup>
 															</ChildItems>
 														</UsualGroup>
 													</ChildItems>
@@ -12469,921 +12488,940 @@ To clear communication leave checkbox off.</v8:content>
 													</InputField>
 												</ChildItems>
 											</UsualGroup>
-											<UsualGroup name="ГруппаОбменССайтом" id="376">
+											<UsualGroup name="ГруппаОбменССайтом0" id="4543">
 												<Title>
 													<v8:item>
 														<v8:lang>ru</v8:lang>
-														<v8:content>Онлайн</v8:content>
-													</v8:item>
-													<v8:item>
-														<v8:lang>en</v8:lang>
-														<v8:content>Online</v8:content>
+														<v8:content>Группа обмен с сайтом</v8:content>
 													</v8:item>
 												</Title>
-												<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem"/>
 												<ToolTip>
 													<v8:item>
 														<v8:lang>ru</v8:lang>
-														<v8:content>Имя и описание тренера для отображения на сайте и в мобильном приложении клиента</v8:content>
-													</v8:item>
-													<v8:item>
-														<v8:lang>en</v8:lang>
-														<v8:content>Name and description trainer for mappings on the website and in the customer’s mobile application</v8:content>
+														<v8:content>Группа обмен с сайтом0</v8:content>
 													</v8:item>
 												</ToolTip>
 												<Group>Vertical</Group>
-												<VerticalSpacing>Single</VerticalSpacing>
-												<HorizontalAlign>Left</HorizontalAlign>
-												<Behavior>Usual</Behavior>
-												<Collapsed>true</Collapsed>
-												<ControlRepresentation>Picture</ControlRepresentation>
-												<Representation>None</Representation>
-												<ExtendedTooltip name="ГруппаОбменССайтомРасширеннаяПодсказка" id="377"/>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="ГруппаОбменССайтом0РасширеннаяПодсказка" id="4544"/>
 												<ChildItems>
-													<UsualGroup name="ГруппаОнлайнБронирования" id="761">
+													<UsualGroup name="ГруппаОбменССайтом" id="376">
 														<Title>
 															<v8:item>
 																<v8:lang>ru</v8:lang>
-																<v8:content>Группа онлайн бронирования</v8:content>
+																<v8:content>Онлайн</v8:content>
 															</v8:item>
 															<v8:item>
 																<v8:lang>en</v8:lang>
-																<v8:content>Group online booking</v8:content>
+																<v8:content>Online</v8:content>
 															</v8:item>
 														</Title>
+														<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem"/>
 														<ToolTip>
 															<v8:item>
 																<v8:lang>ru</v8:lang>
-																<v8:content>Группа онлайн бронирования</v8:content>
+																<v8:content>Имя и описание тренера для отображения на сайте и в мобильном приложении клиента</v8:content>
 															</v8:item>
 															<v8:item>
 																<v8:lang>en</v8:lang>
-																<v8:content>Group online booking</v8:content>
+																<v8:content>Name and description trainer for mappings on the website and in the customer’s mobile application</v8:content>
 															</v8:item>
 														</ToolTip>
-														<Group>AlwaysHorizontal</Group>
+														<Group>Vertical</Group>
+														<VerticalSpacing>Single</VerticalSpacing>
+														<HorizontalAlign>Left</HorizontalAlign>
 														<Behavior>Usual</Behavior>
+														<Collapsed>true</Collapsed>
+														<ControlRepresentation>Picture</ControlRepresentation>
 														<Representation>None</Representation>
-														<ShowTitle>false</ShowTitle>
-														<ExtendedTooltip name="ГруппаОнлайнБронированияРасширеннаяПодсказка" id="762"/>
+														<ExtendedTooltip name="ГруппаОбменССайтомРасширеннаяПодсказка" id="377"/>
 														<ChildItems>
-															<LabelDecoration name="ДекорацияОнлайнБронирование" id="763">
-																<Width>40</Width>
-																<MaxWidth>47</MaxWidth>
-																<HorizontalStretch>false</HorizontalStretch>
-																<Title formatted="false">
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Бронирование персональных занятий:</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>Booking personal classes:</v8:content>
-																	</v8:item>
-																</Title>
-																<ContextMenu name="ДекорацияОнлайнБронированиеКонтекстноеМеню" id="764"/>
-																<ExtendedTooltip name="ДекорацияОнлайнБронированиеРасширеннаяПодсказка" id="765"/>
-															</LabelDecoration>
-															<LabelDecoration name="Заглушка" id="1083">
-																<Visible>false</Visible>
-																<TextColor>#FFFFFF</TextColor>
-																<Font ref="style:NormalTextFont" height="8" kind="StyleItem"/>
-																<Title formatted="false">
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>::::</v8:content>
-																	</v8:item>
-																</Title>
-																<ContextMenu name="ЗаглушкаКонтекстноеМеню" id="1084"/>
-																<ExtendedTooltip name="ЗаглушкаРасширеннаяПодсказка" id="1085"/>
-															</LabelDecoration>
-															<UsualGroup name="ГруппаОнлайнБронированиеПереключатель" id="772">
+															<UsualGroup name="ГруппаОнлайнБронирования" id="761">
 																<Title>
 																	<v8:item>
 																		<v8:lang>ru</v8:lang>
-																		<v8:content>Группа онлайн бронирование переключатель</v8:content>
+																		<v8:content>Группа онлайн бронирования</v8:content>
 																	</v8:item>
 																	<v8:item>
 																		<v8:lang>en</v8:lang>
-																		<v8:content>Group online booking switch</v8:content>
+																		<v8:content>Group online booking</v8:content>
 																	</v8:item>
 																</Title>
 																<ToolTip>
 																	<v8:item>
 																		<v8:lang>ru</v8:lang>
-																		<v8:content>Включение возможности онлайн-бронирования персональных занятий 
-через личный кабинет на сайте или приложение клиента.
-ВАЖНО! Не забудьте составить график работы сотрудника.</v8:content>
+																		<v8:content>Группа онлайн бронирования</v8:content>
 																	</v8:item>
 																	<v8:item>
 																		<v8:lang>en</v8:lang>
-																		<v8:content>Enabling opportunities for online booking of personal classes through private cabinet on the website or application client.
-IMPORTANT! Do not forget to schedule a work employee.</v8:content>
+																		<v8:content>Group online booking</v8:content>
 																	</v8:item>
 																</ToolTip>
-																<ToolTipRepresentation>Button</ToolTipRepresentation>
-																<VerticalStretch>false</VerticalStretch>
-																<HorizontalSpacing>None</HorizontalSpacing>
+																<Group>AlwaysHorizontal</Group>
 																<Behavior>Usual</Behavior>
 																<Representation>None</Representation>
 																<ShowTitle>false</ShowTitle>
-																<ExtendedTooltip name="ГруппаОнлайнБронированиеПереключательРасширеннаяПодсказка" id="773"/>
+																<ExtendedTooltip name="ГруппаОнлайнБронированияРасширеннаяПодсказка" id="762"/>
 																<ChildItems>
-																	<UsualGroup name="ГруппаЗапретитьОнлайнБронирование" id="774">
-																		<Visible>false</Visible>
-																		<Title>
+																	<LabelDecoration name="ДекорацияОнлайнБронирование" id="763">
+																		<Width>40</Width>
+																		<MaxWidth>47</MaxWidth>
+																		<HorizontalStretch>false</HorizontalStretch>
+																		<Title formatted="false">
 																			<v8:item>
 																				<v8:lang>ru</v8:lang>
-																				<v8:content>Группа запретить доступ к системе</v8:content>
+																				<v8:content>Бронирование персональных занятий:</v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>en</v8:lang>
-																				<v8:content>Group toban access к system</v8:content>
+																				<v8:content>Booking personal classes:</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="ДекорацияОнлайнБронированиеКонтекстноеМеню" id="764"/>
+																		<ExtendedTooltip name="ДекорацияОнлайнБронированиеРасширеннаяПодсказка" id="765"/>
+																	</LabelDecoration>
+																	<LabelDecoration name="Заглушка" id="1083">
+																		<Visible>false</Visible>
+																		<TextColor>#FFFFFF</TextColor>
+																		<Font ref="style:NormalTextFont" height="8" kind="StyleItem"/>
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>::::</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="ЗаглушкаКонтекстноеМеню" id="1084"/>
+																		<ExtendedTooltip name="ЗаглушкаРасширеннаяПодсказка" id="1085"/>
+																	</LabelDecoration>
+																	<UsualGroup name="ГруппаОнлайнБронированиеПереключатель" id="772">
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Группа онлайн бронирование переключатель</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>Group online booking switch</v8:content>
 																			</v8:item>
 																		</Title>
 																		<ToolTip>
 																			<v8:item>
 																				<v8:lang>ru</v8:lang>
-																				<v8:content>Группа запретить доступ к системе</v8:content>
+																				<v8:content>Включение возможности онлайн-бронирования персональных занятий 
+через личный кабинет на сайте или приложение клиента.
+ВАЖНО! Не забудьте составить график работы сотрудника.</v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>en</v8:lang>
-																				<v8:content>Group toban access к system</v8:content>
+																				<v8:content>Enabling opportunities for online booking of personal classes through private cabinet on the website or application client.
+IMPORTANT! Do not forget to schedule a work employee.</v8:content>
 																			</v8:item>
 																		</ToolTip>
+																		<ToolTipRepresentation>Button</ToolTipRepresentation>
+																		<VerticalStretch>false</VerticalStretch>
+																		<HorizontalSpacing>None</HorizontalSpacing>
 																		<Behavior>Usual</Behavior>
 																		<Representation>None</Representation>
 																		<ShowTitle>false</ShowTitle>
-																		<ExtendedTooltip name="ГруппаЗапретитьОнлайнБронированиеРасширеннаяПодсказка" id="775"/>
+																		<ExtendedTooltip name="ГруппаОнлайнБронированиеПереключательРасширеннаяПодсказка" id="773"/>
 																		<ChildItems>
-																			<Button name="ЗапретитьОнлайнБронирование" id="776">
-																				<Type>UsualButton</Type>
-																				<Width>3</Width>
-																				<MaxWidth>16</MaxWidth>
-																				<VerticalStretch>true</VerticalStretch>
-																				<CommandName>0</CommandName>
-																				<TextColor>#4D4D4D</TextColor>
-																				<BackColor>#F2F2F2</BackColor>
-																				<Font ref="style:NormalTextFont" faceName="Courier New" height="14" kind="StyleItem" scale="100"/>
+																			<UsualGroup name="ГруппаЗапретитьОнлайнБронирование" id="774">
+																				<Visible>false</Visible>
 																				<Title>
 																					<v8:item>
 																						<v8:lang>ru</v8:lang>
-																						<v8:content>O</v8:content>
+																						<v8:content>Группа запретить доступ к системе</v8:content>
 																					</v8:item>
 																					<v8:item>
 																						<v8:lang>en</v8:lang>
-																						<v8:content>O</v8:content>
+																						<v8:content>Group toban access к system</v8:content>
 																					</v8:item>
 																				</Title>
-																				<ShapeRepresentation>None</ShapeRepresentation>
-																				<ExtendedTooltip name="ЗапретитьОнлайнБронированиеРасширеннаяПодсказка" id="777"/>
-																			</Button>
+																				<ToolTip>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Группа запретить доступ к системе</v8:content>
+																					</v8:item>
+																					<v8:item>
+																						<v8:lang>en</v8:lang>
+																						<v8:content>Group toban access к system</v8:content>
+																					</v8:item>
+																				</ToolTip>
+																				<Behavior>Usual</Behavior>
+																				<Representation>None</Representation>
+																				<ShowTitle>false</ShowTitle>
+																				<ExtendedTooltip name="ГруппаЗапретитьОнлайнБронированиеРасширеннаяПодсказка" id="775"/>
+																				<ChildItems>
+																					<Button name="ЗапретитьОнлайнБронирование" id="776">
+																						<Type>UsualButton</Type>
+																						<Width>3</Width>
+																						<MaxWidth>16</MaxWidth>
+																						<VerticalStretch>true</VerticalStretch>
+																						<CommandName>0</CommandName>
+																						<TextColor>#4D4D4D</TextColor>
+																						<BackColor>#F2F2F2</BackColor>
+																						<Font ref="style:NormalTextFont" faceName="Courier New" height="14" kind="StyleItem" scale="100"/>
+																						<Title>
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>O</v8:content>
+																							</v8:item>
+																							<v8:item>
+																								<v8:lang>en</v8:lang>
+																								<v8:content>O</v8:content>
+																							</v8:item>
+																						</Title>
+																						<ShapeRepresentation>None</ShapeRepresentation>
+																						<ExtendedTooltip name="ЗапретитьОнлайнБронированиеРасширеннаяПодсказка" id="777"/>
+																					</Button>
+																				</ChildItems>
+																			</UsualGroup>
+																			<UsualGroup name="ГруппаРазрешитьОнлайнБронирование" id="778">
+																				<Visible>false</Visible>
+																				<Title>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Группа разрешить доступ к системе</v8:content>
+																					</v8:item>
+																					<v8:item>
+																						<v8:lang>en</v8:lang>
+																						<v8:content>Group allow access к system</v8:content>
+																					</v8:item>
+																				</Title>
+																				<ToolTip>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Группа разрешить доступ к системе</v8:content>
+																					</v8:item>
+																					<v8:item>
+																						<v8:lang>en</v8:lang>
+																						<v8:content>Group allow access к system</v8:content>
+																					</v8:item>
+																				</ToolTip>
+																				<Behavior>Usual</Behavior>
+																				<Representation>None</Representation>
+																				<ShowTitle>false</ShowTitle>
+																				<ExtendedTooltip name="ГруппаРазрешитьОнлайнБронированиеРасширеннаяПодсказка" id="779"/>
+																				<ChildItems>
+																					<Button name="РазрешитьОнлайнБронирование" id="780">
+																						<Type>UsualButton</Type>
+																						<Width>3</Width>
+																						<MaxWidth>15</MaxWidth>
+																						<CommandName>0</CommandName>
+																						<TextColor>style:FormBackColor</TextColor>
+																						<BackColor>#4BCA81</BackColor>
+																						<Font ref="style:NormalTextFont" faceName="Courier New" height="14" bold="true" kind="StyleItem" scale="100"/>
+																						<Title>
+																							<v8:item>
+																								<v8:lang>ru</v8:lang>
+																								<v8:content>|</v8:content>
+																							</v8:item>
+																							<v8:item>
+																								<v8:lang>en</v8:lang>
+																								<v8:content>|</v8:content>
+																							</v8:item>
+																						</Title>
+																						<ShapeRepresentation>None</ShapeRepresentation>
+																						<ExtendedTooltip name="РазрешитьОнлайнБронированиеРасширеннаяПодсказка" id="781"/>
+																					</Button>
+																				</ChildItems>
+																			</UsualGroup>
+																			<CheckBoxField name="ОнлайнБронирование" id="1071">
+																				<TitleLocation>None</TitleLocation>
+																				<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+																				<CheckBoxType>Switcher</CheckBoxType>
+																				<ContextMenu name="ОнлайнБронированиеКонтекстноеМеню" id="1072"/>
+																				<ExtendedTooltip name="ОнлайнБронированиеРасширеннаяПодсказка" id="1073"/>
+																			</CheckBoxField>
 																		</ChildItems>
 																	</UsualGroup>
-																	<UsualGroup name="ГруппаРазрешитьОнлайнБронирование" id="778">
-																		<Visible>false</Visible>
+																</ChildItems>
+															</UsualGroup>
+															<UsualGroup name="ГруппаВыборСегментНоменклатуры" id="782">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Группа выбор сегмент номенклатуры</v8:content>
+																	</v8:item>
+																	<v8:item>
+																		<v8:lang>en</v8:lang>
+																		<v8:content>Group selection segment nomenclature</v8:content>
+																	</v8:item>
+																</Title>
+																<Group>Horizontal</Group>
+																<HorizontalSpacing>Half</HorizontalSpacing>
+																<Behavior>Usual</Behavior>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="ГруппаВыборСегментНоменклатурыРасширеннаяПодсказка" id="783"/>
+																<ChildItems>
+																	<LabelDecoration name="Декорация4" id="945">
+																		<Width>13</Width>
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Услуги:</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="Декорация4КонтекстноеМеню" id="946"/>
+																		<ExtendedTooltip name="Декорация4РасширеннаяПодсказка" id="947"/>
+																	</LabelDecoration>
+																	<InputField name="СегментНоменклатуры" id="784">
 																		<Title>
 																			<v8:item>
 																				<v8:lang>ru</v8:lang>
-																				<v8:content>Группа разрешить доступ к системе</v8:content>
+																				<v8:content>Услуги</v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>en</v8:lang>
-																				<v8:content>Group allow access к system</v8:content>
+																				<v8:content>Services</v8:content>
 																			</v8:item>
 																		</Title>
-																		<ToolTip>
-																			<v8:item>
-																				<v8:lang>ru</v8:lang>
-																				<v8:content>Группа разрешить доступ к системе</v8:content>
-																			</v8:item>
-																			<v8:item>
-																				<v8:lang>en</v8:lang>
-																				<v8:content>Group allow access к system</v8:content>
-																			</v8:item>
-																		</ToolTip>
-																		<Behavior>Usual</Behavior>
-																		<Representation>None</Representation>
-																		<ShowTitle>false</ShowTitle>
-																		<ExtendedTooltip name="ГруппаРазрешитьОнлайнБронированиеРасширеннаяПодсказка" id="779"/>
-																		<ChildItems>
-																			<Button name="РазрешитьОнлайнБронирование" id="780">
-																				<Type>UsualButton</Type>
-																				<Width>3</Width>
-																				<MaxWidth>15</MaxWidth>
-																				<CommandName>0</CommandName>
-																				<TextColor>style:FormBackColor</TextColor>
-																				<BackColor>#4BCA81</BackColor>
-																				<Font ref="style:NormalTextFont" faceName="Courier New" height="14" bold="true" kind="StyleItem" scale="100"/>
-																				<Title>
-																					<v8:item>
-																						<v8:lang>ru</v8:lang>
-																						<v8:content>|</v8:content>
-																					</v8:item>
-																					<v8:item>
-																						<v8:lang>en</v8:lang>
-																						<v8:content>|</v8:content>
-																					</v8:item>
-																				</Title>
-																				<ShapeRepresentation>None</ShapeRepresentation>
-																				<ExtendedTooltip name="РазрешитьОнлайнБронированиеРасширеннаяПодсказка" id="781"/>
-																			</Button>
-																		</ChildItems>
-																	</UsualGroup>
-																	<CheckBoxField name="ОнлайнБронирование" id="1071">
 																		<TitleLocation>None</TitleLocation>
+																		<AutoMaxWidth>false</AutoMaxWidth>
+																		<MaxWidth>26</MaxWidth>
+																		<HorizontalStretch>true</HorizontalStretch>
+																		<InputHint>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Сегмент услуг</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>Services segment</v8:content>
+																			</v8:item>
+																		</InputHint>
+																		<ContextMenu name="СегментНоменклатурыКонтекстноеМеню" id="785"/>
+																		<ExtendedTooltip name="СегментНоменклатурыРасширеннаяПодсказка" id="786"/>
+																	</InputField>
+																	<LabelDecoration name="ДекорацияСегментНоменклатурыЕщеНажатие" id="787">
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Ещё</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>More</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ToolTip>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>A segment of services that a trainer can provide to clients when recording via the API and 1C.</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Сегмент услуг, которые тренер может предоставлять клиентам при записи через API и в системе 1C.</v8:content>
+																			</v8:item>
+																		</ToolTip>
+																		<ToolTipRepresentation>Button</ToolTipRepresentation>
+																		<Hyperlink>true</Hyperlink>
+																		<ContextMenu name="ДекорацияСегментНоменклатурыЕщеНажатиеКонтекстноеМеню" id="788"/>
+																		<ExtendedTooltip name="ДекорацияСегментНоменклатурыЕщеНажатиеРасширеннаяПодсказка" id="789"/>
+																	</LabelDecoration>
+																	<UsualGroup name="ТаблицаСегментНоменклатурыЕще" id="790">
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content> </v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content> </v8:content>
+																			</v8:item>
+																		</Title>
+																		<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+																		<HorizontalStretch>false</HorizontalStretch>
+																		<VerticalStretch>false</VerticalStretch>
+																		<Behavior>PopUp</Behavior>
+																		<Representation>None</Representation>
+																		<ExtendedTooltip name="ТаблицаСегментНоменклатурыЕщеРасширеннаяПодсказка" id="791"/>
+																		<ChildItems>
+																			<Table name="ТаблицаСегментНоменклатуры" id="792">
+																				<Representation>List</Representation>
+																				<ChangeRowSet>false</ChangeRowSet>
+																				<Width>60</Width>
+																				<Header>false</Header>
+																				<HorizontalLines>false</HorizontalLines>
+																				<VerticalLines>false</VerticalLines>
+																				<UseAlternationRowColor>true</UseAlternationRowColor>
+																				<AutoInsertNewRow>true</AutoInsertNewRow>
+																				<HorizontalStretch>false</HorizontalStretch>
+																				<VerticalStretch>false</VerticalStretch>
+																				<EnableStartDrag>true</EnableStartDrag>
+																				<EnableDrag>true</EnableDrag>
+																				<BorderColor>style:FormBackColor</BorderColor>
+																				<RowFilter xsi:nil="true"/>
+																				<ContextMenu name="ТаблицаСегментНоменклатурыКонтекстноеМеню" id="793"/>
+																				<AutoCommandBar name="ТаблицаСегментНоменклатурыКоманднаяПанель" id="794">
+																					<Autofill>false</Autofill>
+																				</AutoCommandBar>
+																				<ExtendedTooltip name="ТаблицаСегментНоменклатурыРасширеннаяПодсказка" id="795"/>
+																				<SearchStringAddition name="ТаблицаСегментНоменклатурыСтрокаПоиска" id="796">
+																					<AdditionSource>
+																						<Item>ТаблицаСегментНоменклатуры</Item>
+																						<Type>SearchStringRepresentation</Type>
+																					</AdditionSource>
+																					<ContextMenu name="ТаблицаСегментНоменклатурыСтрокаПоискаКонтекстноеМеню" id="797"/>
+																					<ExtendedTooltip name="ТаблицаСегментНоменклатурыСтрокаПоискаРасширеннаяПодсказка" id="798"/>
+																				</SearchStringAddition>
+																				<ViewStatusAddition name="ТаблицаСегментНоменклатурыСостояниеПросмотра" id="799">
+																					<AdditionSource>
+																						<Item>ТаблицаСегментНоменклатуры</Item>
+																						<Type>ViewStatusRepresentation</Type>
+																					</AdditionSource>
+																					<ContextMenu name="ТаблицаСегментНоменклатурыСостояниеПросмотраКонтекстноеМеню" id="800"/>
+																					<ExtendedTooltip name="ТаблицаСегментНоменклатурыСостояниеПросмотраРасширеннаяПодсказка" id="801"/>
+																				</ViewStatusAddition>
+																				<SearchControlAddition name="ТаблицаСегментНоменклатурыУправлениеПоиском" id="802">
+																					<AdditionSource>
+																						<Item>ТаблицаСегментНоменклатуры</Item>
+																						<Type>SearchControl</Type>
+																					</AdditionSource>
+																					<ContextMenu name="ТаблицаСегментНоменклатурыУправлениеПоискомКонтекстноеМеню" id="803"/>
+																					<ExtendedTooltip name="ТаблицаСегментНоменклатурыУправлениеПоискомРасширеннаяПодсказка" id="804"/>
+																				</SearchControlAddition>
+																				<ChildItems>
+																					<InputField name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиница" id="811">
+																						<ReadOnly>true</ReadOnly>
+																						<TitleBackColor>style:FormBackColor</TitleBackColor>
+																						<EditMode>EnterOnInput</EditMode>
+																						<ContextMenu name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиницаКонтекстноеМеню" id="812"/>
+																						<ExtendedTooltip name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиницаРасширеннаяПодсказка" id="813"/>
+																					</InputField>
+																					<InputField name="ТаблицаСегментНоменклатурыСегментНоменклатуры" id="814">
+																						<TitleBackColor>style:FormBackColor</TitleBackColor>
+																						<HorizontalAlign>Center</HorizontalAlign>
+																						<EditMode>EnterOnInput</EditMode>
+																						<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																						<ClearButton>true</ClearButton>
+																						<ContextMenu name="ТаблицаСегментНоменклатурыСегментНоменклатурыКонтекстноеМеню" id="815"/>
+																						<ExtendedTooltip name="ТаблицаСегментНоменклатурыСегментНоменклатурыРасширеннаяПодсказка" id="816"/>
+																					</InputField>
+																				</ChildItems>
+																			</Table>
+																		</ChildItems>
+																	</UsualGroup>
+																</ChildItems>
+															</UsualGroup>
+															<UsualGroup name="Группа1" id="948">
+																<HorizontalSpacing>Half</HorizontalSpacing>
+																<Behavior>Usual</Behavior>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="949"/>
+																<ChildItems>
+																	<LabelDecoration name="Декорация5" id="950">
+																		<Width>13</Width>
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Имя:</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="Декорация5КонтекстноеМеню" id="951"/>
+																		<ExtendedTooltip name="Декорация5РасширеннаяПодсказка" id="952"/>
+																	</LabelDecoration>
+																	<InputField name="ОнлайнБронированиеПредставление" id="755">
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Имя</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>Name</v8:content>
+																			</v8:item>
+																		</Title>
+																		<TitleLocation>None</TitleLocation>
+																		<ToolTipRepresentation>Button</ToolTipRepresentation>
+																		<AutoMaxWidth>false</AutoMaxWidth>
+																		<MaxWidth>26</MaxWidth>
+																		<ContextMenu name="ОнлайнБронированиеПредставлениеКонтекстноеМеню" id="756"/>
+																		<ExtendedTooltip name="ОнлайнБронированиеПредставлениеРасширеннаяПодсказка" id="757"/>
+																	</InputField>
+																</ChildItems>
+															</UsualGroup>
+															<UsualGroup name="ГруппаПорядокСортировки" id="1705">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Группа порядок сортировки</v8:content>
+																	</v8:item>
+																</Title>
+																<ToolTip>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Группа порядок сортировки</v8:content>
+																	</v8:item>
+																</ToolTip>
+																<Group>AlwaysHorizontal</Group>
+																<HorizontalSpacing>Half</HorizontalSpacing>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="ГруппаПорядокСортировкиРасширеннаяПодсказка" id="1706"/>
+																<ChildItems>
+																	<LabelDecoration name="Декорация8" id="1707">
+																		<Width>13</Width>
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Порядок сортировки:</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="Декорация8КонтекстноеМеню" id="1708"/>
+																		<ExtendedTooltip name="Декорация8РасширеннаяПодсказка" id="1709"/>
+																	</LabelDecoration>
+																	<InputField name="ПорядокСортировки" id="1710">
+																		<TitleLocation>None</TitleLocation>
+																		<MaxWidth>20</MaxWidth>
+																		<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																		<ContextMenu name="ПорядокСортировкиКонтекстноеМеню" id="1711"/>
+																		<ExtendedTooltip name="ПорядокСортировкиРасширеннаяПодсказка" id="1712"/>
+																	</InputField>
+																	<LabelDecoration name="ДекорацияПорядокСортировкиЕще" id="1714">
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Ещё</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>More</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ToolTip>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>Employee sort order. The higher the employee, the higher the employee in the list.</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Порядок сортировки сотрудника. Чем больше значение, тем выше сотрудник в списке</v8:content>
+																			</v8:item>
+																		</ToolTip>
+																		<ToolTipRepresentation>Button</ToolTipRepresentation>
+																		<Hyperlink>true</Hyperlink>
+																		<ContextMenu name="ДекорацияПорядокСортировкиЕщеКонтекстноеМеню" id="1715"/>
+																		<ExtendedTooltip name="ДекорацияПорядокСортировкиЕщеРасширеннаяПодсказка" id="1716"/>
+																	</LabelDecoration>
+																	<UsualGroup name="ТаблицаПорядокСортировкиЕще" id="1717">
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content> </v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content> </v8:content>
+																			</v8:item>
+																		</Title>
+																		<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+																		<ToolTip>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Таблица порядок сортировки еще</v8:content>
+																			</v8:item>
+																		</ToolTip>
+																		<HorizontalStretch>false</HorizontalStretch>
+																		<VerticalStretch>false</VerticalStretch>
+																		<Behavior>PopUp</Behavior>
+																		<Representation>None</Representation>
+																		<ExtendedTooltip name="ТаблицаПорядокСортировкиЕщеРасширеннаяПодсказка" id="1718"/>
+																		<ChildItems>
+																			<Table name="ТаблицаПорядокСортировки" id="1719">
+																				<Representation>List</Representation>
+																				<ChangeRowSet>false</ChangeRowSet>
+																				<Width>60</Width>
+																				<Header>false</Header>
+																				<HorizontalLines>false</HorizontalLines>
+																				<VerticalLines>false</VerticalLines>
+																				<UseAlternationRowColor>true</UseAlternationRowColor>
+																				<AutoInsertNewRow>true</AutoInsertNewRow>
+																				<HorizontalStretch>false</HorizontalStretch>
+																				<VerticalStretch>false</VerticalStretch>
+																				<EnableStartDrag>true</EnableStartDrag>
+																				<EnableDrag>true</EnableDrag>
+																				<BorderColor>style:FormBackColor</BorderColor>
+																				<RowFilter xsi:nil="true"/>
+																				<ContextMenu name="ТаблицаПорядокСортировкиКонтекстноеМеню" id="1720"/>
+																				<AutoCommandBar name="ТаблицаПорядокСортировкиКоманднаяПанель" id="1721">
+																					<Autofill>false</Autofill>
+																				</AutoCommandBar>
+																				<ExtendedTooltip name="ТаблицаПорядокСортировкиРасширеннаяПодсказка" id="1722"/>
+																				<SearchStringAddition name="ТаблицаПорядокСортировкиСтрокаПоиска" id="1723">
+																					<AdditionSource>
+																						<Item>ТаблицаПорядокСортировки</Item>
+																						<Type>SearchStringRepresentation</Type>
+																					</AdditionSource>
+																					<ContextMenu name="ТаблицаПорядокСортировкиСтрокаПоискаКонтекстноеМеню" id="1724"/>
+																					<ExtendedTooltip name="ТаблицаПорядокСортировкиСтрокаПоискаРасширеннаяПодсказка" id="1725"/>
+																				</SearchStringAddition>
+																				<ViewStatusAddition name="ТаблицаПорядокСортировкиСостояниеПросмотра" id="1726">
+																					<AdditionSource>
+																						<Item>ТаблицаПорядокСортировки</Item>
+																						<Type>ViewStatusRepresentation</Type>
+																					</AdditionSource>
+																					<ContextMenu name="ТаблицаПорядокСортировкиСостояниеПросмотраКонтекстноеМеню" id="1727"/>
+																					<ExtendedTooltip name="ТаблицаПорядокСортировкиСостояниеПросмотраРасширеннаяПодсказка" id="1728"/>
+																				</ViewStatusAddition>
+																				<SearchControlAddition name="ТаблицаПорядокСортировкиУправлениеПоиском" id="1729">
+																					<AdditionSource>
+																						<Item>ТаблицаПорядокСортировки</Item>
+																						<Type>SearchControl</Type>
+																					</AdditionSource>
+																					<ContextMenu name="ТаблицаПорядокСортировкиУправлениеПоискомКонтекстноеМеню" id="1730"/>
+																					<ExtendedTooltip name="ТаблицаПорядокСортировкиУправлениеПоискомРасширеннаяПодсказка" id="1731"/>
+																				</SearchControlAddition>
+																				<ChildItems>
+																					<InputField name="ТаблицаПорядокСортировкиСтруктурнаяЕдиница" id="1740">
+																						<EditMode>EnterOnInput</EditMode>
+																						<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																						<ContextMenu name="ТаблицаПорядокСортировкиСтруктурнаяЕдиницаКонтекстноеМеню" id="1741"/>
+																						<ExtendedTooltip name="ТаблицаПорядокСортировкиСтруктурнаяЕдиницаРасширеннаяПодсказка" id="1742"/>
+																					</InputField>
+																					<InputField name="ТаблицаПорядокСортировкиЗначение" id="1744">
+																						<EditMode>EnterOnInput</EditMode>
+																						<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+																						<ContextMenu name="ТаблицаПорядокСортировкиЗначениеКонтекстноеМеню" id="1745"/>
+																						<ExtendedTooltip name="ТаблицаПорядокСортировкиЗначениеРасширеннаяПодсказка" id="1746"/>
+																					</InputField>
+																				</ChildItems>
+																			</Table>
+																		</ChildItems>
+																	</UsualGroup>
+																</ChildItems>
+															</UsualGroup>
+															<UsualGroup name="ГруппаИнформациОТренере" id="846">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Группа информаци о тренере</v8:content>
+																	</v8:item>
+																	<v8:item>
+																		<v8:lang>en</v8:lang>
+																		<v8:content>Group Trainer Information</v8:content>
+																	</v8:item>
+																</Title>
+																<ToolTip>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Группа информаци о тренере</v8:content>
+																	</v8:item>
+																	<v8:item>
+																		<v8:lang>en</v8:lang>
+																		<v8:content>Group Trainer Information</v8:content>
+																	</v8:item>
+																</ToolTip>
+																<Group>AlwaysHorizontal</Group>
+																<HorizontalSpacing>Half</HorizontalSpacing>
+																<Behavior>Usual</Behavior>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="ГруппаИнформациОТренереРасширеннаяПодсказка" id="847"/>
+																<ChildItems>
+																	<LabelDecoration name="ДекорацияОТренере" id="855">
+																		<Width>13</Width>
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>О тренере:</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>ABOUT a trainer:</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="ДекорацияОТренереКонтекстноеМеню" id="856"/>
+																		<ExtendedTooltip name="ДекорацияОТренереРасширеннаяПодсказка" id="857"/>
+																	</LabelDecoration>
+																	<Button name="ИнформацияОТренере" id="853">
+																		<Type>UsualButton</Type>
+																		<Representation>Text</Representation>
+																		<Width>31</Width>
+																		<Height>1</Height>
 																		<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																		<CheckBoxType>Switcher</CheckBoxType>
-																		<ContextMenu name="ОнлайнБронированиеКонтекстноеМеню" id="1072"/>
-																		<ExtendedTooltip name="ОнлайнБронированиеРасширеннаяПодсказка" id="1073"/>
-																	</CheckBoxField>
-																</ChildItems>
-															</UsualGroup>
-														</ChildItems>
-													</UsualGroup>
-													<UsualGroup name="ГруппаВыборСегментНоменклатуры" id="782">
-														<Title>
-															<v8:item>
-																<v8:lang>ru</v8:lang>
-																<v8:content>Группа выбор сегмент номенклатуры</v8:content>
-															</v8:item>
-															<v8:item>
-																<v8:lang>en</v8:lang>
-																<v8:content>Group selection segment nomenclature</v8:content>
-															</v8:item>
-														</Title>
-														<Group>Horizontal</Group>
-														<HorizontalSpacing>Half</HorizontalSpacing>
-														<Behavior>Usual</Behavior>
-														<Representation>None</Representation>
-														<ShowTitle>false</ShowTitle>
-														<ExtendedTooltip name="ГруппаВыборСегментНоменклатурыРасширеннаяПодсказка" id="783"/>
-														<ChildItems>
-															<LabelDecoration name="Декорация4" id="945">
-																<Width>13</Width>
-																<Title formatted="false">
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Услуги:</v8:content>
-																	</v8:item>
-																</Title>
-																<ContextMenu name="Декорация4КонтекстноеМеню" id="946"/>
-																<ExtendedTooltip name="Декорация4РасширеннаяПодсказка" id="947"/>
-															</LabelDecoration>
-															<InputField name="СегментНоменклатуры" id="784">
-																<Title>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Услуги</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>Services</v8:content>
-																	</v8:item>
-																</Title>
-																<TitleLocation>None</TitleLocation>
-																<AutoMaxWidth>false</AutoMaxWidth>
-																<MaxWidth>26</MaxWidth>
-																<HorizontalStretch>true</HorizontalStretch>
-																<InputHint>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Сегмент услуг</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>Services segment</v8:content>
-																	</v8:item>
-																</InputHint>
-																<ContextMenu name="СегментНоменклатурыКонтекстноеМеню" id="785"/>
-																<ExtendedTooltip name="СегментНоменклатурыРасширеннаяПодсказка" id="786"/>
-															</InputField>
-															<LabelDecoration name="ДекорацияСегментНоменклатурыЕщеНажатие" id="787">
-																<Title formatted="false">
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Ещё</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>More</v8:content>
-																	</v8:item>
-																</Title>
-																<ToolTip>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>A segment of services that a trainer can provide to clients when recording via the API and 1C.</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Сегмент услуг, которые тренер может предоставлять клиентам при записи через API и в системе 1C.</v8:content>
-																	</v8:item>
-																</ToolTip>
-																<ToolTipRepresentation>Button</ToolTipRepresentation>
-																<Hyperlink>true</Hyperlink>
-																<ContextMenu name="ДекорацияСегментНоменклатурыЕщеНажатиеКонтекстноеМеню" id="788"/>
-																<ExtendedTooltip name="ДекорацияСегментНоменклатурыЕщеНажатиеРасширеннаяПодсказка" id="789"/>
-															</LabelDecoration>
-															<UsualGroup name="ТаблицаСегментНоменклатурыЕще" id="790">
-																<Title>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content> </v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content> </v8:content>
-																	</v8:item>
-																</Title>
-																<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
-																<HorizontalStretch>false</HorizontalStretch>
-																<VerticalStretch>false</VerticalStretch>
-																<Behavior>PopUp</Behavior>
-																<Representation>None</Representation>
-																<ExtendedTooltip name="ТаблицаСегментНоменклатурыЕщеРасширеннаяПодсказка" id="791"/>
-																<ChildItems>
-																	<Table name="ТаблицаСегментНоменклатуры" id="792">
-																		<Representation>List</Representation>
-																		<ChangeRowSet>false</ChangeRowSet>
-																		<Width>60</Width>
-																		<Header>false</Header>
-																		<HorizontalLines>false</HorizontalLines>
-																		<VerticalLines>false</VerticalLines>
-																		<UseAlternationRowColor>true</UseAlternationRowColor>
-																		<AutoInsertNewRow>true</AutoInsertNewRow>
-																		<HorizontalStretch>false</HorizontalStretch>
-																		<VerticalStretch>false</VerticalStretch>
-																		<EnableStartDrag>true</EnableStartDrag>
-																		<EnableDrag>true</EnableDrag>
+																		<CommandName>0</CommandName>
+																		<TextColor>#333333</TextColor>
 																		<BorderColor>style:FormBackColor</BorderColor>
-																		<RowFilter xsi:nil="true"/>
-																		<ContextMenu name="ТаблицаСегментНоменклатурыКонтекстноеМеню" id="793"/>
-																		<AutoCommandBar name="ТаблицаСегментНоменклатурыКоманднаяПанель" id="794">
-																			<Autofill>false</Autofill>
-																		</AutoCommandBar>
-																		<ExtendedTooltip name="ТаблицаСегментНоменклатурыРасширеннаяПодсказка" id="795"/>
-																		<SearchStringAddition name="ТаблицаСегментНоменклатурыСтрокаПоиска" id="796">
-																			<AdditionSource>
-																				<Item>ТаблицаСегментНоменклатуры</Item>
-																				<Type>SearchStringRepresentation</Type>
-																			</AdditionSource>
-																			<ContextMenu name="ТаблицаСегментНоменклатурыСтрокаПоискаКонтекстноеМеню" id="797"/>
-																			<ExtendedTooltip name="ТаблицаСегментНоменклатурыСтрокаПоискаРасширеннаяПодсказка" id="798"/>
-																		</SearchStringAddition>
-																		<ViewStatusAddition name="ТаблицаСегментНоменклатурыСостояниеПросмотра" id="799">
-																			<AdditionSource>
-																				<Item>ТаблицаСегментНоменклатуры</Item>
-																				<Type>ViewStatusRepresentation</Type>
-																			</AdditionSource>
-																			<ContextMenu name="ТаблицаСегментНоменклатурыСостояниеПросмотраКонтекстноеМеню" id="800"/>
-																			<ExtendedTooltip name="ТаблицаСегментНоменклатурыСостояниеПросмотраРасширеннаяПодсказка" id="801"/>
-																		</ViewStatusAddition>
-																		<SearchControlAddition name="ТаблицаСегментНоменклатурыУправлениеПоиском" id="802">
-																			<AdditionSource>
-																				<Item>ТаблицаСегментНоменклатуры</Item>
-																				<Type>SearchControl</Type>
-																			</AdditionSource>
-																			<ContextMenu name="ТаблицаСегментНоменклатурыУправлениеПоискомКонтекстноеМеню" id="803"/>
-																			<ExtendedTooltip name="ТаблицаСегментНоменклатурыУправлениеПоискомРасширеннаяПодсказка" id="804"/>
-																		</SearchControlAddition>
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Очень хороший отзывчивый тренер рада что я с ним работаю тут и там</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>Very nice responsive trainer I'm glad I work with him here and there</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ShapeRepresentation>None</ShapeRepresentation>
+																		<ExtendedTooltip name="ИнформацияОТренереРасширеннаяПодсказка" id="854"/>
+																	</Button>
+																	<UsualGroup name="ГруппаИнформацияОТренереВсплывающая" id="851">
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content> </v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content> </v8:content>
+																			</v8:item>
+																		</Title>
+																		<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+																		<ToolTip>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Группа информация о тренере всплывающая</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>Group information about the trainer popup</v8:content>
+																			</v8:item>
+																		</ToolTip>
+																		<Behavior>PopUp</Behavior>
+																		<Representation>None</Representation>
+																		<ExtendedTooltip name="ГруппаИнформацияОТренереВсплывающаяРасширеннаяПодсказка" id="852"/>
 																		<ChildItems>
-																			<InputField name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиница" id="811">
-																				<ReadOnly>true</ReadOnly>
-																				<TitleBackColor>style:FormBackColor</TitleBackColor>
-																				<EditMode>EnterOnInput</EditMode>
-																				<ContextMenu name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиницаКонтекстноеМеню" id="812"/>
-																				<ExtendedTooltip name="ТаблицаСегментНоменклатурыСтруктурнаяЕдиницаРасширеннаяПодсказка" id="813"/>
-																			</InputField>
-																			<InputField name="ТаблицаСегментНоменклатурыСегментНоменклатуры" id="814">
-																				<TitleBackColor>style:FormBackColor</TitleBackColor>
-																				<HorizontalAlign>Center</HorizontalAlign>
-																				<EditMode>EnterOnInput</EditMode>
-																				<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
-																				<ClearButton>true</ClearButton>
-																				<ContextMenu name="ТаблицаСегментНоменклатурыСегментНоменклатурыКонтекстноеМеню" id="815"/>
-																				<ExtendedTooltip name="ТаблицаСегментНоменклатурыСегментНоменклатурыРасширеннаяПодсказка" id="816"/>
+																			<InputField name="ОнлайнБронированиеОписание" id="848">
+																				<Title>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Заполните информацию о тренере</v8:content>
+																					</v8:item>
+																					<v8:item>
+																						<v8:lang>en</v8:lang>
+																						<v8:content>Fill in trainer's information</v8:content>
+																					</v8:item>
+																				</Title>
+																				<TitleLocation>Top</TitleLocation>
+																				<Width>40</Width>
+																				<Height>11</Height>
+																				<HorizontalStretch>false</HorizontalStretch>
+																				<MultiLine>true</MultiLine>
+																				<ContextMenu name="ОнлайнБронированиеОписаниеКонтекстноеМеню" id="849"/>
+																				<ExtendedTooltip name="ОнлайнБронированиеОписаниеРасширеннаяПодсказка" id="850"/>
 																			</InputField>
 																		</ChildItems>
-																	</Table>
+																	</UsualGroup>
 																</ChildItems>
 															</UsualGroup>
-														</ChildItems>
-													</UsualGroup>
-													<UsualGroup name="Группа1" id="948">
-														<HorizontalSpacing>Half</HorizontalSpacing>
-														<Behavior>Usual</Behavior>
-														<Representation>None</Representation>
-														<ShowTitle>false</ShowTitle>
-														<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="949"/>
-														<ChildItems>
-															<LabelDecoration name="Декорация5" id="950">
-																<Width>13</Width>
-																<Title formatted="false">
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Имя:</v8:content>
-																	</v8:item>
-																</Title>
-																<ContextMenu name="Декорация5КонтекстноеМеню" id="951"/>
-																<ExtendedTooltip name="Декорация5РасширеннаяПодсказка" id="952"/>
-															</LabelDecoration>
-															<InputField name="ОнлайнБронированиеПредставление" id="755">
+															<UsualGroup name="ГруппаБиографияТренера" id="858">
 																<Title>
 																	<v8:item>
 																		<v8:lang>ru</v8:lang>
-																		<v8:content>Имя</v8:content>
+																		<v8:content>Группа информаци о тренере</v8:content>
 																	</v8:item>
 																	<v8:item>
 																		<v8:lang>en</v8:lang>
-																		<v8:content>Name</v8:content>
-																	</v8:item>
-																</Title>
-																<TitleLocation>None</TitleLocation>
-																<ToolTipRepresentation>Button</ToolTipRepresentation>
-																<AutoMaxWidth>false</AutoMaxWidth>
-																<MaxWidth>26</MaxWidth>
-																<ContextMenu name="ОнлайнБронированиеПредставлениеКонтекстноеМеню" id="756"/>
-																<ExtendedTooltip name="ОнлайнБронированиеПредставлениеРасширеннаяПодсказка" id="757"/>
-															</InputField>
-														</ChildItems>
-													</UsualGroup>
-													<UsualGroup name="ГруппаПорядокСортировки" id="1705">
-														<Title>
-															<v8:item>
-																<v8:lang>ru</v8:lang>
-																<v8:content>Группа порядок сортировки</v8:content>
-															</v8:item>
-														</Title>
-														<ToolTip>
-															<v8:item>
-																<v8:lang>ru</v8:lang>
-																<v8:content>Группа порядок сортировки</v8:content>
-															</v8:item>
-														</ToolTip>
-														<Group>AlwaysHorizontal</Group>
-														<HorizontalSpacing>Half</HorizontalSpacing>
-														<Representation>None</Representation>
-														<ShowTitle>false</ShowTitle>
-														<ExtendedTooltip name="ГруппаПорядокСортировкиРасширеннаяПодсказка" id="1706"/>
-														<ChildItems>
-															<LabelDecoration name="Декорация8" id="1707">
-																<Width>13</Width>
-																<Title formatted="false">
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Порядок сортировки:</v8:content>
-																	</v8:item>
-																</Title>
-																<ContextMenu name="Декорация8КонтекстноеМеню" id="1708"/>
-																<ExtendedTooltip name="Декорация8РасширеннаяПодсказка" id="1709"/>
-															</LabelDecoration>
-															<InputField name="ПорядокСортировки" id="1710">
-																<TitleLocation>None</TitleLocation>
-																<MaxWidth>20</MaxWidth>
-																<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-																<ContextMenu name="ПорядокСортировкиКонтекстноеМеню" id="1711"/>
-																<ExtendedTooltip name="ПорядокСортировкиРасширеннаяПодсказка" id="1712"/>
-															</InputField>
-															<LabelDecoration name="ДекорацияПорядокСортировкиЕще" id="1714">
-																<Title formatted="false">
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Ещё</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>More</v8:content>
+																		<v8:content>Group Trainer Information</v8:content>
 																	</v8:item>
 																</Title>
 																<ToolTip>
 																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>Employee sort order. The higher the employee, the higher the employee in the list.</v8:content>
-																	</v8:item>
-																	<v8:item>
 																		<v8:lang>ru</v8:lang>
-																		<v8:content>Порядок сортировки сотрудника. Чем больше значение, тем выше сотрудник в списке</v8:content>
-																	</v8:item>
-																</ToolTip>
-																<ToolTipRepresentation>Button</ToolTipRepresentation>
-																<Hyperlink>true</Hyperlink>
-																<ContextMenu name="ДекорацияПорядокСортировкиЕщеКонтекстноеМеню" id="1715"/>
-																<ExtendedTooltip name="ДекорацияПорядокСортировкиЕщеРасширеннаяПодсказка" id="1716"/>
-															</LabelDecoration>
-															<UsualGroup name="ТаблицаПорядокСортировкиЕще" id="1717">
-																<Title>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content> </v8:content>
+																		<v8:content>Группа информаци о тренере</v8:content>
 																	</v8:item>
 																	<v8:item>
 																		<v8:lang>en</v8:lang>
-																		<v8:content> </v8:content>
-																	</v8:item>
-																</Title>
-																<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
-																<ToolTip>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Таблица порядок сортировки еще</v8:content>
+																		<v8:content>Group Trainer Information</v8:content>
 																	</v8:item>
 																</ToolTip>
-																<HorizontalStretch>false</HorizontalStretch>
-																<VerticalStretch>false</VerticalStretch>
-																<Behavior>PopUp</Behavior>
+																<Group>AlwaysHorizontal</Group>
+																<HorizontalSpacing>Half</HorizontalSpacing>
+																<Behavior>Usual</Behavior>
 																<Representation>None</Representation>
-																<ExtendedTooltip name="ТаблицаПорядокСортировкиЕщеРасширеннаяПодсказка" id="1718"/>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="ГруппаБиографияТренераРасширеннаяПодсказка" id="859"/>
 																<ChildItems>
-																	<Table name="ТаблицаПорядокСортировки" id="1719">
-																		<Representation>List</Representation>
-																		<ChangeRowSet>false</ChangeRowSet>
-																		<Width>60</Width>
-																		<Header>false</Header>
-																		<HorizontalLines>false</HorizontalLines>
-																		<VerticalLines>false</VerticalLines>
-																		<UseAlternationRowColor>true</UseAlternationRowColor>
-																		<AutoInsertNewRow>true</AutoInsertNewRow>
-																		<HorizontalStretch>false</HorizontalStretch>
-																		<VerticalStretch>false</VerticalStretch>
-																		<EnableStartDrag>true</EnableStartDrag>
-																		<EnableDrag>true</EnableDrag>
-																		<BorderColor>style:FormBackColor</BorderColor>
-																		<RowFilter xsi:nil="true"/>
-																		<ContextMenu name="ТаблицаПорядокСортировкиКонтекстноеМеню" id="1720"/>
-																		<AutoCommandBar name="ТаблицаПорядокСортировкиКоманднаяПанель" id="1721">
-																			<Autofill>false</Autofill>
-																		</AutoCommandBar>
-																		<ExtendedTooltip name="ТаблицаПорядокСортировкиРасширеннаяПодсказка" id="1722"/>
-																		<SearchStringAddition name="ТаблицаПорядокСортировкиСтрокаПоиска" id="1723">
-																			<AdditionSource>
-																				<Item>ТаблицаПорядокСортировки</Item>
-																				<Type>SearchStringRepresentation</Type>
-																			</AdditionSource>
-																			<ContextMenu name="ТаблицаПорядокСортировкиСтрокаПоискаКонтекстноеМеню" id="1724"/>
-																			<ExtendedTooltip name="ТаблицаПорядокСортировкиСтрокаПоискаРасширеннаяПодсказка" id="1725"/>
-																		</SearchStringAddition>
-																		<ViewStatusAddition name="ТаблицаПорядокСортировкиСостояниеПросмотра" id="1726">
-																			<AdditionSource>
-																				<Item>ТаблицаПорядокСортировки</Item>
-																				<Type>ViewStatusRepresentation</Type>
-																			</AdditionSource>
-																			<ContextMenu name="ТаблицаПорядокСортировкиСостояниеПросмотраКонтекстноеМеню" id="1727"/>
-																			<ExtendedTooltip name="ТаблицаПорядокСортировкиСостояниеПросмотраРасширеннаяПодсказка" id="1728"/>
-																		</ViewStatusAddition>
-																		<SearchControlAddition name="ТаблицаПорядокСортировкиУправлениеПоиском" id="1729">
-																			<AdditionSource>
-																				<Item>ТаблицаПорядокСортировки</Item>
-																				<Type>SearchControl</Type>
-																			</AdditionSource>
-																			<ContextMenu name="ТаблицаПорядокСортировкиУправлениеПоискомКонтекстноеМеню" id="1730"/>
-																			<ExtendedTooltip name="ТаблицаПорядокСортировкиУправлениеПоискомРасширеннаяПодсказка" id="1731"/>
-																		</SearchControlAddition>
+																	<LabelDecoration name="ДекорацияБиография" id="860">
+																		<Width>13</Width>
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Биография:</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>Biography:</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="ДекорацияБиографияКонтекстноеМеню" id="861"/>
+																		<ExtendedTooltip name="ДекорацияБиографияРасширеннаяПодсказка" id="862"/>
+																	</LabelDecoration>
+																	<Button name="БиографияТренера" id="867">
+																		<Type>UsualButton</Type>
+																		<Width>31</Width>
+																		<MaxWidth>12</MaxWidth>
+																		<Height>1</Height>
+																		<MaxHeight>2</MaxHeight>
+																		<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+																		<CommandName>0</CommandName>
+																		<TextColor>#333333</TextColor>
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Родился, пожил, а потм умер еще немного текста для наглядности</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>Born lived and then died a little text for clarity</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ShapeRepresentation>None</ShapeRepresentation>
+																		<ExtendedTooltip name="БиографияТренераРасширеннаяПодсказка" id="868"/>
+																	</Button>
+																	<UsualGroup name="ГруппаБиографияТренераВсплывающая" id="865">
+																		<Title>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content> </v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content> </v8:content>
+																			</v8:item>
+																		</Title>
+																		<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+																		<ToolTip>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Группа информация о тренере всплывающая</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>Group information about the trainer popup</v8:content>
+																			</v8:item>
+																		</ToolTip>
+																		<Behavior>PopUp</Behavior>
+																		<Representation>None</Representation>
+																		<ExtendedTooltip name="ГруппаБиографияТренераВсплывающаяРасширеннаяПодсказка" id="866"/>
 																		<ChildItems>
-																			<InputField name="ТаблицаПорядокСортировкиСтруктурнаяЕдиница" id="1740">
-																				<EditMode>EnterOnInput</EditMode>
-																				<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-																				<ContextMenu name="ТаблицаПорядокСортировкиСтруктурнаяЕдиницаКонтекстноеМеню" id="1741"/>
-																				<ExtendedTooltip name="ТаблицаПорядокСортировкиСтруктурнаяЕдиницаРасширеннаяПодсказка" id="1742"/>
-																			</InputField>
-																			<InputField name="ТаблицаПорядокСортировкиЗначение" id="1744">
-																				<EditMode>EnterOnInput</EditMode>
-																				<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-																				<ContextMenu name="ТаблицаПорядокСортировкиЗначениеКонтекстноеМеню" id="1745"/>
-																				<ExtendedTooltip name="ТаблицаПорядокСортировкиЗначениеРасширеннаяПодсказка" id="1746"/>
+																			<InputField name="Биография" id="840">
+																				<Title>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Заполните биографию тренера</v8:content>
+																					</v8:item>
+																					<v8:item>
+																						<v8:lang>en</v8:lang>
+																						<v8:content>Write trainer's biography</v8:content>
+																					</v8:item>
+																				</Title>
+																				<TitleLocation>Top</TitleLocation>
+																				<Width>40</Width>
+																				<Height>11</Height>
+																				<HorizontalStretch>false</HorizontalStretch>
+																				<MultiLine>true</MultiLine>
+																				<ContextMenu name="БиографияКонтекстноеМеню" id="841"/>
+																				<ExtendedTooltip name="БиографияРасширеннаяПодсказка" id="842"/>
 																			</InputField>
 																		</ChildItems>
-																	</Table>
+																	</UsualGroup>
 																</ChildItems>
 															</UsualGroup>
-														</ChildItems>
-													</UsualGroup>
-													<UsualGroup name="ГруппаИнформациОТренере" id="846">
-														<Title>
-															<v8:item>
-																<v8:lang>ru</v8:lang>
-																<v8:content>Группа информаци о тренере</v8:content>
-															</v8:item>
-															<v8:item>
-																<v8:lang>en</v8:lang>
-																<v8:content>Group Trainer Information</v8:content>
-															</v8:item>
-														</Title>
-														<ToolTip>
-															<v8:item>
-																<v8:lang>ru</v8:lang>
-																<v8:content>Группа информаци о тренере</v8:content>
-															</v8:item>
-															<v8:item>
-																<v8:lang>en</v8:lang>
-																<v8:content>Group Trainer Information</v8:content>
-															</v8:item>
-														</ToolTip>
-														<Group>AlwaysHorizontal</Group>
-														<HorizontalSpacing>Half</HorizontalSpacing>
-														<Behavior>Usual</Behavior>
-														<Representation>None</Representation>
-														<ShowTitle>false</ShowTitle>
-														<ExtendedTooltip name="ГруппаИнформациОТренереРасширеннаяПодсказка" id="847"/>
-														<ChildItems>
-															<LabelDecoration name="ДекорацияОТренере" id="855">
-																<Width>13</Width>
-																<Title formatted="false">
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>О тренере:</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>ABOUT a trainer:</v8:content>
-																	</v8:item>
-																</Title>
-																<ContextMenu name="ДекорацияОТренереКонтекстноеМеню" id="856"/>
-																<ExtendedTooltip name="ДекорацияОТренереРасширеннаяПодсказка" id="857"/>
-															</LabelDecoration>
-															<Button name="ИнформацияОТренере" id="853">
-																<Type>UsualButton</Type>
-																<Representation>Text</Representation>
-																<Width>31</Width>
-																<Height>1</Height>
-																<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																<CommandName>0</CommandName>
-																<TextColor>#333333</TextColor>
-																<BorderColor>style:FormBackColor</BorderColor>
-																<Title>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Очень хороший отзывчивый тренер рада что я с ним работаю тут и там</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>Very nice responsive trainer I'm glad I work with him here and there</v8:content>
-																	</v8:item>
-																</Title>
-																<ShapeRepresentation>None</ShapeRepresentation>
-																<ExtendedTooltip name="ИнформацияОТренереРасширеннаяПодсказка" id="854"/>
-															</Button>
-															<UsualGroup name="ГруппаИнформацияОТренереВсплывающая" id="851">
-																<Title>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content> </v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content> </v8:content>
-																	</v8:item>
-																</Title>
-																<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+															<UsualGroup name="ГруппаРегалииТренера" id="869">
 																<ToolTip>
 																	<v8:item>
 																		<v8:lang>ru</v8:lang>
-																		<v8:content>Группа информация о тренере всплывающая</v8:content>
+																		<v8:content>Группа информаци о тренере</v8:content>
 																	</v8:item>
 																	<v8:item>
 																		<v8:lang>en</v8:lang>
-																		<v8:content>Group information about the trainer popup</v8:content>
+																		<v8:content>Group Trainer Information</v8:content>
 																	</v8:item>
 																</ToolTip>
-																<Behavior>PopUp</Behavior>
+																<Group>AlwaysHorizontal</Group>
+																<HorizontalSpacing>Half</HorizontalSpacing>
+																<Behavior>Usual</Behavior>
 																<Representation>None</Representation>
-																<ExtendedTooltip name="ГруппаИнформацияОТренереВсплывающаяРасширеннаяПодсказка" id="852"/>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="ГруппаРегалииТренераРасширеннаяПодсказка" id="870"/>
 																<ChildItems>
-																	<InputField name="ОнлайнБронированиеОписание" id="848">
-																		<Title>
+																	<LabelDecoration name="ДекорацияРегалии" id="871">
+																		<Width>13</Width>
+																		<Title formatted="false">
 																			<v8:item>
 																				<v8:lang>ru</v8:lang>
-																				<v8:content>Заполните информацию о тренере</v8:content>
+																				<v8:content>Регалии:</v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>en</v8:lang>
-																				<v8:content>Fill in trainer's information</v8:content>
+																				<v8:content>Regalia:</v8:content>
 																			</v8:item>
 																		</Title>
-																		<TitleLocation>Top</TitleLocation>
-																		<Width>40</Width>
-																		<Height>11</Height>
-																		<HorizontalStretch>false</HorizontalStretch>
-																		<MultiLine>true</MultiLine>
-																		<ContextMenu name="ОнлайнБронированиеОписаниеКонтекстноеМеню" id="849"/>
-																		<ExtendedTooltip name="ОнлайнБронированиеОписаниеРасширеннаяПодсказка" id="850"/>
-																	</InputField>
-																</ChildItems>
-															</UsualGroup>
-														</ChildItems>
-													</UsualGroup>
-													<UsualGroup name="ГруппаБиографияТренера" id="858">
-														<Title>
-															<v8:item>
-																<v8:lang>ru</v8:lang>
-																<v8:content>Группа информаци о тренере</v8:content>
-															</v8:item>
-															<v8:item>
-																<v8:lang>en</v8:lang>
-																<v8:content>Group Trainer Information</v8:content>
-															</v8:item>
-														</Title>
-														<ToolTip>
-															<v8:item>
-																<v8:lang>ru</v8:lang>
-																<v8:content>Группа информаци о тренере</v8:content>
-															</v8:item>
-															<v8:item>
-																<v8:lang>en</v8:lang>
-																<v8:content>Group Trainer Information</v8:content>
-															</v8:item>
-														</ToolTip>
-														<Group>AlwaysHorizontal</Group>
-														<HorizontalSpacing>Half</HorizontalSpacing>
-														<Behavior>Usual</Behavior>
-														<Representation>None</Representation>
-														<ShowTitle>false</ShowTitle>
-														<ExtendedTooltip name="ГруппаБиографияТренераРасширеннаяПодсказка" id="859"/>
-														<ChildItems>
-															<LabelDecoration name="ДекорацияБиография" id="860">
-																<Width>13</Width>
-																<Title formatted="false">
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Биография:</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>Biography:</v8:content>
-																	</v8:item>
-																</Title>
-																<ContextMenu name="ДекорацияБиографияКонтекстноеМеню" id="861"/>
-																<ExtendedTooltip name="ДекорацияБиографияРасширеннаяПодсказка" id="862"/>
-															</LabelDecoration>
-															<Button name="БиографияТренера" id="867">
-																<Type>UsualButton</Type>
-																<Width>31</Width>
-																<MaxWidth>12</MaxWidth>
-																<Height>1</Height>
-																<MaxHeight>2</MaxHeight>
-																<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																<CommandName>0</CommandName>
-																<TextColor>#333333</TextColor>
-																<Title>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Родился, пожил, а потм умер еще немного текста для наглядности</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>Born lived and then died a little text for clarity</v8:content>
-																	</v8:item>
-																</Title>
-																<ShapeRepresentation>None</ShapeRepresentation>
-																<ExtendedTooltip name="БиографияТренераРасширеннаяПодсказка" id="868"/>
-															</Button>
-															<UsualGroup name="ГруппаБиографияТренераВсплывающая" id="865">
-																<Title>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content> </v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content> </v8:content>
-																	</v8:item>
-																</Title>
-																<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
-																<ToolTip>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Группа информация о тренере всплывающая</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>Group information about the trainer popup</v8:content>
-																	</v8:item>
-																</ToolTip>
-																<Behavior>PopUp</Behavior>
-																<Representation>None</Representation>
-																<ExtendedTooltip name="ГруппаБиографияТренераВсплывающаяРасширеннаяПодсказка" id="866"/>
-																<ChildItems>
-																	<InputField name="Биография" id="840">
+																		<ContextMenu name="ДекорацияРегалииКонтекстноеМеню" id="872"/>
+																		<ExtendedTooltip name="ДекорацияРегалииРасширеннаяПодсказка" id="873"/>
+																	</LabelDecoration>
+																	<Button name="РегалииТренера" id="874">
+																		<Type>UsualButton</Type>
+																		<Width>31</Width>
+																		<MaxWidth>12</MaxWidth>
+																		<Height>1</Height>
+																		<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+																		<CommandName>0</CommandName>
+																		<TextColor>#333333</TextColor>
 																		<Title>
 																			<v8:item>
 																				<v8:lang>ru</v8:lang>
-																				<v8:content>Заполните биографию тренера</v8:content>
+																				<v8:content>Заслужил дясять тысяч четыресто двацать пять наград и возможно больше</v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>en</v8:lang>
-																				<v8:content>Write trainer's biography</v8:content>
+																				<v8:content>Has earned ten thousand four hundred twenty five awards and probably more        </v8:content>
 																			</v8:item>
 																		</Title>
-																		<TitleLocation>Top</TitleLocation>
-																		<Width>40</Width>
-																		<Height>11</Height>
-																		<HorizontalStretch>false</HorizontalStretch>
-																		<MultiLine>true</MultiLine>
-																		<ContextMenu name="БиографияКонтекстноеМеню" id="841"/>
-																		<ExtendedTooltip name="БиографияРасширеннаяПодсказка" id="842"/>
-																	</InputField>
-																</ChildItems>
-															</UsualGroup>
-														</ChildItems>
-													</UsualGroup>
-													<UsualGroup name="ГруппаРегалииТренера" id="869">
-														<ToolTip>
-															<v8:item>
-																<v8:lang>ru</v8:lang>
-																<v8:content>Группа информаци о тренере</v8:content>
-															</v8:item>
-															<v8:item>
-																<v8:lang>en</v8:lang>
-																<v8:content>Group Trainer Information</v8:content>
-															</v8:item>
-														</ToolTip>
-														<Group>AlwaysHorizontal</Group>
-														<HorizontalSpacing>Half</HorizontalSpacing>
-														<Behavior>Usual</Behavior>
-														<Representation>None</Representation>
-														<ShowTitle>false</ShowTitle>
-														<ExtendedTooltip name="ГруппаРегалииТренераРасширеннаяПодсказка" id="870"/>
-														<ChildItems>
-															<LabelDecoration name="ДекорацияРегалии" id="871">
-																<Width>13</Width>
-																<Title formatted="false">
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Регалии:</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>Regalia:</v8:content>
-																	</v8:item>
-																</Title>
-																<ContextMenu name="ДекорацияРегалииКонтекстноеМеню" id="872"/>
-																<ExtendedTooltip name="ДекорацияРегалииРасширеннаяПодсказка" id="873"/>
-															</LabelDecoration>
-															<Button name="РегалииТренера" id="874">
-																<Type>UsualButton</Type>
-																<Width>31</Width>
-																<MaxWidth>12</MaxWidth>
-																<Height>1</Height>
-																<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																<CommandName>0</CommandName>
-																<TextColor>#333333</TextColor>
-																<Title>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Заслужил дясять тысяч четыресто двацать пять наград и возможно больше</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>Has earned ten thousand four hundred twenty five awards and probably more        </v8:content>
-																	</v8:item>
-																</Title>
-																<ShapeRepresentation>None</ShapeRepresentation>
-																<ExtendedTooltip name="РегалииТренераРасширеннаяПодсказка" id="875"/>
-															</Button>
-															<UsualGroup name="ГруппаРегалииТренераВсплывающая" id="876">
-																<Title>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content> </v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content> </v8:content>
-																	</v8:item>
-																</Title>
-																<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
-																<ToolTip>
-																	<v8:item>
-																		<v8:lang>ru</v8:lang>
-																		<v8:content>Группа информация о тренере всплывающая</v8:content>
-																	</v8:item>
-																	<v8:item>
-																		<v8:lang>en</v8:lang>
-																		<v8:content>Group information about the trainer popup</v8:content>
-																	</v8:item>
-																</ToolTip>
-																<Behavior>PopUp</Behavior>
-																<Representation>None</Representation>
-																<ExtendedTooltip name="ГруппаРегалииТренераВсплывающаяРасширеннаяПодсказка" id="877"/>
-																<ChildItems>
-																	<InputField name="Регалии" id="878">
+																		<ShapeRepresentation>None</ShapeRepresentation>
+																		<ExtendedTooltip name="РегалииТренераРасширеннаяПодсказка" id="875"/>
+																	</Button>
+																	<UsualGroup name="ГруппаРегалииТренераВсплывающая" id="876">
 																		<Title>
 																			<v8:item>
 																				<v8:lang>ru</v8:lang>
-																				<v8:content>Заполните заслуги тренера</v8:content>
+																				<v8:content> </v8:content>
 																			</v8:item>
 																			<v8:item>
 																				<v8:lang>en</v8:lang>
-																				<v8:content>Fill in trainer's merits</v8:content>
+																				<v8:content> </v8:content>
 																			</v8:item>
 																		</Title>
-																		<TitleLocation>Top</TitleLocation>
-																		<Width>40</Width>
-																		<Height>11</Height>
-																		<HorizontalStretch>false</HorizontalStretch>
-																		<MultiLine>true</MultiLine>
-																		<ContextMenu name="РегалииКонтекстноеМеню" id="879"/>
-																		<ExtendedTooltip name="РегалииРасширеннаяПодсказка" id="880"/>
-																	</InputField>
+																		<TitleFont ref="style:NormalTextFont" height="1" kind="StyleItem"/>
+																		<ToolTip>
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Группа информация о тренере всплывающая</v8:content>
+																			</v8:item>
+																			<v8:item>
+																				<v8:lang>en</v8:lang>
+																				<v8:content>Group information about the trainer popup</v8:content>
+																			</v8:item>
+																		</ToolTip>
+																		<Behavior>PopUp</Behavior>
+																		<Representation>None</Representation>
+																		<ExtendedTooltip name="ГруппаРегалииТренераВсплывающаяРасширеннаяПодсказка" id="877"/>
+																		<ChildItems>
+																			<InputField name="Регалии" id="878">
+																				<Title>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Заполните заслуги тренера</v8:content>
+																					</v8:item>
+																					<v8:item>
+																						<v8:lang>en</v8:lang>
+																						<v8:content>Fill in trainer's merits</v8:content>
+																					</v8:item>
+																				</Title>
+																				<TitleLocation>Top</TitleLocation>
+																				<Width>40</Width>
+																				<Height>11</Height>
+																				<HorizontalStretch>false</HorizontalStretch>
+																				<MultiLine>true</MultiLine>
+																				<ContextMenu name="РегалииКонтекстноеМеню" id="879"/>
+																				<ExtendedTooltip name="РегалииРасширеннаяПодсказка" id="880"/>
+																			</InputField>
+																		</ChildItems>
+																	</UsualGroup>
 																</ChildItems>
 															</UsualGroup>
 														</ChildItems>

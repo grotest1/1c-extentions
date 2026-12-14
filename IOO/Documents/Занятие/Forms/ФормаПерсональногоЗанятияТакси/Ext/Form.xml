@@ -145,6 +145,51 @@
 								</LabelField>
 							</ChildItems>
 						</UsualGroup>
+						<UsualGroup name="Предупреждение" id="545">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Предупреждение</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Предупреждение</v8:content>
+								</v8:item>
+							</ToolTip>
+							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<Group>AlwaysHorizontal</Group>
+							<HorizontalAlign>Center</HorizontalAlign>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ПредупреждениеРасширеннаяПодсказка" id="546"/>
+							<ChildItems>
+								<PictureDecoration name="ПредупреждениеКартинка" id="547">
+									<Width>4</Width>
+									<Height>2</Height>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Предупреждение картинка</v8:content>
+										</v8:item>
+									</Title>
+									<GroupVerticalAlign>Center</GroupVerticalAlign>
+									<ContextMenu name="ПредупреждениеКартинкаКонтекстноеМеню" id="548"/>
+									<ExtendedTooltip name="ПредупреждениеКартинкаРасширеннаяПодсказка" id="549"/>
+								</PictureDecoration>
+								<LabelDecoration name="ПредупреждениеТекст" id="550">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Для выбранной услуги необходимо наличие основание оплаты для записи на занятие!</v8:content>
+										</v8:item>
+									</Title>
+									<GroupVerticalAlign>Center</GroupVerticalAlign>
+									<ContextMenu name="ПредупреждениеТекстКонтекстноеМеню" id="551"/>
+									<ExtendedTooltip name="ПредупреждениеТекстРасширеннаяПодсказка" id="552"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
 					</ChildItems>
 				</UsualGroup>
 				<UsualGroup name="ГруппаПанелей" id="129">
@@ -3017,6 +3062,51 @@
 										<ContextMenu name="ПричинаОтменыКонтекстноеМеню" id="95"/>
 										<ExtendedTooltip name="ПричинаОтменыРасширеннаяПодсказка" id="96"/>
 									</LabelField>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="Предупреждение" id="545">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Предупреждение</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Предупреждение</v8:content>
+									</v8:item>
+								</ToolTip>
+								<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+								<Group>AlwaysHorizontal</Group>
+								<HorizontalAlign>Center</HorizontalAlign>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ПредупреждениеРасширеннаяПодсказка" id="546"/>
+								<ChildItems>
+									<PictureDecoration name="ПредупреждениеКартинка" id="547">
+										<Width>4</Width>
+										<Height>2</Height>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Предупреждение картинка</v8:content>
+											</v8:item>
+										</Title>
+										<GroupVerticalAlign>Center</GroupVerticalAlign>
+										<ContextMenu name="ПредупреждениеКартинкаКонтекстноеМеню" id="548"/>
+										<ExtendedTooltip name="ПредупреждениеКартинкаРасширеннаяПодсказка" id="549"/>
+									</PictureDecoration>
+									<LabelDecoration name="ПредупреждениеТекст" id="550">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Для выбранной услуги необходимо наличие основание оплаты для записи на занятие!</v8:content>
+											</v8:item>
+										</Title>
+										<GroupVerticalAlign>Center</GroupVerticalAlign>
+										<ContextMenu name="ПредупреждениеТекстКонтекстноеМеню" id="551"/>
+										<ExtendedTooltip name="ПредупреждениеТекстРасширеннаяПодсказка" id="552"/>
+									</LabelDecoration>
 								</ChildItems>
 							</UsualGroup>
 						</ChildItems>
