@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="6292a47f-d6f1-4e2f-a91b-d1a1b735ed7a">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ВидыЛицевыхСчетов" category="Object">
+				<xr:TypeId>e3a61dc4-7e39-4c92-b99b-daf08ad23d9a</xr:TypeId>
+				<xr:ValueId>fe4aeeac-f824-49a3-a827-531950461334</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ВидыЛицевыхСчетов" category="Ref">
+				<xr:TypeId>03a7949f-b244-456b-96dc-f126afc395bd</xr:TypeId>
+				<xr:ValueId>9e4bd3c4-edbb-4a2b-a402-617ef04e1df7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ВидыЛицевыхСчетов" category="Selection">
+				<xr:TypeId>b00c93f0-0f0c-4bbd-ab6e-d8684bfd17bf</xr:TypeId>
+				<xr:ValueId>7a6d4e43-69f5-45b5-a185-aa736764be00</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ВидыЛицевыхСчетов" category="List">
+				<xr:TypeId>4d681853-18f0-40fb-9bd3-1086ae532b77</xr:TypeId>
+				<xr:ValueId>b94bcb17-ec45-4b84-9e6c-1b5ec41d7fe3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ВидыЛицевыхСчетов" category="Manager">
+				<xr:TypeId>ded4c960-45af-4f95-9148-57aba3ee9b11</xr:TypeId>
+				<xr:ValueId>d05fb9c7-0a66-4d0e-9da3-656ced3da732</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыЛицевыхСчетов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>816dbc15-8ea2-4c4f-9bb9-09a1c9e51ea4</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="1579d037-4093-426b-bcf7-bf328a97cc80">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ВидыНачисленийИУдержаний" category="Object">
+				<xr:TypeId>ef4c260b-c51b-4181-8d00-796bfe689b80</xr:TypeId>
+				<xr:ValueId>fb177a20-a78f-4b8d-b74f-e3221b7e03cd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ВидыНачисленийИУдержаний" category="Ref">
+				<xr:TypeId>2bf2f648-7b90-4229-b872-eb4468cc1248</xr:TypeId>
+				<xr:ValueId>4fb5865f-a3e6-4833-842a-ecf98ac2f7d0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ВидыНачисленийИУдержаний" category="Selection">
+				<xr:TypeId>9d46dc7e-917e-4565-8574-e389d6845520</xr:TypeId>
+				<xr:ValueId>a1d43030-b012-4067-94c2-ba99c2dd00d6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ВидыНачисленийИУдержаний" category="List">
+				<xr:TypeId>5e719f24-9b5e-4554-990d-6129d0ab499e</xr:TypeId>
+				<xr:ValueId>2d717dce-d4f5-4ab2-9489-35e16b6ce8b3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ВидыНачисленийИУдержаний" category="Manager">
+				<xr:TypeId>ceb7a30b-7086-4937-b170-d47bdcbc83a9</xr:TypeId>
+				<xr:ValueId>329b5422-7277-4c80-9e58-2871d31a777e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыНачисленийИУдержаний</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6a44197f-3fb0-48c1-84c7-3704fb4e5e3c</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="a09a57cf-6300-4979-aca5-04891f84c045">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТипНачисленияУдержания</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>392674ec-4124-4d88-bd73-4a2c4f3a23e6</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ТипыНачисленийУдержаний</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="a7c4f1c6-2583-4994-a58a-4908b4919739">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОтПродаж</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f19f8e9b-36ae-41cb-88ca-69a16c9df785</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ВариантыЗначенийПоВидамНачисленийУдержаний</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="0a89f3f4-aaae-4f10-9c56-8185db2e3905">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТипТарифа</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4e98ae90-54fa-426d-9cf8-0054b3842f78</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ВариантыЗначенийПоВидамНачисленийУдержаний</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

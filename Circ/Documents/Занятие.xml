@@ -1,0 +1,174 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="3816ca91-54d8-442d-a133-166d6fe5b1e0">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.Занятие" category="Object">
+				<xr:TypeId>d7bb8fe7-eee2-498e-9121-9e445c2caa1e</xr:TypeId>
+				<xr:ValueId>d71f8e1d-83c7-4162-8807-509429bd947d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.Занятие" category="Ref">
+				<xr:TypeId>56d7c25b-ea3d-44dd-ab93-6fa02f31c6a6</xr:TypeId>
+				<xr:ValueId>44e1c862-3e47-41ac-97bd-0fcef8380f4f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.Занятие" category="Selection">
+				<xr:TypeId>2ead4af4-3e1f-4247-a24b-c39d7c8f95e9</xr:TypeId>
+				<xr:ValueId>d819c7b4-38dd-4a9b-a422-35d3609e3732</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.Занятие" category="List">
+				<xr:TypeId>172c5ec0-2dfd-4582-b011-e5ffd6170c24</xr:TypeId>
+				<xr:ValueId>5c11891f-9588-4436-b00f-1cd34428ffa2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.Занятие" category="Manager">
+				<xr:TypeId>7b7bc391-df48-42e2-accd-05d49ed38071</xr:TypeId>
+				<xr:ValueId>9274f52e-d783-4f27-af6c-f28ecfe45c41</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Занятие</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>42b08c8b-e567-469a-a359-ab625d37ac7b</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="690a0809-dbf6-40a2-a682-1ebc8c2c5814">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СоДоступ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>50d6497f-0be0-44de-b80a-aae88eaefe95</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="ab665936-bd8c-412c-8d06-995a66433509">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТипЗанятия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a14f189c-bf86-4d9a-9de2-880011d91fc9</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ТипыЗанятий</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="afc587e0-0d51-426d-b541-0facbcd4cc29">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Номенклатура</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e5b2f912-8761-4863-9603-98361ac0e7ae</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="562899d4-b52a-499d-ba63-1733e75e8c03">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сотрудник</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0dca8173-7f78-4153-8756-e9887a27cb0d</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d727f9b6-6c7c-4705-aad1-ab1079dc0c2a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтатусЗанятия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>69b6345f-f36d-450e-9807-8c9d571b4fae</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.СтатусыЗанятия</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="a6b4b77a-487c-49fd-a8a5-c52b3e829021">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтруктурнаяЕдиница</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e31a6746-7e4c-4758-b26e-e4d426be2fe2</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтруктурныеЕдиницы</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="1be309aa-b325-4923-b5d9-1a6c81b78b74">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СуммаДокумента</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6f0d9867-2d0d-4b83-abb8-a408cd4512ee</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="93d93f5e-7dae-40bd-8472-567d1c5eb1f2">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.Занятие.СоставЗанятия" category="TabularSection">
+						<xr:TypeId>f3f5a28b-106a-4d63-b62b-d270b19ae996</xr:TypeId>
+						<xr:ValueId>0300ee00-5b3d-44e0-a020-c0648e4c4003</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.Занятие.СоставЗанятия" category="TabularSectionRow">
+						<xr:TypeId>641c741d-58e0-4d2c-9a7a-a3373ba8d8f8</xr:TypeId>
+						<xr:ValueId>918147d8-b8e7-466a-989f-7e5a5f3e07b5</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СоставЗанятия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>19bc9ffa-e904-4ed8-af82-b8fc506e3ea2</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="cb06db90-9a6f-4a2d-b64e-ed923801edcd">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>СтатусПрибытия</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>e28ad484-d0cb-445f-8718-bd2da7c2fe18</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>1</v8:Digits>
+									<v8:FractionDigits>0</v8:FractionDigits>
+									<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="899de0c1-c85c-4923-a0a9-4484e0e39c15">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОснованиеОплаты</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>7423450e-b01f-4009-9bc1-794c38118e14</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

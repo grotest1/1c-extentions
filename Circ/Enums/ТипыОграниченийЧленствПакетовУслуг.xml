@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="fcc54892-ca5e-4b8c-96e6-766249ed6c63">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыОграниченийЧленствПакетовУслуг" category="Ref">
+				<xr:TypeId>9e352d26-b52c-4a6d-bd6c-aa566d93b281</xr:TypeId>
+				<xr:ValueId>b81d6bb9-c558-48e0-88d4-82e95a7c8088</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыОграниченийЧленствПакетовУслуг" category="Manager">
+				<xr:TypeId>7fe7bd9b-41c1-4e38-b046-b8a374533771</xr:TypeId>
+				<xr:ValueId>6f4ee99e-0185-4b8f-9231-11b839462a40</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыОграниченийЧленствПакетовУслуг" category="List">
+				<xr:TypeId>e26892dc-957b-4d2b-9e12-1b2b94a2de0f</xr:TypeId>
+				<xr:ValueId>cc486cee-6c12-4125-b54b-b0cd428511d8</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыОграниченийЧленствПакетовУслуг</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ff88a2ff-c441-4b97-8b15-f83969bc4292</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="a03f877d-a88b-4898-8fcc-5fed4ba3e248">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>АктивироватьПриПосещении</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>dd8c1f3a-7e63-46b2-b321-97c7145248bf</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bdd2721b-f428-4600-b08d-c4751fd51df8">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СрокДействуетДо</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ba323a5b-61c5-4688-86e3-70c4905656e6</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b1ad7695-ae58-4e59-bb4a-96beec8f96e2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СрокНеОграничен</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>941c43f9-c2c4-442a-9497-27f700fbe184</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="29fe3709-346c-4024-91ed-43ac5037922b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СрокОграниченПериодом</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>47bfff96-2d94-46d1-b989-b5b394181f7e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

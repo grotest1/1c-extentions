@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="e4b163bb-0cb2-4d8f-80c2-2b08bfad9038">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыПродленияЧленстваПакетаУслуг" category="Ref">
+				<xr:TypeId>8ef88acf-0c4a-4a0c-af4d-feaf7eaf2537</xr:TypeId>
+				<xr:ValueId>22737769-92cd-4b1d-851f-2672e0af7b44</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыПродленияЧленстваПакетаУслуг" category="Manager">
+				<xr:TypeId>fa93c61e-94b3-4f6c-b14a-a30a5f419eda</xr:TypeId>
+				<xr:ValueId>b62f08f4-e327-4e2d-9bf4-f305a06dcf36</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыПродленияЧленстваПакетаУслуг" category="List">
+				<xr:TypeId>7732ca78-b496-44b8-8aec-32914571bbc7</xr:TypeId>
+				<xr:ValueId>c7bc2fe3-e256-4999-a107-e98edfe9b65f</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыПродленияЧленстваПакетаУслуг</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>83434ba7-a262-49e7-b801-deb78567134e</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="6d68f221-952c-4b6d-847b-5091abde179c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Новое</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>541f31b0-f86f-4475-a505-8b6cc78d2276</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0596e5c7-844a-4728-b01c-90d00bbcbac3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Продление</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>be920fae-3496-48fd-acb3-7c6e5e2816f2</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7863f253-2343-453d-b0d2-08cbfcb119d5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Возобновление</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0885c4d9-8826-41c9-8d8b-5e6aa8dd088b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="5957e791-7348-4236-b77f-3b5d91e26a1c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Переоформление</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e5aa461d-c12e-4d46-965d-4ed0ad0e1957</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

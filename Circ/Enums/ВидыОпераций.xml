@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="a81357aa-d218-4f0b-9ea4-b36e0a907cd2">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыОпераций" category="Ref">
+				<xr:TypeId>793e1f9a-fa32-4709-8bd1-72270bc14338</xr:TypeId>
+				<xr:ValueId>884da68e-f6c6-4529-b3ff-08f10faa0e57</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыОпераций" category="Manager">
+				<xr:TypeId>2606ffe8-aa50-423c-ad5f-341c2a120ee8</xr:TypeId>
+				<xr:ValueId>1e0b177f-01f7-4076-af7f-12516b2e0e6b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыОпераций" category="List">
+				<xr:TypeId>67a6a08a-6b60-4fcd-be66-5d7a4aa72587</xr:TypeId>
+				<xr:ValueId>2edeb8a7-31dc-4d5d-a5af-03d836dc4a95</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыОпераций</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>96d1b510-9268-4392-9928-dfd681ef9447</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="9d1ec692-edf4-4693-ac7d-62c442398413">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПрочееПоступление</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>df43b555-53c1-4523-8d07-ec79862e233a</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3174d248-fc23-4f32-be79-43f8cd202021">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПрочееСписание</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a365e0dd-b406-4058-9a7d-8ac4f1dc4cea</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

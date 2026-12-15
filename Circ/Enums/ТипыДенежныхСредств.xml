@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="2ce121af-d04a-470a-a7bc-350ddfebddc0">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыДенежныхСредств" category="Ref">
+				<xr:TypeId>39ff87a4-fac0-42b6-beb8-9af8d8630a76</xr:TypeId>
+				<xr:ValueId>c1708397-5c7f-4cfa-8e55-57bec042a36c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыДенежныхСредств" category="Manager">
+				<xr:TypeId>98c4f9ba-3a2f-452a-8d29-86b9c1779d4b</xr:TypeId>
+				<xr:ValueId>d860748f-ed29-4b65-82f3-02b82e101a4e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыДенежныхСредств" category="List">
+				<xr:TypeId>cb8d2336-90e8-4356-979b-d0e4db3a5a49</xr:TypeId>
+				<xr:ValueId>3600dcdc-9c22-4909-926e-9ec9d384de40</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыДенежныхСредств</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>fadb12f1-f93b-4272-809f-48f936b455f6</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="840b6d88-2dee-4671-a83b-6671277fb44d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЛицевойСчет</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>522c83d7-7993-4db6-b01a-6bcdcf984e3b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a2ba6370-0841-4d16-a508-a1e72d411be9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Аванс</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8b038cb9-f188-4bce-815b-0c1228814fea</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b52cc224-cfa2-43d4-8c24-0e151b01d3f6">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Безналичные</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6ad744f5-cb9f-41a8-af92-f37702e7f6c4</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ca7bec2c-1c17-498f-a1e2-84e45d901141">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>БонусныйСчет</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>cdca9e55-cf3d-44ce-b0ab-f3e7b8a897ef</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6d3598b9-6ff1-4296-8651-3ba719fd29b4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВСчетЗарплаты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>93d54f88-8e1b-4c32-8a5c-8c385684d9e0</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="668bdc58-c7e7-4811-b283-9f36d1401d3d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КорпоративныйДоговор</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>bf4ca3ca-c390-4f41-895e-70c03964a9e5</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="31164b35-bf8a-4555-9be3-a6abcb760960">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Наличные</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>29783eaa-3559-4682-9240-70321e28a843</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2e76988f-e379-45a4-a59b-ac8386a19f12">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПереводыВПути</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>59b6c472-bc69-49c3-980d-4b733b1c6221</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="10783362-3ecb-447f-82aa-60f50b90527e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПлатежнаяКарта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e3fd5f2e-48c9-4e2a-9b32-cfd80a8fe9f8</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e44e1ba0-7559-41e7-97d7-2d481d848b81">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПодарочныйСертификат</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d1aee5bb-8c22-45d4-bf94-3936d983302f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fb0bd8d0-06a1-4de4-b1e1-6ad8817ff1cb">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СистемаБыстрыхПлатежей</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>93318442-db95-4b03-a245-def1b54541f9</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a83e56a4-bc60-4eaa-8a7b-fa73ef2d5258">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СчетВОтель</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>daede003-93fa-4fb2-b418-9b5cb24fdb5a</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3ba67bea-3c65-4901-bc03-d01ad1c05f15">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ФолиоВОтеле</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8fb621c3-e303-4c00-9f8e-a3ed7f342736</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

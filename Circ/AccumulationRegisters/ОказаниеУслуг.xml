@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AccumulationRegister uuid="72dc240c-5f83-4480-84d1-935f06393a31">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.ОказаниеУслуг" category="Record">
+				<xr:TypeId>c98ea7bc-17b9-477c-94e5-d062673d8353</xr:TypeId>
+				<xr:ValueId>60f60a93-396c-45e0-894d-b4d930c28e9f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.ОказаниеУслуг" category="Manager">
+				<xr:TypeId>4013cb4c-9a93-4c4e-9eec-089ed9c9cb1b</xr:TypeId>
+				<xr:ValueId>e2632134-bed9-41ff-bc08-8bcf51279972</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.ОказаниеУслуг" category="Selection">
+				<xr:TypeId>74efe125-2088-4e93-97e0-c38ed5e9f6fa</xr:TypeId>
+				<xr:ValueId>692f3be7-01d3-4a65-8e18-3cb333e305f5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.ОказаниеУслуг" category="List">
+				<xr:TypeId>c0b266ce-2772-4a16-b774-ce3c96092fa4</xr:TypeId>
+				<xr:ValueId>9d8b6fff-5dff-4650-bbd1-b823bc8eea43</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.ОказаниеУслуг" category="RecordSet">
+				<xr:TypeId>99b705ac-6ac8-4b9a-9795-377d907e6785</xr:TypeId>
+				<xr:ValueId>57cb8023-d137-4488-a401-d60778c78cc8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.ОказаниеУслуг" category="RecordKey">
+				<xr:TypeId>a059a3d4-fefa-4a9f-9a62-0ad6ed74cbcd</xr:TypeId>
+				<xr:ValueId>d709c77d-501e-4587-b579-b0bb1626ae8a</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОказаниеУслуг</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>46735db1-47c8-42f5-af9f-548b552b6a76</ExtendedConfigurationObject>
+			<RegisterType>Turnovers</RegisterType>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="10bc065e-bd67-4f03-a4a0-a949012fee2e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Количество</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6f647806-0e9a-4567-a311-6f7b2af05b77</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>3</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="f52a93ec-62ed-4cda-8be0-f64adbf87ca1">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сумма</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e55270ff-bfb5-4e54-8799-9ca3afef7223</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="d9110497-4214-4874-aedd-44263c4df78c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтруктурнаяЕдиница</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>bc049a1b-83eb-4c39-8db6-611801a9a124</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтруктурныеЕдиницы</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="557b20f0-ca03-4f6f-aa55-b4009029b726">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Контрагент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1b9728a2-a26d-4af3-9dca-ed66ee319063</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="004c769c-380b-4f60-a45c-6cfbecb3ed7c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Основание</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>cb94f780-4903-49c6-810d-198228e1f34c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.Занятие</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="20dfdc5d-80f1-411b-84fd-bf28e6f4a6eb">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Номенклатура</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ed884ba0-9ea3-4f79-b0c6-fbb4628ed40a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="e969ebbe-8204-444d-8343-78346c6d2cc7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сотрудник</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8101fb15-fde3-4c9b-8ffc-2a22b30e203d</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="abdc7593-1cae-400b-8143-e9d13e9130e9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументОплаты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>259767fb-3505-40c0-9d6b-ab2e42c7c7dc</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="24734585-e33b-46c2-a1f5-9d9597d3a724">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументПродажи</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9d74c49b-19d5-43b5-ac8a-7f6836a45e53</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

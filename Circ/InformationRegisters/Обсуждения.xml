@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="55c3a0bc-d520-4087-99e1-8d2db2bea831">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.Обсуждения" category="Record">
+				<xr:TypeId>ce478814-5388-4acc-b230-5e490a321e8c</xr:TypeId>
+				<xr:ValueId>558322b4-1367-4fe9-a9f8-362badf80075</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.Обсуждения" category="Manager">
+				<xr:TypeId>eede352d-bae3-4ccc-9ab2-562e05cca84a</xr:TypeId>
+				<xr:ValueId>273e9405-b249-45c4-89b2-f3f04c178d56</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.Обсуждения" category="Selection">
+				<xr:TypeId>358a8f0b-a125-4d06-9906-847319b55ce0</xr:TypeId>
+				<xr:ValueId>c23c00b4-06e8-4192-a2cf-6cdeed28d970</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.Обсуждения" category="List">
+				<xr:TypeId>d7c844ba-466e-4db0-82f4-6fed53b3fc06</xr:TypeId>
+				<xr:ValueId>461faae4-9d8c-4af8-9f1e-a35b936fe613</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.Обсуждения" category="RecordSet">
+				<xr:TypeId>316d48ce-ccf8-4089-b99a-e1afe8fc8062</xr:TypeId>
+				<xr:ValueId>e5b1bd87-f10d-402f-8492-faa21b2ff2e6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.Обсуждения" category="RecordKey">
+				<xr:TypeId>b60c15ca-f146-4aa9-b69a-0c4daf5b57aa</xr:TypeId>
+				<xr:ValueId>f367aba7-2bbb-4605-95ef-ddc18cc90712</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.Обсуждения" category="RecordManager">
+				<xr:TypeId>f78600a4-19b7-40b2-b0d5-b6c12628f3ae</xr:TypeId>
+				<xr:ValueId>d9eec403-4bfb-483f-bad0-037fcefd6bc7</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Обсуждения</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c930d043-2ac6-4105-acca-33b0abeae86d</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Command uuid="8311f92e-b7c5-4f66-9971-6a92aaf75f41">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>История</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>87f2a4dd-b591-4abe-8e49-dc57c3dfab02</ExtendedConfigurationObject>
+					<Group>FormNavigationPanelGoTo</Group>
+				</Properties>
+			</Command>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

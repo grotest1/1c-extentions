@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="4b18d309-bbbd-4919-a338-71a40634f0fb">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВариантыЗначенийПоВидамНачисленийУдержаний" category="Ref">
+				<xr:TypeId>5ad4c784-4ecc-46e1-8241-979e6f86dcf4</xr:TypeId>
+				<xr:ValueId>b241ecf1-c60b-409f-9b9a-271aa5f53b1c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВариантыЗначенийПоВидамНачисленийУдержаний" category="Manager">
+				<xr:TypeId>e1bddf7f-5faa-496e-b65d-688b27bb33c4</xr:TypeId>
+				<xr:ValueId>1773a0ff-d7d0-45eb-bcd1-2eee40067ed8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВариантыЗначенийПоВидамНачисленийУдержаний" category="List">
+				<xr:TypeId>10d86ea0-d269-4937-a4c1-40f8e5793d90</xr:TypeId>
+				<xr:ValueId>8a4272d6-aef1-420b-907b-586b20ca436a</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВариантыЗначенийПоВидамНачисленийУдержаний</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c8d8e5fc-e7c3-4e81-ae8a-10867da38d11</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="e31014cc-1db3-4cdd-942e-c3e7d750142f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗаЗанятие</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4e238249-99e8-4971-b307-7909b59a0013</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3cb8f975-ef03-41cd-a3e9-0011b3e792fd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗаПосетителяЗанятия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>252d7e26-fec2-41df-951e-a7bd1d00a8aa</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7daccf98-884e-41a7-bdf4-d29eb11e3caf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗаПосетителяПоДаннымТренера</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e39ca007-b7ef-4f3f-95c7-0a74b3c338be</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fced6570-9c9b-4208-9d0a-39e237261ed3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗаЧасДежурства</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b0e9dab1-d670-4a87-870a-904b03f0dfac</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2f7bb96e-2728-4f1e-bd68-bd740d339512">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтоимостиУслугСотрудника</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a78e4821-3807-4998-b3ef-2756ea8d2a12</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="92365391-c8ba-4403-bfa0-078731e3c7ed">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтоимостьУслугАссистента</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>22bf7282-a81f-4e8d-87b1-f91c9abdeb98</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ac07398c-0a4a-409e-8725-bf478a90b647">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтоимостьОплаченныхИОказанныхСотрудникомУслуг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>71532b77-20b6-44fe-8530-cff1851ceaef</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a36a97c2-1a50-43f5-92de-355407454add">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Процентом</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>170f6ec0-5b83-489c-87c4-58a7284c682c</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

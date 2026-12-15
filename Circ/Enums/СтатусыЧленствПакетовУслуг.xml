@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="d73d9787-bb2b-42b9-bc4f-eb4898dc7aa5">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СтатусыЧленствПакетовУслуг" category="Ref">
+				<xr:TypeId>842ce65e-775d-4c6d-a582-a209fbb266bf</xr:TypeId>
+				<xr:ValueId>3d63e36e-e7de-4af0-bec3-24222786c155</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СтатусыЧленствПакетовУслуг" category="Manager">
+				<xr:TypeId>09057a7a-b053-43b6-8c1d-79443f1151ab</xr:TypeId>
+				<xr:ValueId>d706ecc5-4d4a-4ba6-9b8e-b026be481180</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СтатусыЧленствПакетовУслуг" category="List">
+				<xr:TypeId>8c75bd06-ef44-4770-8903-c666e9eadc0e</xr:TypeId>
+				<xr:ValueId>1e09b1ee-ee60-4f97-ac07-dff5b20be0e1</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтатусыЧленствПакетовУслуг</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ce70f24e-4ebc-4ffc-81a0-559bdeb28574</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="4c545c71-f32b-419e-87d2-80ff0e54f0ae">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Закрыт</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>704599c1-3e86-4c73-86ba-684f54e4fdca</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="294e70d7-ea8b-41f7-944c-a3c13e2493e0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Активен</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5888801b-6900-4ee2-95e8-a0f52fec658b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b1aee8f2-b376-4432-aa59-4b8d229fb762">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Продан</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3de5a26f-3c24-4002-b676-333eda21d3c3</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8b8a9f58-da69-4b42-96d3-5d13b880202a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Заморожен</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>796abf26-bd0a-44a0-8401-fc76f183b74f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6e0b0306-0f68-4518-8c5b-e17c69510626">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Заблокирован</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>49030e3d-5d69-4030-a9c6-b185df7d183e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

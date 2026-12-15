@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="93425eeb-7f3b-49f8-8e91-0fb7f2ab151b">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.СегментыСотрудников" category="Object">
+				<xr:TypeId>abc95c18-d867-47f5-9fcb-098712da17f5</xr:TypeId>
+				<xr:ValueId>599730c2-b993-4dbf-8511-80ae7d94cb6b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.СегментыСотрудников" category="Ref">
+				<xr:TypeId>e029bdcf-fa00-4035-bd35-e3ce2d524525</xr:TypeId>
+				<xr:ValueId>7b34146e-a8c9-457d-9974-db16801f4d46</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.СегментыСотрудников" category="Selection">
+				<xr:TypeId>f9d1718d-8712-4061-a1af-58da389799b7</xr:TypeId>
+				<xr:ValueId>216e1160-7afa-486d-85d6-4f30dd5b6fb8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.СегментыСотрудников" category="List">
+				<xr:TypeId>6425ba5c-de52-467a-a208-c1554a735ac0</xr:TypeId>
+				<xr:ValueId>7db0af6a-ea6f-47db-a942-7f982dd11095</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.СегментыСотрудников" category="Manager">
+				<xr:TypeId>311cd733-d96d-4ddd-bae0-680b5d659605</xr:TypeId>
+				<xr:ValueId>70cc9aaf-2a3b-4177-887d-1d5aa4bba815</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СегментыСотрудников</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d27ee94c-e2d7-4631-87b8-c6e3b8b01206</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

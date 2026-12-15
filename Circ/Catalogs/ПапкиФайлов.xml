@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="c24f8675-fd28-4286-85ff-8642dab6fa70">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ПапкиФайлов" category="Object">
+				<xr:TypeId>2d0e2a2a-b5e7-4897-9a2c-9b0a73b6b5aa</xr:TypeId>
+				<xr:ValueId>047af4fa-c50e-47b2-b98c-5d5a115c1f9f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ПапкиФайлов" category="Ref">
+				<xr:TypeId>c5dbacb7-1848-406f-bd0d-410b185b3a36</xr:TypeId>
+				<xr:ValueId>751b553d-7231-4dd1-9f0a-cd05f218e382</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ПапкиФайлов" category="Selection">
+				<xr:TypeId>7ce3bf61-9131-407b-9bca-8a328df33e21</xr:TypeId>
+				<xr:ValueId>15c5a250-e2f9-46d4-8560-bffc7f8c60f2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ПапкиФайлов" category="List">
+				<xr:TypeId>fb48dfa3-e789-4bbf-8964-b34947f053bf</xr:TypeId>
+				<xr:ValueId>afecb03b-8457-4e73-a965-8298a91cf1f3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ПапкиФайлов" category="Manager">
+				<xr:TypeId>3bd26b46-7c9a-43c9-984c-66b3c7ed64a8</xr:TypeId>
+				<xr:ValueId>aa8eae7c-7abf-42cd-8f96-0ae9daab05a4</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПапкиФайлов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>93701593-5ac8-4266-b471-7e9ed35a9c3e</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

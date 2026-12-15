@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="5a0be417-3df1-44a4-8245-764130e4a72b">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыОперацийСЧленствамиПакетамиУслуг" category="Ref">
+				<xr:TypeId>62b76118-a450-4e03-ac92-f3dcad15b79e</xr:TypeId>
+				<xr:ValueId>acf42033-d768-463b-bf97-7ba4cb52240c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыОперацийСЧленствамиПакетамиУслуг" category="Manager">
+				<xr:TypeId>2c44b1c2-e3ae-4774-9f66-81630a2d00e7</xr:TypeId>
+				<xr:ValueId>7bf6551c-b1df-489c-be26-afdedace8c22</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыОперацийСЧленствамиПакетамиУслуг" category="List">
+				<xr:TypeId>0a0d4a09-e8cf-4cc5-939e-b53fe0d8f9a3</xr:TypeId>
+				<xr:ValueId>0670a93c-a881-425b-b6c5-0f5a3c840ba6</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыОперацийСЧленствамиПакетамиУслуг</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>4cd9b77e-5538-481a-8eeb-49b7641c77fb</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="ef205a51-601a-499b-afae-93200ded06a4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Заморозка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>af0ad706-2a2e-4e14-91d1-1cd73aafb3dd</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="82796af6-58d8-4636-8c77-2f587c7c4291">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Разморозка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4bc4fbe0-2720-41e5-b1e5-2c6d049217fe</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

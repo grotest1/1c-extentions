@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="c6d0ce43-df2f-4673-82a5-53681733f908">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ВидыБонусныхСчетов" category="Object">
+				<xr:TypeId>6a7582f3-3d2c-4bd0-9832-6fe6d75f0cbc</xr:TypeId>
+				<xr:ValueId>c659771f-bfff-4470-a60c-17c55a0c1ce8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ВидыБонусныхСчетов" category="Ref">
+				<xr:TypeId>9e3abff7-be30-4a49-a7b2-d9fa2077ac29</xr:TypeId>
+				<xr:ValueId>ea6ec61c-94a8-4379-9027-af4a4f40812f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ВидыБонусныхСчетов" category="Selection">
+				<xr:TypeId>ab53e093-8da2-49b9-ba82-093e1378f3c3</xr:TypeId>
+				<xr:ValueId>db50b301-3c2d-47df-8bdb-c14c37c5121d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ВидыБонусныхСчетов" category="List">
+				<xr:TypeId>fec66c3e-f177-48ec-b449-cc83bc12a4c4</xr:TypeId>
+				<xr:ValueId>2bc7cd82-1c08-443d-becd-09b8a2585b5b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ВидыБонусныхСчетов" category="Manager">
+				<xr:TypeId>16b3c296-d811-408a-a6cd-652cc81ee910</xr:TypeId>
+				<xr:ValueId>e634a3bc-824d-43ef-80d2-d06e3204f644</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыБонусныхСчетов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>83bc6a1f-6820-4846-9c5c-ec00060a48ca</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

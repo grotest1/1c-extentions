@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="490da038-764b-4e35-b598-879f8c9e3d57">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.СписаниеДенежныхСредств" category="Object">
+				<xr:TypeId>2e0d3ef7-5671-4dc2-a0ca-2c258796fd40</xr:TypeId>
+				<xr:ValueId>84aa6b81-ed65-4fda-8c38-ba53014a5750</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.СписаниеДенежныхСредств" category="Ref">
+				<xr:TypeId>a37525d3-d7ca-413c-913b-3a738a55bf85</xr:TypeId>
+				<xr:ValueId>c90c4ea8-90c5-4dc0-8256-ab724b3fb902</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.СписаниеДенежныхСредств" category="Selection">
+				<xr:TypeId>5d9ab472-f135-4a29-8a72-357f11f5df3a</xr:TypeId>
+				<xr:ValueId>48f9c469-c11e-4ae0-bc9c-aa8ef603a1ae</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.СписаниеДенежныхСредств" category="List">
+				<xr:TypeId>c6fc5d10-9021-4fc4-9b88-1520f8065db6</xr:TypeId>
+				<xr:ValueId>a7d711d9-5637-4136-a8ed-0a53731e5afc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.СписаниеДенежныхСредств" category="Manager">
+				<xr:TypeId>5b3bf290-5f78-41e2-ac22-69489a3c5409</xr:TypeId>
+				<xr:ValueId>efa62668-50ef-4bde-a477-503ee35acbbd</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СписаниеДенежныхСредств</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>47cce84f-4fb2-44ca-b3dd-6183d734f7ba</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="c70bb995-2f3c-415e-b508-d14712949980">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТипДенежныхСредств</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5f21e0d8-8c06-4a03-a41d-5d7fa7112717</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ТипыДенежныхСредств</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="74d9de1a-50de-4c7f-88ff-9ee4053f27d1">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтруктурнаяЕдиница</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4c636da3-8dd8-4e75-8438-0d9a9954914f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтруктурныеЕдиницы</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="5436e706-e214-4c29-8400-36faf65fe2df">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Контрагент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ecfd4d7b-178e-4cb6-bd8a-0e8c54f284c0</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4ffe2f9f-de49-4c00-9bd1-9e46d3fc96f0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидОперации</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a97804b5-6fdb-40ad-9deb-62f182783d93</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ВидыОпераций</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d504ab01-e6ee-4979-b097-caaebfce5846">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СоДоступ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e9a4117d-673d-467e-8bf3-eca5f1ce1d1e</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e9fcd1ef-37cf-40c9-b6d8-8610a5360877">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЛицевойСчетКонтрагента</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>96a8d0bf-db52-4a2e-a367-5e8ed8617220</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ЛицевыеСчета</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="77ad393b-8b47-4fe6-a5f2-71373c19cb31">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.СписаниеДенежныхСредств.РасшифровкаПлатежа" category="TabularSection">
+						<xr:TypeId>dad31289-9cc5-4766-86c4-5f5658369829</xr:TypeId>
+						<xr:ValueId>92c9dda1-88e5-46e6-853a-6ff6dfcecc01</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.СписаниеДенежныхСредств.РасшифровкаПлатежа" category="TabularSectionRow">
+						<xr:TypeId>a656afaf-7344-4f16-a646-5f32a435d130</xr:TypeId>
+						<xr:ValueId>4d362d9d-6cc3-4f86-a4da-18e88858e593</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>РасшифровкаПлатежа</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9eb399e5-54fa-4316-ad4c-3840fb9c44de</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="74a7dbb2-1fac-4bb5-924d-5f499bc8e0e5">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Основание</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>90fd0f7d-2221-4520-8018-27e98f491e65</ExtendedConfigurationObject>
+							<Type>
+								<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

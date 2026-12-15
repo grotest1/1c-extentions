@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="38a7aa46-58f7-417c-ac8b-9f154f83d375">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ЛицевыеСчета" category="Object">
+				<xr:TypeId>6406e54e-26f5-47fb-80fe-d43f80839c2f</xr:TypeId>
+				<xr:ValueId>ef9f580f-9d50-477b-823c-cbfcc004fc10</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ЛицевыеСчета" category="Ref">
+				<xr:TypeId>6d4a8b8d-3a6a-4974-8e24-55fc6fae6bca</xr:TypeId>
+				<xr:ValueId>4be014ac-3b77-4554-a746-21527478f164</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ЛицевыеСчета" category="Selection">
+				<xr:TypeId>98db69b3-b6ca-46a5-8e0c-bd7ddb572b79</xr:TypeId>
+				<xr:ValueId>2ef7ea94-3f05-466a-a48e-b7877d936ab2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ЛицевыеСчета" category="List">
+				<xr:TypeId>4a30a4f5-18b9-4ccc-96f0-08d3014da740</xr:TypeId>
+				<xr:ValueId>fdf4018f-06cc-43e7-a508-9231cca3c402</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ЛицевыеСчета" category="Manager">
+				<xr:TypeId>3e713303-31ea-4674-baf2-cdd4179d6d82</xr:TypeId>
+				<xr:ValueId>63425d0b-c4fb-46af-aa65-1fa888918582</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЛицевыеСчета</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>01e81898-f1f3-4f7a-9a5e-93a03d237834</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="a3a80ffe-5684-4219-a039-8efae5d448e7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЧленствоПакетУслуг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>97e381ca-48fe-4ff7-9786-c6a4235c48e3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЧленствоПакетУслуг</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="63b97fc7-9eb1-4960-b26b-a94390b74a3b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВладелецЛицевогоСчета</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7c491c5c-4491-4d1f-b095-0b56b4e0d615</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="b245eb3f-3c29-45e0-b967-d33c328e726c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СоДоступ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2b4e9ce0-7674-4a35-b207-ffa3d1f0b18f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="c0d5a693-8551-4fe6-b69e-45f58d99ab63">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СоДоступСтруктурнаяЕдиница</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8be12d65-fb44-45bc-a074-1bcc9f564939</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтруктурныеЕдиницы</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="3ab66b1d-7328-4d3f-a8d4-36278420bad6">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ЧленстваПакетыУслугИтоги" category="Record">
+				<xr:TypeId>a97a9f50-cf73-4f16-9dab-cd44db74f9f6</xr:TypeId>
+				<xr:ValueId>5fded2e4-5a87-466c-97c5-2237bdd56243</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ЧленстваПакетыУслугИтоги" category="Manager">
+				<xr:TypeId>731a0e1c-f098-4677-9fcd-117650e9fe62</xr:TypeId>
+				<xr:ValueId>e7abce29-28c2-4667-abb4-275a5fe36d00</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ЧленстваПакетыУслугИтоги" category="Selection">
+				<xr:TypeId>5e74e8e0-ad62-4d77-9240-7e8a0eae59f1</xr:TypeId>
+				<xr:ValueId>ee599eb3-b4a5-422a-b2d7-91e9cd8a5b41</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ЧленстваПакетыУслугИтоги" category="List">
+				<xr:TypeId>de446d65-99c2-48d9-9aee-a691f54b76ea</xr:TypeId>
+				<xr:ValueId>711b0216-40fb-42f2-9c4a-44b3300a687f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ЧленстваПакетыУслугИтоги" category="RecordSet">
+				<xr:TypeId>dcff406e-5bad-426a-b572-dd3aebf222de</xr:TypeId>
+				<xr:ValueId>6ccb863b-6f44-419d-b641-50f1d445e78d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ЧленстваПакетыУслугИтоги" category="RecordKey">
+				<xr:TypeId>47e838ad-b7c9-4fad-a111-157b6cf3b09f</xr:TypeId>
+				<xr:ValueId>2a7cec4a-2266-4d47-b41a-f0a04e27923e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ЧленстваПакетыУслугИтоги" category="RecordManager">
+				<xr:TypeId>4683c0f6-6134-49ea-919f-2b1797df4a34</xr:TypeId>
+				<xr:ValueId>ec06be3c-8bdb-43ad-b7f8-6c720fd14790</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЧленстваПакетыУслугИтоги</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>3613a169-299d-4dac-a489-2c6ad0223854</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="ebc9a57a-3143-418b-a0a3-517a89e95905">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаАктивации</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5b63a9fc-0961-4ea2-a71d-d9344a591820</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="ec11655d-cbee-4415-a634-a8f450786c8b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СрокДействия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ccb0a71d-133c-45db-a628-f0bda4b99cd2</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="7801342c-25bf-44d9-ad12-6bf76a3e1444">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Стоимость</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0485f6e1-a149-4ced-a8f2-0eeac1706644</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="ed93bf12-bb2c-49dc-b4a6-9d3fcf3f7dbc">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Долг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>45000689-b7e8-4e87-a255-fa5b62cae601</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="34ed91ef-65f7-4ff0-a947-11d594adeea6">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Статус</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0a5f6fb8-c8f5-4ef9-9376-c929516324cb</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.СтатусыЧленствПакетовУслуг</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="71573d53-de2a-47c4-a57e-6623daf9c8ee">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаПродажи</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>bd4cd24a-b450-4834-a923-6c4da38afbc3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="b4d7c4e4-cbb5-4570-b132-b187f97a8680">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТипПродления</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d273ee07-c407-405c-aa7d-e40f47d2d8d9</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ТипыПродленияЧленстваПакетаУслуг</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="87a8ffa8-f3db-4892-9e4d-8c8eb289df21">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЧленствоПакетУслуг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d6e5b875-4150-4c2e-89de-88bac31b2e47</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЧленствоПакетУслуг</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

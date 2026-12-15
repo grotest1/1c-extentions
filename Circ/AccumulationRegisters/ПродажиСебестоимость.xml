@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AccumulationRegister uuid="4931c97c-cd55-40c1-966e-b74018f160f5">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.ПродажиСебестоимость" category="Record">
+				<xr:TypeId>76743986-32d3-42cf-bbb4-4c1f43e88f21</xr:TypeId>
+				<xr:ValueId>71252169-9886-4525-b90e-fc7887be76d0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.ПродажиСебестоимость" category="Manager">
+				<xr:TypeId>868e6129-4f6c-424e-b76f-2c5d11bf6a84</xr:TypeId>
+				<xr:ValueId>ca2ef7f3-3686-4e9b-98ae-25c66fa3b263</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.ПродажиСебестоимость" category="Selection">
+				<xr:TypeId>a05d0c31-4445-4889-8289-13cc24de4181</xr:TypeId>
+				<xr:ValueId>c0a2ae44-1514-4a67-b06f-89af503edbe3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.ПродажиСебестоимость" category="List">
+				<xr:TypeId>67942e37-1519-4c86-9d64-d04a4c74893f</xr:TypeId>
+				<xr:ValueId>8ba4e48f-bd36-40ab-8287-fd09d6eadf8c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.ПродажиСебестоимость" category="RecordSet">
+				<xr:TypeId>ef3b510e-d032-4bfa-b22a-8602c147aea5</xr:TypeId>
+				<xr:ValueId>e1151c88-19c4-419b-90cc-d3c3d9991514</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.ПродажиСебестоимость" category="RecordKey">
+				<xr:TypeId>96f24fe3-9d0e-465d-b524-d24ab74c21d9</xr:TypeId>
+				<xr:ValueId>45c501f9-240c-4609-bc67-94ec0eb8f8bb</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПродажиСебестоимость</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>e388c471-c3c5-4080-a3f2-670a8c30a450</ExtendedConfigurationObject>
+			<RegisterType>Turnovers</RegisterType>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="778933c8-a21f-4642-8aa5-e5216a6d4cc9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Стоимость</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1c940ecf-fcdc-4f0e-902d-c50d5a62c7d1</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="098e8758-4774-449d-a4a6-daebee67d894">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Количество</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c1ac9d92-3583-47e7-bd1c-96a345a6c0d6</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>3</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="259f7939-5b0b-4a36-b9a0-c48c5fa86f49">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Контрагент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>72b12a93-bc90-4e88-9806-a0c160f87261</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="742c11d7-a211-4803-97ae-6e3aa83e3a31">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументПродажи</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>32a12588-47d5-437a-9d5f-b67f7254f3af</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="22563f45-95c2-4a04-9f35-e7aa06d5bb89">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЧленствоПакетУслуг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9af104ab-5bb0-4282-a7b2-0fcb421a5c8e</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="1b9d12ca-bb16-48a4-bc9e-f3920ea0a9a2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Номенклатура</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d097f7ea-8f23-4dcf-89c4-179b3dd5333e</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="7bf11375-3391-4417-a4fa-c1b70d97e4f4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтруктурнаяЕдиница</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5af4ac4f-e527-47b6-8516-5934bb66e8ef</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтруктурныеЕдиницы</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

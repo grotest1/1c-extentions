@@ -1,0 +1,475 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="c03a5bcb-6030-4920-83c0-487430488794">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.КлассыКПИ" category="Ref">
+				<xr:TypeId>bf8171a5-af07-49a2-b174-817e29b94069</xr:TypeId>
+				<xr:ValueId>e1e6793c-c9e1-42b0-8607-115f9e55a2a6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.КлассыКПИ" category="Manager">
+				<xr:TypeId>e8f09f4c-9345-4bd3-95c3-344885ae8bf0</xr:TypeId>
+				<xr:ValueId>ee2bfe2d-dc5f-4e14-a738-360a048d5014</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.КлассыКПИ" category="List">
+				<xr:TypeId>1d3c3195-ae5e-435f-acd0-bef6aefdff98</xr:TypeId>
+				<xr:ValueId>a295a817-11e4-4638-819d-f1ddcf0514fd</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>КлассыКПИ</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Классы KPI</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="417786c9-6237-48d1-a613-02bca9a8684a">
+				<Properties>
+					<Name>FHCalculatorAvgClients</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Среднее арифметическое кол-во контрактов, входящих в период</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bcf36093-7b39-4641-ab3a-5e1a9d26a0bd">
+				<Properties>
+					<Name>FHCalculatorProdlCards</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество продлений контрактов</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="06ae1e76-9bb5-4177-a4f2-54c930e0daa5">
+				<Properties>
+					<Name>FHCalculatorOpenCnt</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество начавшихся контрактов</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fe294075-0ef7-4140-b8a0-b41798eaa356">
+				<Properties>
+					<Name>FHCalculatorDownCards</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кол-во закончившихся контрактов</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="957edd66-b4f1-4b2d-b4a2-bc6c34a81b7c">
+				<Properties>
+					<Name>FHCalculatorNewClients</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество новых клиентов</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b8db9c7b-7cf4-487c-a726-90f773c65eb5">
+				<Properties>
+					<Name>FHCalculatorAvgNewClients</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Среднее кол-во новых клиентов в месяц</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fdda89bd-e066-42c4-bd1c-9e023ccc14f0">
+				<Properties>
+					<Name>FHCalculatorAvgCardCount</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кол-во проданных контрактов</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="abcb5b60-1490-44f1-8d98-00af376fda79">
+				<Properties>
+					<Name>FHCalculatorAvgCardSum</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма дохода от продажи контрактов</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="52336910-a178-4478-94d1-56b8d5802de7">
+				<Properties>
+					<Name>FHCalculatorAvgCardPrice</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Средняя стоимость клубных карт</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b28d5a75-75b4-4ef6-8537-42ef6ddd018b">
+				<Properties>
+					<Name>FHCalculatorCashSum</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма дохода от продажи номенклатуры</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="21b3fba6-5108-475f-955f-833dfe5153a9">
+				<Properties>
+					<Name>FHCalculatorDepoSum</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вторичный депозит</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d63ca69e-7ec7-4da2-9d1b-c19b2419b50b">
+				<Properties>
+					<Name>FHCalculatorFirstDepoSum</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Первичный депозит</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="880d0421-6ce1-4372-8165-0374100abd74">
+				<Properties>
+					<Name>FHCalculatorAvgExecutors</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Общее кол-во исполнителей за период</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="35399d97-97af-46a7-9f32-7101da8617e2">
+				<Properties>
+					<Name>FHCalculatorAvgService</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кол-во оказанных услуг</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="cc4c1098-a301-433c-aa19-b8d8977f46be">
+				<Properties>
+					<Name>FHCalculatorAvgConsum</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Среднее кол-во потребителей услуг в месяц</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b9622443-cb49-4416-bd55-f349514780d0">
+				<Properties>
+					<Name>FHCalculatorRealSum</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма дохода от реализации услуг</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bfb06a0d-6800-4b3f-92ed-d67fb7849932">
+				<Properties>
+					<Name>FHCalculatorCountConsum</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Общее кол-во потребителей услуг</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e3872e9c-4770-47be-bb41-869d60821ce2">
+				<Properties>
+					<Name>FHCalculatorAvgTrenMon</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Среднее кол-во услуг на одного клиента</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a1b69114-1d7c-4d27-9617-a25bf8459a6a">
+				<Properties>
+					<Name>FHCalculatorSumFirstPay</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Первая покупка (кол-во или сумма)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7c3bdc29-718e-48b1-ba2d-3ffc838d5ab2">
+				<Properties>
+					<Name>FHCalculatorCountEfctPromo</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Конверсия контрактов (кол-во или сумма)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="4d127250-3fa9-47f6-a7dc-d89dc9dcb9ec">
+				<Properties>
+					<Name>FHCalculatorSalarySum</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма зарплаты сотрудников</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a34664ed-7c2c-424d-887d-8fc87c8dd809">
+				<Properties>
+					<Name>FHCalculatorAvgM2YOnlyPrice</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Средневзвешенная стоимость клубной карты приведенная к году / месяцу</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="cd994407-48b7-4b8d-8cee-af9e4eae4de6">
+				<Properties>
+					<Name>FHCalculatorDepoTotal</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остатки средств на лицевых счетах на начало / конец периода</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8904d01e-00a6-405a-b677-0c9527f2e0d3">
+				<Properties>
+					<Name>FHCalculatorServiceTotal</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остатки средств по нереализованным услугам на начало / конец указанного периода</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2041a0f8-4451-4182-8352-8be43e4fd381">
+				<Properties>
+					<Name>FHCalculatorConractTotal</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остатки средств контрактов на начало / конец периода</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="39f3ba6e-092d-45f0-b142-1d1a0e380186">
+				<Properties>
+					<Name>FHCalculatorActivDepoDiscount</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество депозитных клиентов за период</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b42e9938-8073-4ee5-89d3-96631dce530e">
+				<Properties>
+					<Name>FHCalculatorGroupCount</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кол-во проведенных занятий</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="861e13ef-2463-46ef-8e28-48ccea7ca4c1">
+				<Properties>
+					<Name>FHCalculatorRealSum1</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма дохода от реализации услуг с отбором по СЕ ЛС</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e9df6f9f-078b-4e17-a986-e14e05a8e83c">
+				<Properties>
+					<Name>FHCalculatorClientLifeTime</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Время жизни клиента в мес</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="94ec87c4-7919-41b7-a520-3694036733ee">
+				<Properties>
+					<Name>FHCalculatorRenewalPercentage</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Процент продления контрактов</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ef94e18e-dd58-42a9-ad03-81e0c1f74a00">
+				<Properties>
+					<Name>FHPercentageRegularConsumers</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Процент постоянных потребителей</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1f958047-e7d8-467a-ab9d-c5d3b484849f">
+				<Properties>
+					<Name>СводныйОтчетПоКассе</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сводный отчет по кассе</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fb0ad5b7-9dfb-4ae0-a9a8-58e340dd4f40">
+				<Properties>
+					<Name>СуммаПрочегоЗачисления</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма Прочих зачислений</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="64a4423e-3f47-4a53-94dd-052f620df723">
+				<Properties>
+					<Name>ДополнительныеДниМодификатором</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные дни модификатором</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0db1027a-8b26-4199-b91b-98f268ae9005">
+				<Properties>
+					<Name>ДополнительныеДниБесплатнымЧПУ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные дни бесплатным ЧПУ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c6053e1e-04ce-4f46-bb8c-d17e4d5d8769">
+				<Properties>
+					<Name>КлиентскаяБазаВПересчетеНаГодовуюОснову</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Клиентская база в пересчете на годовую основу</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

@@ -1,0 +1,609 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="2bc1fa89-21ea-4888-80ba-6d26643708c7">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.РассылкиОтчетов" category="Object">
+				<xr:TypeId>e72c9cf9-f96b-42b6-8817-0c8d868ce268</xr:TypeId>
+				<xr:ValueId>3e7b84d4-91e5-4334-b545-776c7bc0e0e7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.РассылкиОтчетов" category="Ref">
+				<xr:TypeId>2b211dea-9811-4163-93a4-116d8f7cdf4e</xr:TypeId>
+				<xr:ValueId>4a49c481-fea9-42a4-adf1-64a83afc054d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.РассылкиОтчетов" category="Selection">
+				<xr:TypeId>667b0bce-a5df-46a9-beb9-dd16d7abcc33</xr:TypeId>
+				<xr:ValueId>7d199c15-5892-4b62-a4c9-70aa19682c17</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.РассылкиОтчетов" category="List">
+				<xr:TypeId>11817239-0cea-47cb-8e46-2b9c9279786d</xr:TypeId>
+				<xr:ValueId>2e0e4e6f-d409-4fa0-952a-a4366af8ca0d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.РассылкиОтчетов" category="Manager">
+				<xr:TypeId>e078c63e-a78e-4edd-82c5-ab0cf157ccb8</xr:TypeId>
+				<xr:ValueId>fd7e77d3-7c50-49bc-af5b-bf46633c5386</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РассылкиОтчетов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>8ce6cc1a-8570-4704-b9a3-44e815b2e753</ExtendedConfigurationObject>
+			<Hierarchical>true</Hierarchical>
+			<DescriptionLength>100</DescriptionLength>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="1271f24d-2cb6-4c4f-a861-cac149e58a30">
+				<Properties>
+					<Name>ПроектВыгрузки</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проект выгрузки</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ПроектыВыгрузкиЦиркулейшн</v8:Type>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Use>ForItem</Use>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f3782a58-850c-41b4-982f-c8f2482173e4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СетевойКаталогWindows</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>934b8380-c6e0-49f8-a6c2-91c0ddb2f95e</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>200</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="c314a038-aebb-4a1a-ae32-35b1be45db2d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидПочтовогоАдресаПолучателей</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>bc10ad8f-383c-469a-8c0e-60805161055b</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ВидыКонтактнойИнформации</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="9f5c7d9b-67a1-40ac-b1bd-0362532fadbe">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Папка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>903af13a-1f73-4145-a3d0-971c3be5fbe6</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ПапкиФайлов</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e7ffd5ec-ca7c-41a2-b3a3-c555987bcf90">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТолькоУведомить</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b1ed134b-f2aa-4b06-b7a2-0e524ead04df</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="66e080b8-c40f-4a88-a475-6e509062b5e0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыполнятьПоРасписанию</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>86760ecb-2ddd-40ce-bc4f-94c23027a55e</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3f7b5438-b8e7-4b37-9b38-7309658c4a17">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Подготовлена</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>05243f56-7e9b-4a61-8efb-1b5e525fff21</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="562bbf11-b625-4093-8f37-8c9623aa0bb3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПериодичностьРасписания</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fb42ad06-d5a4-40ea-817c-fa7ff385d8db</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ПериодичностиРасписанийРассылокОтчетов</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="b52cc9aa-7da6-479a-8017-6c96b229219d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Автор</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7d336fdd-5cbf-4c92-a783-f451f7590502</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="91431be3-90e8-4087-b769-b7b3d1ff5b07">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СетевойКаталогLinux</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fca0dfad-f853-4694-9ce9-53a3a10f59b7</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>200</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="909c3ea7-61a7-437e-8c05-8b845af3d3fd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УдалитьВключатьДатуВИмяФайла</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ec44f92a-06bf-4a53-a7ba-fbe9846a68a6</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d86094e9-aa24-4be4-a6b0-d3117ccfa7be">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИспользоватьЭлектроннуюПочту</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>11f32e0f-7d16-4ebd-9cef-fffd2d64e70a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="c83cc3ee-b0cf-4216-8c3f-14b87dcb51b2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УчетнаяЗапись</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1281fe19-bbca-4a4f-84d8-14187e62000f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.УчетныеЗаписиЭлектроннойПочты</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="5035c584-9b9f-435b-8158-7e1a8a4f9601">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТемаПисьма</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b690721d-960b-4374-8d2c-feed3a2b354b</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="ff3561f2-1a5c-4e61-9c75-6217f1965364">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТекстПисьма</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b4cb92fb-ad82-44ed-9203-397b412b3453</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3bc2f5e9-6034-4e0c-8241-526b8571153e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТранслитерироватьИменаФайлов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5b379a72-8605-4e88-84cb-14272a3b8f5f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4b277852-7411-47cc-a655-726d52755b4c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Архивировать</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3a7d9d49-b5e5-4c5c-958e-a4c6afda8b9d</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6e883790-ccac-4bef-8823-134b7e6dc01e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИмяАрхива</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6fbf844e-ee8d-490f-9177-6392d262312f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>75</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="238dcc4f-b4e3-47f7-8721-869dfe4fec5d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>АдресОтвета</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ee8af8ee-e49a-4511-9a91-48814ab99d23</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="2c2aff0a-9f41-45cd-b0c4-ae00dbc55fcb">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СкрытыеКопии</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>57f4ee70-185e-4f2a-91a6-6c0bf93c1000</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="21b94e00-6d53-463c-90e4-80bbc4fe36f8">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВставлятьОтчетыВТекстПисьма</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1eb8721d-bbeb-4cca-9e4f-e8386949c93c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3dad319f-58f7-4e5f-8a25-6e95bdca4bbe">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПрикреплятьОтчетыВоВложения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0012d153-685c-48ef-9623-8aeff3795aa6</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="7a31d207-74e8-4bfd-97cc-e174e3ddb1a4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>УстановитьПаролиЗашифровать</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8483a18c-ec6f-455c-9568-2019025a25d2</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="8f6ef5d1-c385-4bc3-b004-0b328e9822e8">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.РассылкиОтчетов.ПоказателиКПИ" category="TabularSection">
+						<xr:TypeId>ec96d1b3-e568-480d-98f3-ca2f81dd7736</xr:TypeId>
+						<xr:ValueId>164ef62e-4c77-453b-99c7-9937d7572b82</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.РассылкиОтчетов.ПоказателиКПИ" category="TabularSectionRow">
+						<xr:TypeId>8ac3a1fd-b902-43d6-b4ce-6345edc37216</xr:TypeId>
+						<xr:ValueId>b3f8fed9-518b-4862-9558-88b15cbe8f6c</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>ПоказателиКПИ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Показатели КПИ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<ToolTip/>
+					<FillChecking>DontCheck</FillChecking>
+					<Use>ForItem</Use>
+					<LineNumberLength>5</LineNumberLength>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="d6d9a566-97de-4991-88a2-af2113801292">
+						<Properties>
+							<Name>Показатель</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Показатель</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ПоказателиКПИ</v8:Type>
+							</Type>
+							<PasswordMode>false</PasswordMode>
+							<Format/>
+							<EditFormat/>
+							<ToolTip/>
+							<MarkNegatives>false</MarkNegatives>
+							<Mask/>
+							<MultiLine>false</MultiLine>
+							<ExtendedEdit>false</ExtendedEdit>
+							<MinValue xsi:nil="true"/>
+							<MaxValue xsi:nil="true"/>
+							<FillChecking>DontCheck</FillChecking>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<ChoiceParameterLinks/>
+							<ChoiceParameters/>
+							<QuickChoice>Auto</QuickChoice>
+							<CreateOnInput>Auto</CreateOnInput>
+							<ChoiceForm/>
+							<LinkByType/>
+							<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+							<Indexing>DontIndex</Indexing>
+							<FullTextSearch>Use</FullTextSearch>
+							<DataHistory>Use</DataHistory>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="6d6bc7d5-7ab0-4ef6-9acb-adf31f7dd2da">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.РассылкиОтчетов.Отчеты" category="TabularSection">
+						<xr:TypeId>3526d48a-d5db-4a90-8277-14bee94131c0</xr:TypeId>
+						<xr:ValueId>3c8a527b-d3f1-4c8e-b0f4-96d984342837</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.РассылкиОтчетов.Отчеты" category="TabularSectionRow">
+						<xr:TypeId>70542be6-fbe6-4249-ae82-31518ebffbf7</xr:TypeId>
+						<xr:ValueId>0184f498-cd80-4acb-b9eb-0de3433072ce</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Отчеты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9b7051d5-abc4-416c-a0e6-515d120d78e4</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="0f631913-442e-4184-bafb-01867b2dc62c">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОтправлятьЕслиПустой</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>869938e6-6310-4326-bd15-5b91fe2e0911</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:boolean</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="a7990794-f1ef-41c1-a4ea-1dd5e0f1c114">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ШаблонНаименования</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>ab6d8fdd-7788-474d-9645-53008d7fa603</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:string</v8:Type>
+								<v8:StringQualifiers>
+									<v8:Length>150</v8:Length>
+									<v8:AllowedLength>Variable</v8:AllowedLength>
+								</v8:StringQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="f263b63f-a3b5-48fe-a7a9-a810ce1bb905">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.РассылкиОтчетов.Получатели" category="TabularSection">
+						<xr:TypeId>94d8fdc7-cf09-4e02-a2a1-80c1604df875</xr:TypeId>
+						<xr:ValueId>f4ffec5e-e498-487a-b540-8320ebb07ac3</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.РассылкиОтчетов.Получатели" category="TabularSectionRow">
+						<xr:TypeId>56e63f84-de23-4772-9fc5-c4430da29697</xr:TypeId>
+						<xr:ValueId>4f00ee30-a8f8-4eb4-b214-c4d40ce5496f</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Получатели</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>43aba109-4b7f-45ef-9c30-8b754e81911b</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<TabularSection uuid="26040c16-854f-4f80-9629-28f4c8559054">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.РассылкиОтчетов.ПериодыПоказателейКПИ" category="TabularSection">
+						<xr:TypeId>5b25860f-636c-4216-ac27-2a1b3fcf4f68</xr:TypeId>
+						<xr:ValueId>9bc0b4f5-26b9-4f6f-8a69-8267a4fd93d8</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.РассылкиОтчетов.ПериодыПоказателейКПИ" category="TabularSectionRow">
+						<xr:TypeId>90ad77f1-4adf-4a79-be67-01b8abe75267</xr:TypeId>
+						<xr:ValueId>a2852ba3-cefd-42b8-af65-1cab9515e883</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>ПериодыПоказателейКПИ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Периоды показателей КПИ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<ToolTip/>
+					<FillChecking>DontCheck</FillChecking>
+					<Use>ForItem</Use>
+					<LineNumberLength>5</LineNumberLength>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="32eb5879-3212-4bc5-a44e-908bd1ad114f">
+						<Properties>
+							<Name>ДатаНачала</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дата начала</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<Type>
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>Date</v8:DateFractions>
+								</v8:DateQualifiers>
+							</Type>
+							<PasswordMode>false</PasswordMode>
+							<Format/>
+							<EditFormat/>
+							<ToolTip/>
+							<MarkNegatives>false</MarkNegatives>
+							<Mask/>
+							<MultiLine>false</MultiLine>
+							<ExtendedEdit>false</ExtendedEdit>
+							<MinValue xsi:nil="true"/>
+							<MaxValue xsi:nil="true"/>
+							<FillChecking>ShowError</FillChecking>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<ChoiceParameterLinks/>
+							<ChoiceParameters/>
+							<QuickChoice>Auto</QuickChoice>
+							<CreateOnInput>Auto</CreateOnInput>
+							<ChoiceForm/>
+							<LinkByType/>
+							<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+							<Indexing>DontIndex</Indexing>
+							<FullTextSearch>Use</FullTextSearch>
+							<DataHistory>Use</DataHistory>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="40ea9b5e-d2ee-48d7-8374-ea114cd513a9">
+						<Properties>
+							<Name>ДатаОкончания</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дата окончания</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<Type>
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>Date</v8:DateFractions>
+								</v8:DateQualifiers>
+							</Type>
+							<PasswordMode>false</PasswordMode>
+							<Format/>
+							<EditFormat/>
+							<ToolTip/>
+							<MarkNegatives>false</MarkNegatives>
+							<Mask/>
+							<MultiLine>false</MultiLine>
+							<ExtendedEdit>false</ExtendedEdit>
+							<MinValue xsi:nil="true"/>
+							<MaxValue xsi:nil="true"/>
+							<FillChecking>ShowError</FillChecking>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<ChoiceParameterLinks/>
+							<ChoiceParameters/>
+							<QuickChoice>Auto</QuickChoice>
+							<CreateOnInput>Auto</CreateOnInput>
+							<ChoiceForm/>
+							<LinkByType/>
+							<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+							<Indexing>DontIndex</Indexing>
+							<FullTextSearch>Use</FullTextSearch>
+							<DataHistory>Use</DataHistory>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<Form>ФормаЭлемента</Form>
+			<Form>ФормаСписка</Form>
+			<Form>ФормаЭлементаТакси</Form>
+			<Form>ФормаСпискаТакси</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="5cbc6367-cfd0-47c5-a4ed-cb53b00b6c1f">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.СтатусыЧленствПакетовУслуг" category="Record">
+				<xr:TypeId>0275cc82-fe5c-4b2e-9083-1d1e11d7ba98</xr:TypeId>
+				<xr:ValueId>ea42dd32-4cdd-45fe-b6d8-de31aefe46f2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.СтатусыЧленствПакетовУслуг" category="Manager">
+				<xr:TypeId>e877a5cc-b5d8-4e76-8c79-2c99a296e957</xr:TypeId>
+				<xr:ValueId>aeae8256-6da1-4679-b9ad-08f40b646bd3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.СтатусыЧленствПакетовУслуг" category="Selection">
+				<xr:TypeId>d3246754-2d1c-4aa1-af6f-6f56009e42dc</xr:TypeId>
+				<xr:ValueId>58ae6515-cca6-4959-85e3-e39e14d7cc36</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.СтатусыЧленствПакетовУслуг" category="List">
+				<xr:TypeId>63d9f883-f24a-42db-b069-19dd29235fc6</xr:TypeId>
+				<xr:ValueId>fcc5cc07-9221-44eb-9ef0-58db8a45b3f2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.СтатусыЧленствПакетовУслуг" category="RecordSet">
+				<xr:TypeId>ccf5538d-5ff0-47a6-a703-74159336b0e2</xr:TypeId>
+				<xr:ValueId>1b176ce7-a301-4e55-a984-f5c55b78053a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.СтатусыЧленствПакетовУслуг" category="RecordKey">
+				<xr:TypeId>0a90dc97-ecbf-4c4a-a0ad-3b118c5ff85a</xr:TypeId>
+				<xr:ValueId>e0b9bb40-53b4-4bc8-a813-ff3f0e10cbec</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.СтатусыЧленствПакетовУслуг" category="RecordManager">
+				<xr:TypeId>bb282cf1-fe03-45af-888f-f0cd433168fb</xr:TypeId>
+				<xr:ValueId>e072e3b7-b155-4e22-8746-76daf63f7508</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтатусыЧленствПакетовУслуг</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6e083ceb-b913-4913-81f7-e29875ffafca</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>RecorderPosition</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="80906165-48c4-45c7-9c74-76247bb92a4e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Статус</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5e95653c-78e5-46a3-93eb-b17f6a58ed5a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.СтатусыЧленствПакетовУслуг</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="fd273629-0400-4003-a4e5-a1381b86a871">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЧленствоПакетУслуг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d0d095c1-21ba-43da-8ee6-449b8ed259e4</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЧленствоПакетУслуг</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

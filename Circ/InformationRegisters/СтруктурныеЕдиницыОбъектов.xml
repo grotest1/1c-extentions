@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="eb53367a-aac5-4442-b4e5-aa64451c2bd3">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.СтруктурныеЕдиницыОбъектов" category="Record">
+				<xr:TypeId>343656b4-fd97-4dc1-93df-4fc7ab6ba688</xr:TypeId>
+				<xr:ValueId>e6777cbd-ec6f-4f1f-a6d6-99ab85444828</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.СтруктурныеЕдиницыОбъектов" category="Manager">
+				<xr:TypeId>e4234520-d7ab-49d0-8264-e1ed4fbf3c9b</xr:TypeId>
+				<xr:ValueId>76097eb2-079c-4d15-b515-e857d512ed64</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.СтруктурныеЕдиницыОбъектов" category="Selection">
+				<xr:TypeId>6c8a6cca-f8b5-49a5-b3fb-cf3c10e388c1</xr:TypeId>
+				<xr:ValueId>70128569-982d-4fd9-a594-25c8734ceab6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.СтруктурныеЕдиницыОбъектов" category="List">
+				<xr:TypeId>063dee27-3e18-4f35-b3b3-6487f2f23a64</xr:TypeId>
+				<xr:ValueId>379b3d80-2094-46c4-b541-55c548b3cc2c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.СтруктурныеЕдиницыОбъектов" category="RecordSet">
+				<xr:TypeId>c676dd27-6aa8-4128-b296-55c778609943</xr:TypeId>
+				<xr:ValueId>b5d831cd-4cd5-46ec-bdbb-04aed0e64101</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.СтруктурныеЕдиницыОбъектов" category="RecordKey">
+				<xr:TypeId>e8fb4c7b-dd4f-4f0c-bdbb-c241d96b6322</xr:TypeId>
+				<xr:ValueId>114d6ad5-a535-485f-8b1a-8ceca3ec3ac9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.СтруктурныеЕдиницыОбъектов" category="RecordManager">
+				<xr:TypeId>daeb6048-da66-4755-a17e-455e47af72b3</xr:TypeId>
+				<xr:ValueId>8c909e47-2460-4a63-86f3-8e4c7cb16b19</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтруктурныеЕдиницыОбъектов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>9a1adcde-2f44-4176-8a7a-d8624b4c5092</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="ce2eb8dd-932d-40cf-bda5-efb6f3ddf909">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтруктурнаяЕдиница</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>454f4b38-da45-462a-8546-21f49ec48c37</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтруктурныеЕдиницы</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="7f93a975-1076-4136-9493-cb73b60f631d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Объект</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7144aa2e-fca7-449e-8db4-77723bcc062a</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

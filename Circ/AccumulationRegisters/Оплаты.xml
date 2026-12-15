@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AccumulationRegister uuid="46bad07e-3ace-4972-9ad1-ccd78fd63631">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.Оплаты" category="Record">
+				<xr:TypeId>ff9964df-c33c-419c-89dc-de1b5e927adf</xr:TypeId>
+				<xr:ValueId>f674a369-9ab1-4a2b-ab1d-c844976cdff5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.Оплаты" category="Manager">
+				<xr:TypeId>08b4eb96-9cc3-4ab5-a087-a7f4beae36f5</xr:TypeId>
+				<xr:ValueId>30d4437d-7cbb-4ef9-9d87-84a50bf8b9b5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.Оплаты" category="Selection">
+				<xr:TypeId>dde56f41-7349-45ba-9be1-1a902a3691f9</xr:TypeId>
+				<xr:ValueId>102e4153-903c-4205-9135-e019bf40a04a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.Оплаты" category="List">
+				<xr:TypeId>c557dc3f-620c-4bd3-8e93-d0a4126833ae</xr:TypeId>
+				<xr:ValueId>1f70a95d-abe2-4f71-9aab-93b433cbf844</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.Оплаты" category="RecordSet">
+				<xr:TypeId>124ef770-620f-4105-ba68-b90848309c87</xr:TypeId>
+				<xr:ValueId>eb655acd-c51c-40e5-8cce-4d00c5c322aa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.Оплаты" category="RecordKey">
+				<xr:TypeId>7b49b56f-34a7-4f9d-8054-1c31e6e59298</xr:TypeId>
+				<xr:ValueId>83a90a87-2452-45a1-9fb3-bec7db46b68a</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Оплаты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>75650723-40f7-46b6-9dbd-62ca7ee8ab75</ExtendedConfigurationObject>
+			<RegisterType>Turnovers</RegisterType>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="9a63fbc7-06c1-4ee3-9027-c9e6e23600d5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СуммаОплачено</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>acad5c88-d2a3-4fcd-bfa9-03a799be4d68</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="4e7ac542-8441-45cf-a16e-57be094b9661">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СуммаВозвращено</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>62ad7c52-5f42-4111-ac06-b4ccadcc76fd</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="5d7ffe3d-db2e-4fd8-a5ff-34a692b63cfd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОснованиеОплаты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b1902f90-674f-4618-804e-523d38c9f70d</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="e288bb40-caeb-4e6b-966b-4a452d833585">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТипДенежныхСредств</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e573e8ab-d1ef-4b28-92a8-9a668f54fb1c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ТипыДенежныхСредств</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="dbe5c717-b3da-4ba9-9d91-76f5350d31dd">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.СоставСегментов" category="Record">
+				<xr:TypeId>974d0e93-2f34-45fd-86f1-c227ead7526f</xr:TypeId>
+				<xr:ValueId>250c6d83-87db-469a-8e1c-79d0e59bd6a6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.СоставСегментов" category="Manager">
+				<xr:TypeId>59cce948-4d9d-4a92-9c5e-f5b329aab62a</xr:TypeId>
+				<xr:ValueId>72ad3a12-6a2d-4041-ade0-eda962c7d825</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.СоставСегментов" category="Selection">
+				<xr:TypeId>c8e01593-b9c3-4f62-952a-0fe0037ce4d0</xr:TypeId>
+				<xr:ValueId>c48a29fb-6775-4f2d-bb0c-6859d6b75098</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.СоставСегментов" category="List">
+				<xr:TypeId>f3346287-c5f1-4fd6-bd98-d7c8b6b5abe0</xr:TypeId>
+				<xr:ValueId>41db8d63-2eee-4135-86af-c21682364785</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.СоставСегментов" category="RecordSet">
+				<xr:TypeId>76aa7d32-bdbb-4714-bca2-a778c0e25d22</xr:TypeId>
+				<xr:ValueId>570d4dc5-e9a9-49ce-b8b0-ed1d004c847d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.СоставСегментов" category="RecordKey">
+				<xr:TypeId>d884621f-e79f-460c-b436-3f803a39f5f8</xr:TypeId>
+				<xr:ValueId>842708b6-ca55-4e96-903b-139cdbce7c1e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.СоставСегментов" category="RecordManager">
+				<xr:TypeId>54af6220-6d42-460b-89c0-1b6fe728b8e3</xr:TypeId>
+				<xr:ValueId>ebbbfe64-02e6-4ee1-ba35-9bbe1252d6a0</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СоставСегментов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>77a5b343-d0f5-4c5c-84a3-83ac4a6560b7</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="1f7e77ca-5568-42b5-bf8a-28f3c5c4ebc0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сегмент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>075ab6c0-0a30-4d7c-b4d7-18b7a489bee3</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="531071e8-d91a-4e87-9937-c879712bf8c2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОбъектСегмента</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1fe93de7-a121-4107-809a-f1c2d442041a</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

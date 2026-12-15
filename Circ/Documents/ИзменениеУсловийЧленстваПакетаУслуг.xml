@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="a0b9e4e1-b036-407a-bad1-d2e9bad71d8f">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ИзменениеУсловийЧленстваПакетаУслуг" category="Object">
+				<xr:TypeId>e3c8d671-6b47-4981-ae1e-341c75d66e1b</xr:TypeId>
+				<xr:ValueId>1a0f388d-e411-410e-aa60-834b7d5cb77a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ИзменениеУсловийЧленстваПакетаУслуг" category="Ref">
+				<xr:TypeId>34f623c9-a663-4dd3-b52c-a5ddccdcc5a7</xr:TypeId>
+				<xr:ValueId>58c2410e-e16c-46ff-a747-7162998353e9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ИзменениеУсловийЧленстваПакетаУслуг" category="Selection">
+				<xr:TypeId>35b0f7d2-949b-4075-87ae-c1eb3613ccb4</xr:TypeId>
+				<xr:ValueId>33d5399e-10ce-4061-943a-4a8ac81cff57</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ИзменениеУсловийЧленстваПакетаУслуг" category="List">
+				<xr:TypeId>09d1e1ac-15ca-491d-b1ed-a8333335a0fe</xr:TypeId>
+				<xr:ValueId>a3063d0a-e671-47f7-b676-6c07190ec544</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ИзменениеУсловийЧленстваПакетаУслуг" category="Manager">
+				<xr:TypeId>21b2350c-0196-41a0-8616-c2cda7dba513</xr:TypeId>
+				<xr:ValueId>5e3b1c5e-f8e1-449c-81bc-13c35b23bbf2</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ИзменениеУсловийЧленстваПакетаУслуг</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>24035d60-2b7c-452b-be5b-848f2b494242</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="6135283c-6b0a-47b2-ad7e-2d043bd66003">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтруктурнаяЕдиница</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a943f81e-eef6-481d-b67e-5c415a69d1bb</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтруктурныеЕдиницы</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6c99346a-7518-4b5e-bc2a-0384322fb6ad">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидОперации</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8111a34f-b3eb-47ac-b905-08c7700d3ee8</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ВидыМодификаторов</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6818b306-296f-4bff-800f-f28b99177a75">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОснованиеЧленствоПакетУслуг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>84302033-125b-41fb-8903-c0f35e01b9f7</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЧленствоПакетУслуг</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="09eaad17-8f23-4d92-ae15-462cd655fbf3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Количество</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8bd45c3b-ad77-4828-ac65-197d3e113bda</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="ae758417-28f0-41f3-b377-de0083681254">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЧленствоПакетУслуг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>53f10c03-525a-458b-9b84-0b92cbb8f57c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ЧленствоПакетУслуг</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e13c4ed2-d4bf-4d5b-8dee-0bf220547a64">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТипСрокаДействия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c43f97f1-9d5b-4b0c-978e-261085c046fe</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.Периодичность</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>
