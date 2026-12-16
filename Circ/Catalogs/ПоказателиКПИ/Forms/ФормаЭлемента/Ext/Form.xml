@@ -819,38 +819,38 @@
 								</UsualGroup>
 							</ChildItems>
 						</UsualGroup>
-						<UsualGroup name="ГруппаОбъедСреднееАрифм" id="1278">
+						<UsualGroup name="ГруппаДопВладельцыЧПУ" id="1278">
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>Группа объед среднее арифм</v8:content>
+									<v8:content>Группа доп владельцы ЧПУ</v8:content>
 								</v8:item>
 							</Title>
 							<ToolTip>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>Группа объед среднее арифм</v8:content>
+									<v8:content>Доп владельцы ЧПУ</v8:content>
 								</v8:item>
 							</ToolTip>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаОбъедСреднееАрифмРасширеннаяПодсказка" id="1279"/>
+							<ExtendedTooltip name="ГруппаДопВладельцыЧПУРасширеннаяПодсказка" id="1279"/>
 							<ChildItems>
-								<UsualGroup name="ГруппаСреднееАрифмКолКонтрактов" id="1273">
+								<UsualGroup name="ГруппаДополнительныеВладельцыЧПУ" id="1273">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Группа среднее арифм кол контрактов</v8:content>
+											<v8:content>Группа дополнительные владельцы ЧПУ</v8:content>
 										</v8:item>
 									</Title>
 									<ToolTip>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Среднее арифм кол-во контрактов</v8:content>
+											<v8:content>Доп владельцы ЧПУ</v8:content>
 										</v8:item>
 									</ToolTip>
 									<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаСреднееАрифмКолКонтрактовРасширеннаяПодсказка" id="1274"/>
+									<ExtendedTooltip name="ГруппаДополнительныеВладельцыЧПУРасширеннаяПодсказка" id="1274"/>
 									<ChildItems>
 										<CheckBoxField name="пПродлениеТолькоПоОсновномуВладельцуЧПУ1" id="1275">
 											<DataPath>Объект.пПродлениеТолькоПоОсновномуВладельцуЧПУ</DataPath>
@@ -1104,36 +1104,6 @@
 													<CheckBoxType>Switcher</CheckBoxType>
 													<ContextMenu name="пПродлениеТолькоРаннееПродлениеКонтекстноеМеню" id="254"/>
 													<ExtendedTooltip name="пПродлениеТолькоРаннееПродлениеРасширеннаяПодсказка" id="255"/>
-												</CheckBoxField>
-											</ChildItems>
-										</UsualGroup>
-										<UsualGroup name="ГруппаТолькоОсновнойВладелецЧПУ" id="1268">
-											<Title>
-												<v8:item>
-													<v8:lang>ru</v8:lang>
-													<v8:content>Группа только основной владелец ЧПУ</v8:content>
-												</v8:item>
-											</Title>
-											<ToolTip>
-												<v8:item>
-													<v8:lang>ru</v8:lang>
-													<v8:content>Группа только основной владелец ЧПУ</v8:content>
-												</v8:item>
-											</ToolTip>
-											<ShowTitle>false</ShowTitle>
-											<ExtendedTooltip name="ГруппаТолькоОсновнойВладелецЧПУРасширеннаяПодсказка" id="1269"/>
-											<ChildItems>
-												<CheckBoxField name="пПродлениеТолькоПоОсновномуВладельцуЧПУ" id="1270">
-													<DataPath>Объект.пПродлениеТолькоПоОсновномуВладельцуЧПУ</DataPath>
-													<Title>
-														<v8:item>
-															<v8:lang>ru</v8:lang>
-															<v8:content>Выводить только по основным владельцам контракта</v8:content>
-														</v8:item>
-													</Title>
-													<CheckBoxType>Switcher</CheckBoxType>
-													<ContextMenu name="пПродлениеТолькоПоОсновномуВладельцуЧПУКонтекстноеМеню" id="1271"/>
-													<ExtendedTooltip name="пПродлениеТолькоПоОсновномуВладельцуЧПУРасширеннаяПодсказка" id="1272"/>
 												</CheckBoxField>
 											</ChildItems>
 										</UsualGroup>

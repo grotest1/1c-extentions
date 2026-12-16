@@ -22,6 +22,10 @@
 				<xr:TypeId>cb6538be-128a-435b-810f-622b5d6a4e68</xr:TypeId>
 				<xr:ValueId>97963d70-83ef-4e00-aed5-f754e0a3c06b</xr:ValueId>
 			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>Predefined</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
 		</InternalInfo>
 		<Properties>
 			<ObjectBelonging>Adopted</ObjectBelonging>
